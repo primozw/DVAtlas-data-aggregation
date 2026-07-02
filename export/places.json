@@ -1,0 +1,4262 @@
+[
+  {
+    "id": "001",
+    "old_name": "Sveti Peter pri Radgoni",
+    "new_name": "Górnja Rádgona",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.988033953533842,
+          46.679885669983314
+        ]
+      ]
+    },
+    "grid_location": "Q2"
+  },
+  {
+    "id": "002",
+    "old_name": "Dolnja Slaveča",
+    "new_name": "Doljni Slavečo",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.069326770289603,
+          46.79588623393333
+        ]
+      ]
+    },
+    "grid_location": "R2"
+  },
+  {
+    "id": "003",
+    "old_name": "Cankova",
+    "new_name": "Cánkova",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.01929304061719,
+          46.71816774492663
+        ]
+      ]
+    },
+    "grid_location": "R2"
+  },
+  {
+    "id": "004",
+    "old_name": "Strukovci",
+    "new_name": "Strukovci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.075662913760794,
+          46.704090264555184
+        ]
+      ]
+    },
+    "grid_location": "R2"
+  },
+  {
+    "id": "005",
+    "old_name": "Skakovci",
+    "new_name": "Skakovci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.04588170772051,
+          46.706119760969145
+        ]
+      ]
+    },
+    "grid_location": "R2"
+  },
+  {
+    "id": "006",
+    "old_name": "Sveti Benedikt (ali Ivanovci)",
+    "new_name": "Ivanovci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.229953817263787,
+          46.7367828733786
+        ]
+      ]
+    },
+    "grid_location": "S2"
+  },
+  {
+    "id": "007",
+    "old_name": "Noršinci",
+    "new_name": "Noršinci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.20958624294903,
+          46.67010118947647
+        ]
+      ]
+    },
+    "grid_location": "S2"
+  },
+  {
+    "id": "008",
+    "old_name": "Brdo",
+    "new_name": "Brdo",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.401896539453718,
+          46.61331551733763
+        ]
+      ]
+    },
+    "grid_location": "B3"
+  },
+  {
+    "id": "009",
+    "old_name": "Potok",
+    "new_name": "Potok",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.564980840142347,
+          46.614812009571516
+        ]
+      ]
+    },
+    "grid_location": "C3"
+  },
+  {
+    "id": "009a",
+    "old_name": "Blače",
+    "new_name": "Blače",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.5229922136649,
+          46.59564468227432
+        ]
+      ]
+    },
+    "grid_location": "C3"
+  },
+  {
+    "id": "009b",
+    "old_name": "Žabnice",
+    "new_name": "Žabnice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.530923817124023,
+          46.509428045418716
+        ]
+      ]
+    },
+    "grid_location": "C3"
+  },
+  {
+    "id": "010",
+    "old_name": "Limite de la Zilska Dolina (Gailthal) et du Rož (Rosenthal)",
+    "new_name": "Meja med Ziljsko in Rožansko dolino",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.804089965915269,
+          46.54257371529825
+        ]
+      ]
+    },
+    "grid_location": "D3"
+  },
+  {
+    "id": "011",
+    "old_name": "Malošče",
+    "new_name": "Malošče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.870962692545763,
+          46.5612422550642
+        ]
+      ]
+    },
+    "grid_location": "E3"
+  },
+  {
+    "id": "012",
+    "old_name": "Drabosnje",
+    "new_name": "Drabosnje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.991291750171884,
+          46.62555932734888
+        ]
+      ]
+    },
+    "grid_location": "E3"
+  },
+  {
+    "id": "013",
+    "old_name": "Kostanje",
+    "new_name": "Kostanje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.010189423089386,
+          46.649790729749974
+        ]
+      ]
+    },
+    "grid_location": "F3"
+  },
+  {
+    "id": "014",
+    "old_name": "Leše (Lesach, Lessach)",
+    "new_name": "Leše",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.056141411487852,
+          46.539592838307115
+        ]
+      ]
+    },
+    "grid_location": "F3"
+  },
+  {
+    "id": "015",
+    "old_name": "Kapla",
+    "new_name": "Kapla",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.247100606175865,
+          46.534761491531704
+        ]
+      ]
+    },
+    "grid_location": "G3"
+  },
+  {
+    "id": "016",
+    "old_name": "Vrbsko jezero (Wörthersee)",
+    "new_name": "Vrba",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.159142476390613,
+          46.62257739835615
+        ]
+      ]
+    },
+    "grid_location": "G3"
+  },
+  {
+    "id": "017",
+    "old_name": "Vetrinj",
+    "new_name": "Vetrinj",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.273410392494961,
+          46.592096365546176
+        ]
+      ]
+    },
+    "grid_location": "G3"
+  },
+  {
+    "id": "018",
+    "old_name": "Celovec (Klagenfurt)",
+    "new_name": "Celovec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.309990788073378,
+          46.62417877380421
+        ]
+      ]
+    },
+    "grid_location": "G3"
+  },
+  {
+    "id": "019",
+    "old_name": "Borovlje",
+    "new_name": "Borovlje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.303714557766018,
+          46.52744017713606
+        ]
+      ]
+    },
+    "grid_location": "G3"
+  },
+  {
+    "id": "020",
+    "old_name": "Podkrnos",
+    "new_name": "Podkrnos",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.408306095498352,
+          46.60359998863765
+        ]
+      ]
+    },
+    "grid_location": "H3"
+  },
+  {
+    "id": "021",
+    "old_name": "Grabštanj",
+    "new_name": "Grabštanj",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.468770841660099,
+          46.61043865643884
+        ]
+      ]
+    },
+    "grid_location": "H3"
+  },
+  {
+    "id": "022",
+    "old_name": "Meja Roža (Rosenthal) in Pojdunske doline (Jaunthal)",
+    "new_name": "Meja med Rožansko in Podjunsko dolino",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.457540859693422,
+          46.53534439292739
+        ]
+      ]
+    },
+    "grid_location": "H3"
+  },
+  {
+    "id": "023",
+    "old_name": "Dobrla Ves",
+    "new_name": "Dóbrla vás",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.644428950652447,
+          46.59130002481314
+        ]
+      ]
+    },
+    "grid_location": "I3"
+  },
+  {
+    "id": "024",
+    "old_name": "Velikovec (Völkermarkt)",
+    "new_name": "Velikôvec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.633285120011637,
+          46.661179368227195
+        ]
+      ]
+    },
+    "grid_location": "I3"
+  },
+  {
+    "id": "025",
+    "old_name": "Replje",
+    "new_name": "Réplje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.7663794212491,
+          46.61302383429141
+        ]
+      ]
+    },
+    "grid_location": "J3"
+  },
+  {
+    "id": "026",
+    "old_name": "Meja Podjunske doline (jaunthal) in Mežiške doline (Miesthal)",
+    "new_name": "Meja med Podjunsko in Mežiško dolino",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.855894794774862,
+          46.58633517347236
+        ]
+      ]
+    },
+    "grid_location": "K3"
+  },
+  {
+    "id": "027",
+    "old_name": "Dobrije",
+    "new_name": "Dobrije",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.988279497976137,
+          46.55360323423809
+        ]
+      ]
+    },
+    "grid_location": "K3"
+  },
+  {
+    "id": "028",
+    "old_name": "Pameče",
+    "new_name": "Pameče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.082560763658595,
+          46.52945990016482
+        ]
+      ]
+    },
+    "grid_location": "L3"
+  },
+  {
+    "id": "029",
+    "old_name": "Vuzenica",
+    "new_name": "Vuzenica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.163261323860608,
+          46.59744838922403
+        ]
+      ]
+    },
+    "grid_location": "M3"
+  },
+  {
+    "id": "030",
+    "old_name": "Sveti Lovrenc",
+    "new_name": "Lovrenc na Pohorju",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.388531727384121,
+          46.54028965073009
+        ]
+      ]
+    },
+    "grid_location": "N3"
+  },
+  {
+    "id": "031",
+    "old_name": "Sveti Jurij",
+    "new_name": "Jurski vrh",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.567314737510786,
+          46.64571310113955
+        ]
+      ]
+    },
+    "grid_location": "O3"
+  },
+  {
+    "id": "032",
+    "old_name": "Limbuš",
+    "new_name": "Limbuš",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.582191875674756,
+          46.55519750070322
+        ]
+      ]
+    },
+    "grid_location": "O3"
+  },
+  {
+    "id": "033",
+    "old_name": "Sveta Barbara",
+    "new_name": "Zgornja Korena",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.78006951855776,
+          46.5190682099481
+        ]
+      ]
+    },
+    "grid_location": "P3"
+  },
+  {
+    "id": "034",
+    "old_name": "Sveti Rupert",
+    "new_name": "Spodnja Voličina",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.815680776684436,
+          46.5449735749831
+        ]
+      ]
+    },
+    "grid_location": "P3"
+  },
+  {
+    "id": "035",
+    "old_name": "Sveta Ana",
+    "new_name": "Sveta Ana v Slovenskih goricah",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.843390763854726,
+          46.6470927993223
+        ]
+      ]
+    },
+    "grid_location": "Q3"
+  },
+  {
+    "id": "036",
+    "old_name": "Sveta Trojica",
+    "new_name": "Sveta Trojica v Slovenskih goricah",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.87649136881022,
+          46.5756699504295
+        ]
+      ]
+    },
+    "grid_location": "Q3"
+  },
+  {
+    "id": "037",
+    "old_name": "Biš",
+    "new_name": "Biš",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.886070890299122,
+          46.527078369798495
+        ]
+      ]
+    },
+    "grid_location": "Q3"
+  },
+  {
+    "id": "038",
+    "old_name": "Črešnjevci",
+    "new_name": "Črešnjevci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.993655504993539,
+          46.659106348904295
+        ]
+      ]
+    },
+    "grid_location": "Q3"
+  },
+  {
+    "id": "039",
+    "old_name": "Mursko Polje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.02841972753328,
+          46.658370648258845
+        ]
+      ]
+    },
+    "grid_location": "R3"
+  },
+  {
+    "id": "040",
+    "old_name": "Veržej",
+    "new_name": "Veržej",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.162460949946695,
+          46.58330778397061
+        ]
+      ]
+    },
+    "grid_location": "R3"
+  },
+  {
+    "id": "041",
+    "old_name": "Sveti Križ",
+    "new_name": "Križevci pri Ljutomeru",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.14077193410969,
+          46.56247208508438
+        ]
+      ]
+    },
+    "grid_location": "R3"
+  },
+  {
+    "id": "042",
+    "old_name": "Mursko Polje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.02714310929824,
+          46.57617940810783
+        ]
+      ]
+    },
+    "grid_location": "R3"
+  },
+  {
+    "id": "043",
+    "old_name": "Stara Cesta",
+    "new_name": "Stara Cesta",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.136154821781588,
+          46.50585599557477
+        ]
+      ]
+    },
+    "grid_location": "R3"
+  },
+  {
+    "id": "044",
+    "old_name": "Ivanjci",
+    "new_name": "Ivanci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.25507396050874,
+          46.65790595794289
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "045",
+    "old_name": "Bratonci",
+    "new_name": "Bratonci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.21441060429674,
+          46.61624964261818
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "046",
+    "old_name": "Beltinci",
+    "new_name": "Beltinci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.237691621642405,
+          46.60458572860998
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "047",
+    "old_name": "Babinci",
+    "new_name": "Babinci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.184567120100567,
+          46.54102885375513
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "048",
+    "old_name": "Bistrica",
+    "new_name": "Bistica (Gornja, Spodnja, Srednja)",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.277628564912476,
+          46.55197871097652
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "049",
+    "old_name": "Ljutomer",
+    "new_name": "Ljutomer",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.19810376006096,
+          46.51821321022164
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "050",
+    "old_name": "Mursko Polje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.256437514444546,
+          46.541046000023215
+        ]
+      ]
+    },
+    "grid_location": "S3"
+  },
+  {
+    "id": "051",
+    "old_name": "Sveti Martin",
+    "new_name": "Sveti Martin na Muri",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.363195363969137,
+          46.525261793804745
+        ]
+      ]
+    },
+    "grid_location": "T3"
+  },
+  {
+    "id": "052",
+    "old_name": "Bila (San Giorgio)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.285482449077449,
+          46.377893197209985
+        ]
+      ]
+    },
+    "grid_location": "A4"
+  },
+  {
+    "id": "053",
+    "old_name": "Ravanca (Sul Prato)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.304498909367457,
+          46.374225175609055
+        ]
+      ]
+    },
+    "grid_location": "A4"
+  },
+  {
+    "id": "054",
+    "old_name": "Ñiwa (Gniva)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.30114350107685,
+          46.36770363996378
+        ]
+      ]
+    },
+    "grid_location": "A4"
+  },
+  {
+    "id": "055",
+    "old_name": "Osojane (Oseacco)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.31421917750865,
+          46.361560433349865
+        ]
+      ]
+    },
+    "grid_location": "A4"
+  },
+  {
+    "id": "056",
+    "old_name": "Križaca",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.31026470536961,
+          46.372930509798806
+        ]
+      ]
+    },
+    "grid_location": "A4"
+  },
+  {
+    "id": "057",
+    "old_name": "Solbica (Stolvizza)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.35220367843018,
+          46.36277151778997
+        ]
+      ]
+    },
+    "grid_location": "B4"
+  },
+  {
+    "id": "058",
+    "old_name": "Trenta",
+    "new_name": "Trenta",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.753607880602999,
+          46.38152607831332
+        ]
+      ]
+    },
+    "grid_location": "D4"
+  },
+  {
+    "id": "059",
+    "old_name": "Kranjska Gora",
+    "new_name": "Kranjska Gora",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.786148424006754,
+          46.48570385844192
+        ]
+      ]
+    },
+    "grid_location": "D4"
+  },
+  {
+    "id": "060",
+    "old_name": "Jesenice",
+    "new_name": "Jesenice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.05895152225637,
+          46.43607239617277
+        ]
+      ]
+    },
+    "grid_location": "F4"
+  },
+  {
+    "id": "061",
+    "old_name": "Bled",
+    "new_name": "Bled",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.114773598528156,
+          46.36854160204113
+        ]
+      ]
+    },
+    "grid_location": "F4"
+  },
+  {
+    "id": "062",
+    "old_name": "Doslovče",
+    "new_name": "Doslovče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.162201226020844,
+          46.393508410019486
+        ]
+      ]
+    },
+    "grid_location": "F4"
+  },
+  {
+    "id": "063",
+    "old_name": "Vrba",
+    "new_name": "Vrba",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.14664923897899,
+          46.38884707430376
+        ]
+      ]
+    },
+    "grid_location": "F4"
+  },
+  {
+    "id": "064",
+    "old_name": "Slovenski/Slovenji Plajberk",
+    "new_name": "Slovénji Plájberk",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.79618935810913,
+          46.58956056447785
+        ]
+      ]
+    },
+    "grid_location": "G4"
+  },
+  {
+    "id": "065",
+    "old_name": "Radovljica",
+    "new_name": "Radovljica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.172840058991023,
+          46.344899476708314
+        ]
+      ]
+    },
+    "grid_location": "G4"
+  },
+  {
+    "id": "066",
+    "old_name": "Tržič",
+    "new_name": "Tržič",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.308138689137099,
+          46.3629888134112
+        ]
+      ]
+    },
+    "grid_location": "G4"
+  },
+  {
+    "id": "067",
+    "old_name": "Jezersko",
+    "new_name": "Zgornje Jezersko",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.498005756403526,
+          46.393168310145505
+        ]
+      ]
+    },
+    "grid_location": "I4"
+  },
+  {
+    "id": "068",
+    "old_name": "Želézna Kápla",
+    "new_name": "Želézna Kápla",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.590143758147672,
+          46.488772484360005
+        ]
+      ]
+    },
+    "grid_location": "I4"
+  },
+  {
+    "id": "069",
+    "old_name": "Solčava",
+    "new_name": "Solčava",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.693059352703894,
+          46.41973131248695
+        ]
+      ]
+    },
+    "grid_location": "J4"
+  },
+  {
+    "id": "070",
+    "old_name": "Črna",
+    "new_name": "Črna na Koroškem",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.850513081362932,
+          46.47043305600097
+        ]
+      ]
+    },
+    "grid_location": "K4"
+  },
+  {
+    "id": "071",
+    "old_name": "Ljubno",
+    "new_name": "Ljubno ob Savinji",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.83390312419472,
+          46.344024511688275
+        ]
+      ]
+    },
+    "grid_location": "K4"
+  },
+  {
+    "id": "072",
+    "old_name": "Mozirje",
+    "new_name": "Mozirje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.962169395779236,
+          46.33982787518034
+        ]
+      ]
+    },
+    "grid_location": "K4"
+  },
+  {
+    "id": "073",
+    "old_name": "Podgorje",
+    "new_name": "Podgorje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.087344527366877,
+          46.47155974310325
+        ]
+      ]
+    },
+    "grid_location": "L4"
+  },
+  {
+    "id": "074",
+    "old_name": "Dovže",
+    "new_name": "Dovže",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.165203843734199,
+          46.461100201196686
+        ]
+      ]
+    },
+    "grid_location": "L4"
+  },
+  {
+    "id": "075",
+    "old_name": "Plešivec",
+    "new_name": "Plešivec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.10503340392564,
+          46.40963292371489
+        ]
+      ]
+    },
+    "grid_location": "L4"
+  },
+  {
+    "id": "076",
+    "old_name": "Družmirje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.064606154990525,
+          46.37782793108405
+        ]
+      ]
+    },
+    "grid_location": "L4"
+  },
+  {
+    "id": "077",
+    "old_name": "Velenje",
+    "new_name": "Velenje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.114616843779881,
+          46.36240961163041
+        ]
+      ]
+    },
+    "grid_location": "L4"
+  },
+  {
+    "id": "078",
+    "old_name": "Šentilj",
+    "new_name": "Šentilj pod Turjakom",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.18749364220551,
+          46.44957294078023
+        ]
+      ]
+    },
+    "grid_location": "M4"
+  },
+  {
+    "id": "079",
+    "old_name": "Skomer",
+    "new_name": "Skomarje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.340998858092586,
+          46.41263617142952
+        ]
+      ]
+    },
+    "grid_location": "N4"
+  },
+  {
+    "id": "080",
+    "old_name": "Spodnja Ložnica",
+    "new_name": "Spodnja Ložnica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.539263911880203,
+          46.381725884203746
+        ]
+      ]
+    },
+    "grid_location": "O4"
+  },
+  {
+    "id": "081",
+    "old_name": "Drstela",
+    "new_name": "Drstelja",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.853603723037962,
+          46.47015483795713
+        ]
+      ]
+    },
+    "grid_location": "Q4"
+  },
+  {
+    "id": "082",
+    "old_name": "Dornava",
+    "new_name": "Dornava",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.953671669475943,
+          46.435850095783536
+        ]
+      ]
+    },
+    "grid_location": "Q4"
+  },
+  {
+    "id": "083",
+    "old_name": "Markovci",
+    "new_name": "Markovci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.930108919238874,
+          46.39475275817527
+        ]
+      ]
+    },
+    "grid_location": "Q4"
+  },
+  {
+    "id": "084",
+    "old_name": "Vareja",
+    "new_name": "Vareja",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.926648593247094,
+          46.36198966955868
+        ]
+      ]
+    },
+    "grid_location": "Q4"
+  },
+  {
+    "id": "085",
+    "old_name": "Sveti Tomaž",
+    "new_name": "Sveti Tomaž",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.078124295947223,
+          46.484561086574764
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "086",
+    "old_name": "Runeč",
+    "new_name": "Runeč",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.13025148300556,
+          46.46269225104779
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "087",
+    "old_name": "Cerovec",
+    "new_name": "Cerovec Stanka Vraza",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.16352846987424,
+          46.479493233244106
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "088",
+    "old_name": "Sveti Lenart",
+    "new_name": "Podgorci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.057907268492862,
+          46.426780279731474
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "089",
+    "old_name": "Velika Nedelja",
+    "new_name": "Velika Nedelja",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.11038512568348,
+          46.42009506113961
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "090",
+    "old_name": "Ormož",
+    "new_name": "Ormož",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.152760741532212,
+          46.40863870872864
+        ]
+      ]
+    },
+    "grid_location": "R4"
+  },
+  {
+    "id": "091",
+    "old_name": "Libanja",
+    "new_name": "Libanja",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.17057575781982,
+          46.43559466454834
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "092",
+    "old_name": "Svetinje",
+    "new_name": "Svetinje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.17034509040845,
+          46.46210685618151
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "093",
+    "old_name": "Železne Dveri",
+    "new_name": "Železne Dveri",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.18957929633561,
+          46.49433305700947
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "094",
+    "old_name": "Sveti Miklavž",
+    "new_name": "Miklavž pri Ormožu",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.213983120976376,
+          46.45836866941862
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "095",
+    "old_name": "Pušenci",
+    "new_name": "Pušenci",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.178458808401302,
+          46.4035955061095
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "096",
+    "old_name": "Središče (Polstrau)",
+    "new_name": "Središče ob Dravi",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.27087698043645,
+          46.39552968789768
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "097",
+    "old_name": "Petrijanec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.224596359452896,
+          46.34691792094093
+        ]
+      ]
+    },
+    "grid_location": "S4"
+  },
+  {
+    "id": "098",
+    "old_name": "Prelok",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.615425558282315,
+          46.33472669336021
+        ]
+      ]
+    },
+    "grid_location": "U4"
+  },
+  {
+    "id": "098a",
+    "old_name": "Tarčet (Čemta)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.214277540767785,
+          46.21430335540175
+        ]
+      ]
+    },
+    "grid_location": null
+  },
+  {
+    "id": "099",
+    "old_name": "Učjà (Uccea)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.400268400550722,
+          46.30666327194397
+        ]
+      ]
+    },
+    "grid_location": "B5"
+  },
+  {
+    "id": "100",
+    "old_name": "Kred",
+    "new_name": "Kred",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.512532939986906,
+          46.250344572517626
+        ]
+      ]
+    },
+    "grid_location": "C5"
+  },
+  {
+    "id": "101",
+    "old_name": "Drežnica",
+    "new_name": "Drežnica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.614365545805033,
+          46.257193461134946
+        ]
+      ]
+    },
+    "grid_location": "C5"
+  },
+  {
+    "id": "102",
+    "old_name": "Vrsno",
+    "new_name": "Vrsno",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.644501005441612,
+          46.22455284986289
+        ]
+      ]
+    },
+    "grid_location": "C5"
+  },
+  {
+    "id": "103",
+    "old_name": "Tolmin",
+    "new_name": "Tolmin",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.733636578964658,
+          46.18369349576505
+        ]
+      ]
+    },
+    "grid_location": "D5"
+  },
+  {
+    "id": "104",
+    "old_name": "Podmelec",
+    "new_name": "Podmelec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.810260370023574,
+          46.164209143162594
+        ]
+      ]
+    },
+    "grid_location": "D5"
+  },
+  {
+    "id": "105",
+    "old_name": "Brod",
+    "new_name": "Brod",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.92853726646193,
+          46.27584234024516
+        ]
+      ]
+    },
+    "grid_location": "E5"
+  },
+  {
+    "id": "106",
+    "old_name": "Bohinjska Bistrica",
+    "new_name": "Bohinjska Bistrica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.954129255601295,
+          46.27204787321254
+        ]
+      ]
+    },
+    "grid_location": "E5"
+  },
+  {
+    "id": "107",
+    "old_name": "Sorica",
+    "new_name": "Sorica (Spodnja, Zgornja)",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.028294780068984,
+          46.22010475772758
+        ]
+      ]
+    },
+    "grid_location": "F5"
+  },
+  {
+    "id": "108",
+    "old_name": "Davča",
+    "new_name": "Davča",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.056132266965214,
+          46.184679438215774
+        ]
+      ]
+    },
+    "grid_location": "F5"
+  },
+  {
+    "id": "109",
+    "old_name": "Jamnik",
+    "new_name": "Jamnik",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.207280495380703,
+          46.27003293421171
+        ]
+      ]
+    },
+    "grid_location": "G5"
+  },
+  {
+    "id": "110",
+    "old_name": "Rudno",
+    "new_name": "Rudno",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.166053097131702,
+          46.246437366689285
+        ]
+      ]
+    },
+    "grid_location": "G5"
+  },
+  {
+    "id": "111",
+    "old_name": "Luže (ali Luža)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.219766238203324,
+          46.184910919846885
+        ]
+      ]
+    },
+    "grid_location": "G5"
+  },
+  {
+    "id": "112",
+    "old_name": "Kranj",
+    "new_name": "Kranj",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.359043407798783,
+          46.24191124569791
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "113",
+    "old_name": "Stražišče",
+    "new_name": "Stražišče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.34184822471856,
+          46.23269924978508
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "114",
+    "old_name": "Visoko",
+    "new_name": "Visoko",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.416952035152056,
+          46.27112301730016
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "115",
+    "old_name": "Preddvor",
+    "new_name": "Preddvor",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.422062571748008,
+          46.30234410708023
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "116",
+    "old_name": "Vodice",
+    "new_name": "Vodice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.494202698615828,
+          46.18890905337666
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "117",
+    "old_name": "Repnje",
+    "new_name": "Repnje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.482522398749099,
+          46.17284151072515
+        ]
+      ]
+    },
+    "grid_location": "H5"
+  },
+  {
+    "id": "118",
+    "old_name": "Kokra",
+    "new_name": "Kokra",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.499125431392367,
+          46.32017490817055
+        ]
+      ]
+    },
+    "grid_location": "I5"
+  },
+  {
+    "id": "119",
+    "old_name": "Stranje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.60265345775392,
+          46.25346957178704
+        ]
+      ]
+    },
+    "grid_location": "I5"
+  },
+  {
+    "id": "120",
+    "old_name": "Kamnik",
+    "new_name": "Kamnik",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.60451625045666,
+          46.21581182899706
+        ]
+      ]
+    },
+    "grid_location": "I5"
+  },
+  {
+    "id": "121",
+    "old_name": "Gornji Grad",
+    "new_name": "Gornji Grad",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.806198972234231,
+          46.295717182410634
+        ]
+      ]
+    },
+    "grid_location": "J5"
+  },
+  {
+    "id": "122",
+    "old_name": "Bočna",
+    "new_name": "Bočna",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.85363257191256,
+          46.28917389037058
+        ]
+      ]
+    },
+    "grid_location": "K5"
+  },
+  {
+    "id": "123",
+    "old_name": "Rečica",
+    "new_name": "Rečica ob Savinji",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.923084550421482,
+          46.32364613417124
+        ]
+      ]
+    },
+    "grid_location": "K5"
+  },
+  {
+    "id": "124",
+    "old_name": "Motnik",
+    "new_name": "Motnik",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.887032082140477,
+          46.21465057605027
+        ]
+      ]
+    },
+    "grid_location": "K5"
+  },
+  {
+    "id": "125",
+    "old_name": "Trojane",
+    "new_name": "Trojane",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.884584713673865,
+          46.188038523664595
+        ]
+      ]
+    },
+    "grid_location": "K5"
+  },
+  {
+    "id": "126",
+    "old_name": "Polzela",
+    "new_name": "Polzela",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.072799140441758,
+          46.27962139134364
+        ]
+      ]
+    },
+    "grid_location": "L5"
+  },
+  {
+    "id": "127",
+    "old_name": "Dobrna",
+    "new_name": "Dobrna",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.226047668045476,
+          46.33505736799831
+        ]
+      ]
+    },
+    "grid_location": "M5"
+  },
+  {
+    "id": "128",
+    "old_name": "Nova Cerkev",
+    "new_name": "Nova Cerkev",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.285386343673986,
+          46.31254850882628
+        ]
+      ]
+    },
+    "grid_location": "M5"
+  },
+  {
+    "id": "129",
+    "old_name": "Dramlje",
+    "new_name": "Dramlje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.392771516806663,
+          46.27550323330939
+        ]
+      ]
+    },
+    "grid_location": "N5"
+  },
+  {
+    "id": "130",
+    "old_name": "Ponikve",
+    "new_name": "Ponikva",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.444947010190093,
+          46.2536620193888
+        ]
+      ]
+    },
+    "grid_location": "N5"
+  },
+  {
+    "id": "131",
+    "old_name": "Šent Jurij",
+    "new_name": "Šentjur",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.39461326499822,
+          46.214926713780585
+        ]
+      ]
+    },
+    "grid_location": "N5"
+  },
+  {
+    "id": "132",
+    "old_name": "Sladka Gora",
+    "new_name": "Sladka Gora",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.530029349520397,
+          46.26469183878586
+        ]
+      ]
+    },
+    "grid_location": "O5"
+  },
+  {
+    "id": "133",
+    "old_name": "Šmarje",
+    "new_name": "Šmarje pri Jelšah",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.518778461354854,
+          46.22899131598002
+        ]
+      ]
+    },
+    "grid_location": "O5"
+  },
+  {
+    "id": "134",
+    "old_name": "Gaberje",
+    "new_name": "Gabrje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.713671612006607,
+          46.239318876483125
+        ]
+      ]
+    },
+    "grid_location": "P5"
+  },
+  {
+    "id": "135",
+    "old_name": "Pregrada",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.753870974611436,
+          46.161162259231986
+        ]
+      ]
+    },
+    "grid_location": "P5"
+  },
+  {
+    "id": "136",
+    "old_name": "Gruškovec",
+    "new_name": "Gruškovec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.01470377430136,
+          46.33820273599677
+        ]
+      ]
+    },
+    "grid_location": "R5"
+  },
+  {
+    "id": "137",
+    "old_name": "Voča",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.108183039845464,
+          46.30014598713285
+        ]
+      ]
+    },
+    "grid_location": "R5"
+  },
+  {
+    "id": "138",
+    "old_name": "Maruševci",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.18549203243754,
+          46.281787739691104
+        ]
+      ]
+    },
+    "grid_location": "S5"
+  },
+  {
+    "id": "139",
+    "old_name": "Čargovec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.270099623685375,
+          46.28600025487435
+        ]
+      ]
+    },
+    "grid_location": "S5"
+  },
+  {
+    "id": "140",
+    "old_name": "Sveti Ilija pod Varaždinom",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.32446454054643,
+          46.24550645212048
+        ]
+      ]
+    },
+    "grid_location": null
+  },
+  {
+    "id": "141",
+    "old_name": "Varaždin",
+    "new_name": "Varaždin",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.337527122591574,
+          46.30795737117183
+        ]
+      ]
+    },
+    "grid_location": "S5"
+  },
+  {
+    "id": "142",
+    "old_name": "Biškupec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.335714852154037,
+          46.286162547192646
+        ]
+      ]
+    },
+    "grid_location": "T5"
+  },
+  {
+    "id": "143",
+    "old_name": "Imbrijovec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.460419472364098,
+          46.2558490654823
+        ]
+      ]
+    },
+    "grid_location": "T5"
+  },
+  {
+    "id": "144",
+    "old_name": "Varaždinske toplice",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.424807709147906,
+          46.20923736765285
+        ]
+      ]
+    },
+    "grid_location": "T5"
+  },
+  {
+    "id": "145",
+    "old_name": "Ljubeščica",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.390748719759248,
+          46.172731302589256
+        ]
+      ]
+    },
+    "grid_location": "T5"
+  },
+  {
+    "id": "146",
+    "old_name": "Ludbreg",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.617441704283355,
+          46.25175428440867
+        ]
+      ]
+    },
+    "grid_location": "U5"
+  },
+  {
+    "id": "147",
+    "old_name": "Čedad (Cividale)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.430575706138233,
+          46.090562585343214
+        ]
+      ]
+    },
+    "grid_location": "B6"
+  },
+  {
+    "id": "148",
+    "old_name": "Šent Peter v Benečiji",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.485700636390284,
+          46.12910494368158
+        ]
+      ]
+    },
+    "grid_location": "B6"
+  },
+  {
+    "id": "149",
+    "old_name": "Cerkno (Kirchheim)",
+    "new_name": "Cerkno",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.989090089316864,
+          46.12842663474195
+        ]
+      ]
+    },
+    "grid_location": "E6"
+  },
+  {
+    "id": "150",
+    "old_name": "Idrija",
+    "new_name": "Idrija",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.0250257217533,
+          46.0020073124469
+        ]
+      ]
+    },
+    "grid_location": "F6"
+  },
+  {
+    "id": "151",
+    "old_name": "Poljane",
+    "new_name": "Poljane nad Škofjo Loko",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.185822943609319,
+          46.1211065497678
+        ]
+      ]
+    },
+    "grid_location": "G6"
+  },
+  {
+    "id": "152",
+    "old_name": "Škofja Loka",
+    "new_name": "Škofja Loka",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.31465315640506,
+          46.16662175110724
+        ]
+      ]
+    },
+    "grid_location": "G6"
+  },
+  {
+    "id": "153",
+    "old_name": "Črni Vrh",
+    "new_name": "Črni Vrh",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.258897095874083,
+          46.08792136943835
+        ]
+      ]
+    },
+    "grid_location": "G6"
+  },
+  {
+    "id": "154",
+    "old_name": "Horjul",
+    "new_name": "Horjul",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.297420479300266,
+          46.02207596489398
+        ]
+      ]
+    },
+    "grid_location": "G6"
+  },
+  {
+    "id": "155",
+    "old_name": "Tacen",
+    "new_name": "Tacen",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.464798461105588,
+          46.11897593032325
+        ]
+      ]
+    },
+    "grid_location": "H6"
+  },
+  {
+    "id": "156",
+    "old_name": "Zgornja Šiška",
+    "new_name": "Zgornja Šiška",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.477710957309826,
+          46.076010829154136
+        ]
+      ]
+    },
+    "grid_location": "H6"
+  },
+  {
+    "id": "157",
+    "old_name": "Podgorica",
+    "new_name": "Podgorica pri Črnučah",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.585284445085986,
+          46.09629286700585
+        ]
+      ]
+    },
+    "grid_location": "I6"
+  },
+  {
+    "id": "158",
+    "old_name": "Ježica",
+    "new_name": "Ježica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.51424631478697,
+          46.09308982134042
+        ]
+      ]
+    },
+    "grid_location": "I6"
+  },
+  {
+    "id": "159",
+    "old_name": "Ljubljana (Lioubliána, Laibach)",
+    "new_name": "Ljubljana",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.506538855812357,
+          46.05128552656902
+        ]
+      ]
+    },
+    "grid_location": "I6"
+  },
+  {
+    "id": "160",
+    "old_name": "Zalog pri Ljubljani",
+    "new_name": "Zalog pri Ljubljani",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.613942797108127,
+          46.062955026722186
+        ]
+      ]
+    },
+    "grid_location": "I6"
+  },
+  {
+    "id": "161",
+    "old_name": "Vače",
+    "new_name": "Vače",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.838603414787817,
+          46.11859658243527
+        ]
+      ]
+    },
+    "grid_location": "K6"
+  },
+  {
+    "id": "162",
+    "old_name": "Litija",
+    "new_name": "Litija",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.832354167012454,
+          46.05698166211289
+        ]
+      ]
+    },
+    "grid_location": "K6"
+  },
+  {
+    "id": "163",
+    "old_name": "Kostrevnica",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.873556077152193,
+          46.026526083737906
+        ]
+      ]
+    },
+    "grid_location": "K6"
+  },
+  {
+    "id": "164",
+    "old_name": "Radeče",
+    "new_name": "Radeče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.181997313175911,
+          46.06557187318296
+        ]
+      ]
+    },
+    "grid_location": "M6"
+  },
+  {
+    "id": "165",
+    "old_name": "Globoko",
+    "new_name": "Globoko",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.206691044079541,
+          46.12297814520475
+        ]
+      ]
+    },
+    "grid_location": "M6"
+  },
+  {
+    "id": "165a",
+    "old_name": "Rimske Toplice",
+    "new_name": "Rimske Toplice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.193708112784176,
+          46.125002801068284
+        ]
+      ]
+    },
+    "grid_location": "M6"
+  },
+  {
+    "id": "166",
+    "old_name": "Laško",
+    "new_name": "Laško",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.232122713143054,
+          46.1660656862668
+        ]
+      ]
+    },
+    "grid_location": "M6"
+  },
+  {
+    "id": "167",
+    "old_name": "Lesično",
+    "new_name": "Lesično",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.519492789211217,
+          46.10205714529166
+        ]
+      ]
+    },
+    "grid_location": "O6"
+  },
+  {
+    "id": "168",
+    "old_name": "Podčetrtke",
+    "new_name": "Podčetrtek",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.597774801579101,
+          46.151897416016766
+        ]
+      ]
+    },
+    "grid_location": "O6"
+  },
+  {
+    "id": "169",
+    "old_name": "Poljana",
+    "new_name": "Poljana Sutlanska",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.617957334333578,
+          46.14031649766127
+        ]
+      ]
+    },
+    "grid_location": "O6"
+  },
+  {
+    "id": "170",
+    "old_name": "Sela",
+    "new_name": "Zagorska Sela",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.63462334666959,
+          46.09622638769125
+        ]
+      ]
+    },
+    "grid_location": "O6"
+  },
+  {
+    "id": "171",
+    "old_name": "Bizeljsko",
+    "new_name": "Bizeljsko",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.692421279527586,
+          46.01554662771638
+        ]
+      ]
+    },
+    "grid_location": "P6"
+  },
+  {
+    "id": "172",
+    "old_name": "Krapina",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.874803169551672,
+          46.15997728988423
+        ]
+      ]
+    },
+    "grid_location": "Q6"
+  },
+  {
+    "id": "173",
+    "old_name": "Zagorje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.892665354353342,
+          46.05181972855727
+        ]
+      ]
+    },
+    "grid_location": "Q6"
+  },
+  {
+    "id": "174",
+    "old_name": "Zlatar",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.07736035325059,
+          46.092656383247295
+        ]
+      ]
+    },
+    "grid_location": "R6"
+  },
+  {
+    "id": "175",
+    "old_name": "Zagorje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.191446139743682,
+          46.15262637124925
+        ]
+      ]
+    },
+    "grid_location": "S6"
+  },
+  {
+    "id": "176",
+    "old_name": "Budinščina",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.204665170714147,
+          46.12735655743862
+        ]
+      ]
+    },
+    "grid_location": "S6"
+  },
+  {
+    "id": "177",
+    "old_name": "Vrbovec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.237575482574442,
+          46.07327012646039
+        ]
+      ]
+    },
+    "grid_location": "S6"
+  },
+  {
+    "id": "178",
+    "old_name": "Zamladinec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.490670059099273,
+          46.08392619191971
+        ]
+      ]
+    },
+    "grid_location": "T6"
+  },
+  {
+    "id": "179",
+    "old_name": "Pod Kalnikom",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.470214875439932,
+          46.12785320111831
+        ]
+      ]
+    },
+    "grid_location": "T6"
+  },
+  {
+    "id": "180",
+    "old_name": "Vukovci",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.41878090958398,
+          46.10599592636584
+        ]
+      ]
+    },
+    "grid_location": "T6"
+  },
+  {
+    "id": "181",
+    "old_name": "Križevci",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.544823093193802,
+          46.024345065666935
+        ]
+      ]
+    },
+    "grid_location": "U6"
+  },
+  {
+    "id": "182",
+    "old_name": "Medana",
+    "new_name": "Medana",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.521315056215078,
+          45.984867674253586
+        ]
+      ]
+    },
+    "grid_location": "C7"
+  },
+  {
+    "id": "183",
+    "old_name": "Solkan",
+    "new_name": "Solkan",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.645361540922547,
+          45.96924177571465
+        ]
+      ]
+    },
+    "grid_location": "C7"
+  },
+  {
+    "id": "183a",
+    "old_name": "Dornberk",
+    "new_name": "Dornberk",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.73746979166538,
+          45.887415254378546
+        ]
+      ]
+    },
+    "grid_location": "D7"
+  },
+  {
+    "id": "184",
+    "old_name": "Ajdovščina",
+    "new_name": "Ajdovščina",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.90745435759654,
+          45.886793362764145
+        ]
+      ]
+    },
+    "grid_location": "E7"
+  },
+  {
+    "id": "185",
+    "old_name": "Vipava",
+    "new_name": "Vipava",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.962983418137917,
+          45.844450830563225
+        ]
+      ]
+    },
+    "grid_location": "E7"
+  },
+  {
+    "id": "186",
+    "old_name": "Hotedršica",
+    "new_name": "Hotedršica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.13974419811995,
+          45.93022717025894
+        ]
+      ]
+    },
+    "grid_location": "F7"
+  },
+  {
+    "id": "187",
+    "old_name": "Logatec",
+    "new_name": "Logatec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.229584956898632,
+          45.91649950243794
+        ]
+      ]
+    },
+    "grid_location": "G7"
+  },
+  {
+    "id": "188",
+    "old_name": "Vrhnika",
+    "new_name": "Vrhnika",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.296407770292568,
+          45.96556908260831
+        ]
+      ]
+    },
+    "grid_location": "G7"
+  },
+  {
+    "id": "189",
+    "old_name": "Borovnica",
+    "new_name": "Borovnica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.365579619921826,
+          45.91799121966689
+        ]
+      ]
+    },
+    "grid_location": "H7"
+  },
+  {
+    "id": "190",
+    "old_name": "Škofljica",
+    "new_name": "Škofljica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.569414925298503,
+          45.988006071506895
+        ]
+      ]
+    },
+    "grid_location": "I7"
+  },
+  {
+    "id": "191",
+    "old_name": "Zalog pri Šmarju",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.580751919787629,
+          45.97853970086413
+        ]
+      ]
+    },
+    "grid_location": "I7"
+  },
+  {
+    "id": "192",
+    "old_name": "Grosuplje",
+    "new_name": "Grosuplje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.659279780487982,
+          45.95452163008546
+        ]
+      ]
+    },
+    "grid_location": "I7"
+  },
+  {
+    "id": "193",
+    "old_name": "Rašica (Raščica)",
+    "new_name": "Rašica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.624866618348216,
+          45.853644168396016
+        ]
+      ]
+    },
+    "grid_location": "I7"
+  },
+  {
+    "id": "194",
+    "old_name": "Muljava",
+    "new_name": "Muljava",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.80073640411163,
+          45.902665046449606
+        ]
+      ]
+    },
+    "grid_location": "J7"
+  },
+  {
+    "id": "195",
+    "old_name": "Stična",
+    "new_name": "Stična",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.80733531979568,
+          45.95631554306698
+        ]
+      ]
+    },
+    "grid_location": "J7"
+  },
+  {
+    "id": "196",
+    "old_name": "Radohova vas",
+    "new_name": "Radohova vas",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.861736906989925,
+          45.94435134565968
+        ]
+      ]
+    },
+    "grid_location": "K7"
+  },
+  {
+    "id": "197",
+    "old_name": "Žužemberk",
+    "new_name": "Žužemberk",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.929778481516797,
+          45.831369607247645
+        ]
+      ]
+    },
+    "grid_location": "K7"
+  },
+  {
+    "id": "198",
+    "old_name": "Mirna Peč",
+    "new_name": "Mirna Peč",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.08320314783568,
+          45.8592584418815
+        ]
+      ]
+    },
+    "grid_location": "L7"
+  },
+  {
+    "id": "199",
+    "old_name": "Škocjan",
+    "new_name": "Škocjan",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.291455277093752,
+          45.906942291961016
+        ]
+      ]
+    },
+    "grid_location": "M7"
+  },
+  {
+    "id": "200",
+    "old_name": "Raka",
+    "new_name": "Raka",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.382060249327358,
+          45.92868044741701
+        ]
+      ]
+    },
+    "grid_location": "N7"
+  },
+  {
+    "id": "201",
+    "old_name": "Kostanjevica",
+    "new_name": "Kostanjevica na Krki",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.420661020040056,
+          45.84556234746302
+        ]
+      ]
+    },
+    "grid_location": "N7"
+  },
+  {
+    "id": "202",
+    "old_name": "Brestanica (Rajhenburg)",
+    "new_name": "Brestanica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.47105125978914,
+          45.991223331438775
+        ]
+      ]
+    },
+    "grid_location": "N7"
+  },
+  {
+    "id": "203",
+    "old_name": "Krško",
+    "new_name": "Krško",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.493807773392536,
+          45.956229654769395
+        ]
+      ]
+    },
+    "grid_location": "N7"
+  },
+  {
+    "id": "204",
+    "old_name": "Dobova",
+    "new_name": "Dobova",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.657871219933766,
+          45.89622452612833
+        ]
+      ]
+    },
+    "grid_location": "O7"
+  },
+  {
+    "id": "205",
+    "old_name": "Devin (Duino)",
+    "new_name": "Devin (Duino)",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.602806633152136,
+          45.77499879555594
+        ]
+      ]
+    },
+    "grid_location": "C8"
+  },
+  {
+    "id": "206",
+    "old_name": "Komen",
+    "new_name": "Komen",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.747697917852786,
+          45.816883365651805
+        ]
+      ]
+    },
+    "grid_location": "D8"
+  },
+  {
+    "id": "207",
+    "old_name": "Prosek",
+    "new_name": "Prosek (Prosecco)",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.734682643555809,
+          45.70905160047362
+        ]
+      ]
+    },
+    "grid_location": "D8"
+  },
+  {
+    "id": "208",
+    "old_name": "Tomaj",
+    "new_name": "Tomaj",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.853792115083035,
+          45.755013301155984
+        ]
+      ]
+    },
+    "grid_location": "E8"
+  },
+  {
+    "id": "209",
+    "old_name": "Sežana",
+    "new_name": "Sežana",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.864588850702809,
+          45.70694788871661
+        ]
+      ]
+    },
+    "grid_location": "E8"
+  },
+  {
+    "id": "210",
+    "old_name": "Senožeče",
+    "new_name": "Senožeče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.038731673958258,
+          45.71925291376834
+        ]
+      ]
+    },
+    "grid_location": "F8"
+  },
+  {
+    "id": "211",
+    "old_name": "Košana",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.119596967691761,
+          45.663960171658054
+        ]
+      ]
+    },
+    "grid_location": "F8"
+  },
+  {
+    "id": "212",
+    "old_name": "Šent Peter na Pivki (Pivka)",
+    "new_name": "Pivka",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.196938483305576,
+          45.68219004347481
+        ]
+      ]
+    },
+    "grid_location": "G8"
+  },
+  {
+    "id": "213",
+    "old_name": "Postojna (Postumia, Adelsberg)",
+    "new_name": "Postojna",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.214784610159226,
+          45.7732658514486
+        ]
+      ]
+    },
+    "grid_location": "G8"
+  },
+  {
+    "id": "214",
+    "old_name": "Rakek",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.317762427192894,
+          45.81350359838298
+        ]
+      ]
+    },
+    "grid_location": "G8"
+  },
+  {
+    "id": "215",
+    "old_name": "Begunje",
+    "new_name": "Begunje pri Cerknici",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.38329400965601,
+          45.81727493494757
+        ]
+      ]
+    },
+    "grid_location": "H8"
+  },
+  {
+    "id": "216",
+    "old_name": "Lož",
+    "new_name": "Lož",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.469187380832073,
+          45.723533106723
+        ]
+      ]
+    },
+    "grid_location": "H8"
+  },
+  {
+    "id": "217",
+    "old_name": "Lužarji",
+    "new_name": "Lužarji",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.554112548305982,
+          45.80214003649822
+        ]
+      ]
+    },
+    "grid_location": "I8"
+  },
+  {
+    "id": "218",
+    "old_name": "Podsmreka",
+    "new_name": "Podsmreka pri Velikih Laščah",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.605323202605357,
+          45.82799920411112
+        ]
+      ]
+    },
+    "grid_location": "I8"
+  },
+  {
+    "id": "219",
+    "old_name": "Spodnje Retnje",
+    "new_name": "Dolnje Retje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.652431038375171,
+          45.825194920319824
+        ]
+      ]
+    },
+    "grid_location": "I8"
+  },
+  {
+    "id": "220",
+    "old_name": "Šegova vas",
+    "new_name": "Šegova vas",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.58687105425573,
+          45.69670112011974
+        ]
+      ]
+    },
+    "grid_location": "I8"
+  },
+  {
+    "id": "221",
+    "old_name": "Sušje",
+    "new_name": "Sušje",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.68633581044439,
+          45.75877772507688
+        ]
+      ]
+    },
+    "grid_location": "J8"
+  },
+  {
+    "id": "222",
+    "old_name": "Ribnica",
+    "new_name": "Ribnica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.727726636215472,
+          45.738698498963196
+        ]
+      ]
+    },
+    "grid_location": "J8"
+  },
+  {
+    "id": "223",
+    "old_name": "Novo Mesto",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.170283052694046,
+          45.80290605035108
+        ]
+      ]
+    },
+    "grid_location": "M8"
+  },
+  {
+    "id": "224",
+    "old_name": "Regrča vas",
+    "new_name": "Regrča vas",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.171503193472397,
+          45.785222504630674
+        ]
+      ]
+    },
+    "grid_location": "M8"
+  },
+  {
+    "id": "225",
+    "old_name": "Metlika",
+    "new_name": "Metlika",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.318455227239506,
+          45.6494686978208
+        ]
+      ]
+    },
+    "grid_location": "M8"
+  },
+  {
+    "id": "226",
+    "old_name": "Slamna vas",
+    "new_name": "Slamna vas",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.33531304300113,
+          45.67415995403778
+        ]
+      ]
+    },
+    "grid_location": "N8"
+  },
+  {
+    "id": "227",
+    "old_name": "Sošice",
+    "new_name": "Sošice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.381305077485568,
+          45.75068237369876
+        ]
+      ]
+    },
+    "grid_location": "N8"
+  },
+  {
+    "id": "228",
+    "old_name": "Žumberak",
+    "new_name": "Žumberak",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.415154008371605,
+          45.76710248370849
+        ]
+      ]
+    },
+    "grid_location": "N8"
+  },
+  {
+    "id": "229",
+    "old_name": "Prigorje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.594692412969327,
+          45.72297965396988
+        ]
+      ]
+    },
+    "grid_location": "O8"
+  },
+  {
+    "id": "230",
+    "old_name": "Prigorje",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.65372691098456,
+          45.72891045438849
+        ]
+      ]
+    },
+    "grid_location": "O8"
+  },
+  {
+    "id": "231",
+    "old_name": "Vrbovec",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.764538008727898,
+          45.82450674816021
+        ]
+      ]
+    },
+    "grid_location": "P8"
+  },
+  {
+    "id": "232",
+    "old_name": "Marinkovci",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.503643589807503,
+          45.805484327785706
+        ]
+      ]
+    },
+    "grid_location": "U8"
+  },
+  {
+    "id": "233",
+    "old_name": "Sveti Anton",
+    "new_name": "Sveti Anton",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.81744856641547,
+          45.53048894583293
+        ]
+      ]
+    },
+    "grid_location": "D9"
+  },
+  {
+    "id": "234",
+    "old_name": "Skadančina (Skadanščina)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.009495257776098,
+          45.548115789731185
+        ]
+      ]
+    },
+    "grid_location": "F9"
+  },
+  {
+    "id": "235",
+    "old_name": "Obrov",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.087058228873369,
+          45.54419902789877
+        ]
+      ]
+    },
+    "grid_location": "F9"
+  },
+  {
+    "id": "236",
+    "old_name": "Podgrad",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.146371549349121,
+          45.52408747475521
+        ]
+      ]
+    },
+    "grid_location": "F9"
+  },
+  {
+    "id": "237",
+    "old_name": "Spodnje Bitnje",
+    "new_name": "Dolnja Bitnja",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.18107736393422,
+          45.609598222711526
+        ]
+      ]
+    },
+    "grid_location": "G9"
+  },
+  {
+    "id": "238",
+    "old_name": "Račice",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.162494061833847,
+          45.51509199203737
+        ]
+      ]
+    },
+    "grid_location": "G9"
+  },
+  {
+    "id": "239",
+    "old_name": "Kilovče",
+    "new_name": "Kilovče",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.18656313212788,
+          45.619363245628705
+        ]
+      ]
+    },
+    "grid_location": "G9"
+  },
+  {
+    "id": "240",
+    "old_name": "Osilnica",
+    "new_name": "Osilnica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.698411264868035,
+          45.52908470865049
+        ]
+      ]
+    },
+    "grid_location": "J9"
+  },
+  {
+    "id": "241",
+    "old_name": "Semič",
+    "new_name": "Semič",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.1821894643871,
+          45.65156415569532
+        ]
+      ]
+    },
+    "grid_location": "M9"
+  },
+  {
+    "id": "242",
+    "old_name": "Dragatuš",
+    "new_name": "Dragatuš",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.177036918797693,
+          45.520780987669994
+        ]
+      ]
+    },
+    "grid_location": "M9"
+  },
+  {
+    "id": "243",
+    "old_name": "Adlešiči",
+    "new_name": "Adlešiči",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.311471715683734,
+          45.52239192664453
+        ]
+      ]
+    },
+    "grid_location": "M9"
+  },
+  {
+    "id": "244",
+    "old_name": "Marindol",
+    "new_name": "Marindol",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.330995268842434,
+          45.50425790852479
+        ]
+      ]
+    },
+    "grid_location": "M9"
+  },
+  {
+    "id": "245",
+    "old_name": "Milič Selo",
+    "new_name": "Miliči",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.358975339709394,
+          45.49292588392922
+        ]
+      ]
+    },
+    "grid_location": "N10"
+  },
+  {
+    "id": "246",
+    "old_name": "Stativo",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.460367837012361,
+          45.51181997881676
+        ]
+      ]
+    },
+    "grid_location": "N9"
+  },
+  {
+    "id": "247",
+    "old_name": "Karlovec",
+    "new_name": "Karlovec",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.548644404069814,
+          45.48591700649828
+        ]
+      ]
+    },
+    "grid_location": "O10"
+  },
+  {
+    "id": "248",
+    "old_name": "Prodani",
+    "new_name": "Prodani",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.983372013180293,
+          45.37531058325757
+        ]
+      ]
+    },
+    "grid_location": "E10"
+  },
+  {
+    "id": "249",
+    "old_name": "Lipa",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.304021548367695,
+          45.46673124789376
+        ]
+      ]
+    },
+    "grid_location": "G10"
+  },
+  {
+    "id": "250",
+    "old_name": "Klana",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.372951998497168,
+          45.44301032424374
+        ]
+      ]
+    },
+    "grid_location": "H10"
+  },
+  {
+    "id": "251",
+    "old_name": "Fiume (Rijeka, Reka)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.43036084288576,
+          45.33452677176808
+        ]
+      ]
+    },
+    "grid_location": "H10"
+  },
+  {
+    "id": "252",
+    "old_name": "Delnice",
+    "new_name": "Delnice",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.800238122834434,
+          45.39681401735708
+        ]
+      ]
+    },
+    "grid_location": "J10"
+  },
+  {
+    "id": "253",
+    "old_name": "Brod na Kolpi",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.853614111263704,
+          45.46179021162458
+        ]
+      ]
+    },
+    "grid_location": "K10"
+  },
+  {
+    "id": "254",
+    "old_name": "Ravna Gora",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.938149995365489,
+          45.37351056356532
+        ]
+      ]
+    },
+    "grid_location": "K10"
+  },
+  {
+    "id": "255",
+    "old_name": "Vrbovsko",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.08045637376842,
+          45.37622773405654
+        ]
+      ]
+    },
+    "grid_location": null
+  },
+  {
+    "id": "256",
+    "old_name": "Vinica",
+    "new_name": "Vinica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.25357569380621,
+          45.46103608075386
+        ]
+      ]
+    },
+    "grid_location": "L10"
+  },
+  {
+    "id": "257",
+    "old_name": "Sveti Ivan",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.764220276738113,
+          45.234205626498294
+        ]
+      ]
+    },
+    "grid_location": "D11"
+  },
+  {
+    "id": "258",
+    "old_name": "Pazin (Pisino)",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          13.936465970836723,
+          45.2387514104347
+        ]
+      ]
+    },
+    "grid_location": "E11"
+  },
+  {
+    "id": "259",
+    "old_name": "Grobnik",
+    "new_name": "Grobnik",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.093812094657977,
+          45.23742484694913
+        ]
+      ]
+    },
+    "grid_location": "F11"
+  },
+  {
+    "id": "260",
+    "old_name": "Lovran",
+    "new_name": "Lovran",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.275147487549019,
+          45.293684374040126
+        ]
+      ]
+    },
+    "grid_location": "G11"
+  },
+  {
+    "id": "261",
+    "old_name": "Krasica",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.554046499573685,
+          45.30999122676307
+        ]
+      ]
+    },
+    "grid_location": "I11"
+  },
+  {
+    "id": "262",
+    "old_name": "Omišalj",
+    "new_name": "Omišalj",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.554899334107011,
+          45.21154300821906
+        ]
+      ]
+    },
+    "grid_location": "I11"
+  },
+  {
+    "id": "263",
+    "old_name": "Dobrinj",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.603820281956502,
+          45.130141831754095
+        ]
+      ]
+    },
+    "grid_location": "I12"
+  },
+  {
+    "id": "264",
+    "old_name": "Crikvenica",
+    "new_name": "Crikvenica",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.68960344266422,
+          45.17456785067747
+        ]
+      ]
+    },
+    "grid_location": "J11"
+  },
+  {
+    "id": "265",
+    "old_name": "Lič",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.718911387688411,
+          45.27607010514292
+        ]
+      ]
+    },
+    "grid_location": "J11"
+  },
+  {
+    "id": "266",
+    "old_name": "Mrkopalj",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.853450959323148,
+          45.31550120396273
+        ]
+      ]
+    },
+    "grid_location": "K11"
+  },
+  {
+    "id": "267",
+    "old_name": "Oštarije",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.27527881020695,
+          45.225000874325794
+        ]
+      ]
+    },
+    "grid_location": "M11"
+  },
+  {
+    "id": "268",
+    "old_name": "Dubica",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.800892246106052,
+          45.189277649338436
+        ]
+      ]
+    },
+    "grid_location": "V11"
+  },
+  {
+    "id": "269",
+    "old_name": "Barban",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.016881578479754,
+          45.06449999291367
+        ]
+      ]
+    },
+    "grid_location": "E12"
+  },
+  {
+    "id": "270",
+    "old_name": "Beli",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.355138636456083,
+          45.110688199644606
+        ]
+      ]
+    },
+    "grid_location": "H12"
+  },
+  {
+    "id": "271",
+    "old_name": "Dubašnica",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.527382336836771,
+          45.12196626892824
+        ]
+      ]
+    },
+    "grid_location": "H12"
+  },
+  {
+    "id": "272",
+    "old_name": "Risika",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.645205347467547,
+          45.10562336807718
+        ]
+      ]
+    },
+    "grid_location": "I12"
+  },
+  {
+    "id": "273",
+    "old_name": "Vrbnik",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.67448284656537,
+          45.075399655875685
+        ]
+      ]
+    },
+    "grid_location": "J12"
+  },
+  {
+    "id": "274",
+    "old_name": "Novi",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.788804396913962,
+          45.128660164725105
+        ]
+      ]
+    },
+    "grid_location": "J12"
+  },
+  {
+    "id": "275",
+    "old_name": "Vrnograč",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          15.953824582273397,
+          45.163229081776585
+        ]
+      ]
+    },
+    "grid_location": "Q12"
+  },
+  {
+    "id": "276",
+    "old_name": "Cres (Cherso)",
+    "new_name": "Cres",
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.410091717051557,
+          44.959005428298724
+        ]
+      ]
+    },
+    "grid_location": "H13"
+  },
+  {
+    "id": "277",
+    "old_name": "Otoka",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          16.18231015667388,
+          44.95864660508332
+        ]
+      ]
+    },
+    "grid_location": "R13"
+  },
+  {
+    "id": "278",
+    "old_name": "Uprava Osorja",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.393399529524768,
+          44.69386902970384
+        ]
+      ]
+    },
+    "grid_location": "H13"
+  },
+  {
+    "id": "279",
+    "old_name": "Uprava Raba in Silve",
+    "new_name": null,
+    "point_geometry": {
+      "type": "MultiPoint",
+      "coordinates": [
+        [
+          14.759573333850918,
+          44.75751628797759
+        ]
+      ]
+    },
+    "grid_location": "J13"
+  }
+]
