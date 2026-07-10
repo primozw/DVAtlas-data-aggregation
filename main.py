@@ -468,14 +468,18 @@ def collect_point_data(
     stats: dict[str, Any],
 ) -> dict[tuple[int, str], str]:
     """
-    Prebere vse *_SJ.json datoteke.
+    Prebere vse *_SJ.json in *_SJ.geojson datoteke.
 
     Vrne lookup:
     (map_id, place_id) -> composed_area_id, npr. (4, "008") -> "4_3"
     """
     point_area_lookup: dict[tuple[int, str], str] = {}
 
-    for path in sorted(geojson_dir.glob("*_SJ.json")):
+    point_paths = sorted(geojson_dir.glob("*_SJ.json")) + sorted(
+        geojson_dir.glob("*_SJ.geojson")
+    )
+
+    for path in point_paths:
         data = load_geojson(path)
         features = data.get("features", [])
         file_point_count = 0
@@ -546,7 +550,7 @@ def collect_area_data(
     point_area_lookup: dict[tuple[int, str], str],
     stats: dict[str, Any],
 ) -> dict[str, dict[str, Any]]:
-    """Prebere vse področne *.json datoteke in jih poveže s točkami."""
+    """Prebere vse področne *.json in *.geojson datoteke ter jih poveže s točkami."""
     areas: dict[str, dict[str, Any]] = {}
 
     places_by_area: dict[str, list[str]] = defaultdict(list)
@@ -554,8 +558,12 @@ def collect_area_data(
     for (_map_id, place_id), composed_area_id in point_area_lookup.items():
         places_by_area[composed_area_id].append(place_id)
 
-    for path in sorted(geojson_dir.glob("*.json")):
-        if path.name.endswith("_SJ.json"):
+    area_paths = sorted(geojson_dir.glob("*.json")) + sorted(
+        geojson_dir.glob("*.geojson")
+    )
+
+    for path in area_paths:
+        if path.name.endswith("_SJ.json") or path.name.endswith("_SJ.geojson"):
             continue
 
         data = load_geojson(path)
@@ -592,7 +600,6 @@ def collect_area_data(
                 "map_id": map_id,
                 # area_id ohrani originalni obm_ID iz GeoJSON.
                 # Sestavljeni ključ za povezovanje je v polju id.
-                "area_id": original_area_id,
                 "geometry": feature.get("geometry"),
                 "places": place_ids,
             }
@@ -662,7 +669,6 @@ def read_reflections_from_excel(
                 continue
 
             rows_read += 1
-
             if place_id is None or map_id is None:
                 stats["invalid_reflection_rows"].append(
                     {
@@ -880,7 +886,7 @@ def parse_args(args: list[str] | None = None) -> argparse.Namespace:
         "--geojson-dir",
         type=Path,
         default=Path("geojson"),
-        help="Mapa z GeoJSON datotekami. Vsebuje *.json in *_SJ.json.",
+        help="Mapa z GeoJSON datotekami. Vsebuje *.json, *.geojson, *_SJ.json in *_SJ.geojson.",
     )
     parser.add_argument(
         "--output-dir",
