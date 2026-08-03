@@ -1,6 +1,10 @@
+import tempfile
 import unittest
+from pathlib import Path
 
-from main import finalize_stats, new_stats
+import openpyxl
+
+from main import export_stats_report, finalize_stats, new_stats
 
 
 class FinalizeStatsTest(unittest.TestCase):
@@ -33,6 +37,48 @@ class FinalizeStatsTest(unittest.TestCase):
         finalize_stats(places, maps, {}, [], stats)
 
         self.assertEqual(stats["summary"]["maps"], 2)
+
+    def test_export_stats_report_includes_geometry_conflicts_sheet(self) -> None:
+        stats = new_stats()
+        stats["geometry_conflicts"].append(
+            {
+                "place_id": "001",
+                "place_name": "Kranj",
+                "map_id": 5,
+                "file": "sample.geojson",
+                "existing_geometry": {"type": "Point", "coordinates": [1.0, 2.0]},
+                "new_geometry": {"type": "Point", "coordinates": [3.0, 4.0]},
+            }
+        )
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            output_path = Path(tmpdir) / "stats_report.xlsx"
+            export_stats_report(stats, output_path)
+            workbook = openpyxl.load_workbook(output_path, data_only=True)
+            sheet = workbook["Geometry conflicts"]
+            rows = list(sheet.iter_rows(values_only=True))
+
+        self.assertEqual(
+            rows[0],
+            (
+                "place_id",
+                "place_name",
+                "map_id",
+                "source_file",
+                "existing_geometry_type",
+                "new_geometry_type",
+                "existing_coordinates",
+                "new_coordinates",
+            ),
+        )
+        self.assertEqual(rows[1][0], "001")
+        self.assertEqual(rows[1][1], "Kranj")
+        self.assertEqual(rows[1][2], 5)
+        self.assertEqual(rows[1][3], "sample.geojson")
+        self.assertEqual(rows[1][4], "Point")
+        self.assertEqual(rows[1][5], "Point")
+        self.assertEqual(rows[1][6], "[1.0, 2.0]")
+        self.assertEqual(rows[1][7], "[3.0, 4.0]")
 
 
 if __name__ == "__main__":

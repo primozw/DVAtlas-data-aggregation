@@ -2336,6 +2336,8 @@
   "geometry_conflicts": [
     {
       "place_id": "090",
+      "place_name": "Ormož",
+      "map_id": 24,
       "file": "24_cerkev_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2358,6 +2360,8 @@
     },
     {
       "place_id": "119",
+      "place_name": "Stranje",
+      "map_id": 24,
       "file": "24_cerkev_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2380,6 +2384,8 @@
     },
     {
       "place_id": "167",
+      "place_name": "Lesično",
+      "map_id": 24,
       "file": "24_cerkev_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2402,6 +2408,8 @@
     },
     {
       "place_id": "173",
+      "place_name": "Zagorje",
+      "map_id": 24,
       "file": "24_cerkev_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2424,6 +2432,8 @@
     },
     {
       "place_id": "176",
+      "place_name": "Budinščica",
+      "map_id": 24,
       "file": "24_cerkev_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2446,6 +2456,8 @@
     },
     {
       "place_id": "090",
+      "place_name": "Ormož",
+      "map_id": 46,
       "file": "46_naju_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2468,6 +2480,8 @@
     },
     {
       "place_id": "119",
+      "place_name": "Stranje",
+      "map_id": 46,
       "file": "46_naju_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2490,6 +2504,8 @@
     },
     {
       "place_id": "167",
+      "place_name": "Lesično",
+      "map_id": 46,
       "file": "46_naju_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2512,6 +2528,8 @@
     },
     {
       "place_id": "173",
+      "place_name": "Zagorje",
+      "map_id": 0,
       "file": "46_naju_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2534,6 +2552,8 @@
     },
     {
       "place_id": "176",
+      "place_name": "Budinščica",
+      "map_id": 0,
       "file": "46_naju_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2556,6 +2576,8 @@
     },
     {
       "place_id": "090",
+      "place_name": "Ormož",
+      "map_id": 49,
       "file": "49_njuna_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2578,6 +2600,8 @@
     },
     {
       "place_id": "119",
+      "place_name": "Stranje",
+      "map_id": 49,
       "file": "49_njuna_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2600,6 +2624,8 @@
     },
     {
       "place_id": "167",
+      "place_name": "Lesično",
+      "map_id": 49,
       "file": "49_njuna_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2622,6 +2648,8 @@
     },
     {
       "place_id": "173",
+      "place_name": "Zagorje",
+      "map_id": 0,
       "file": "49_njuna_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",
@@ -2644,6 +2672,8 @@
     },
     {
       "place_id": "176",
+      "place_name": "Budinščica",
+      "map_id": 0,
       "file": "49_njuna_SJ.geojson",
       "existing_geometry": {
         "type": "MultiPoint",

@@ -190,6 +190,25 @@ def write_table(
             cell.alignment = Alignment(vertical="top", wrap_text=True)
 
 
+def format_geometry_type(geometry: Any) -> str:
+    if isinstance(geometry, dict):
+        return str(geometry.get("type", ""))
+    return ""
+
+
+def format_geometry_coordinates(geometry: Any) -> str:
+    if geometry is None:
+        return ""
+
+    if isinstance(geometry, dict):
+        coordinates = geometry.get("coordinates")
+        if coordinates is None:
+            return json.dumps(geometry, ensure_ascii=False)
+        return json.dumps(coordinates, ensure_ascii=False)
+
+    return str(geometry)
+
+
 def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
     """Ustvari Excel poročilo stats_report.xlsx iz stats slovarja."""
     workbook = openpyxl.Workbook()
@@ -270,6 +289,36 @@ def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
         invalid_rows_sheet,
         ["sheet", "row", "place_id", "map_id", "reflection_text"],
         invalid_rows,
+    )
+
+    geometry_conflicts_sheet = workbook.create_sheet("Geometry conflicts")
+    geometry_conflict_rows: list[list[Any]] = []
+    for item in stats.get("geometry_conflicts", []):
+        geometry_conflict_rows.append(
+            [
+                item.get("place_id"),
+                item.get("place_name"),
+                item.get("map_id"),
+                item.get("file"),
+                format_geometry_type(item.get("existing_geometry")),
+                format_geometry_type(item.get("new_geometry")),
+                format_geometry_coordinates(item.get("existing_geometry")),
+                format_geometry_coordinates(item.get("new_geometry")),
+            ]
+        )
+    write_table(
+        geometry_conflicts_sheet,
+        [
+            "place_id",
+            "place_name",
+            "map_id",
+            "source_file",
+            "existing_geometry_type",
+            "new_geometry_type",
+            "existing_coordinates",
+            "new_coordinates",
+        ],
+        geometry_conflict_rows,
     )
 
     geojson_sheet = workbook.create_sheet("GeoJSON files")
@@ -515,6 +564,8 @@ def collect_point_data(
                     stats["geometry_conflicts"].append(
                         {
                             "place_id": place_id,
+                            "place_name": clean_value(properties.get("Ime_kraja")),
+                            "map_id": map_id,
                             "file": path.name,
                             "existing_geometry": existing_geometry,
                             "new_geometry": geometry,
