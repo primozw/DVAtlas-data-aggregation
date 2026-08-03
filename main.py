@@ -792,7 +792,7 @@ def finalize_stats(
 
     stats["summary"] = {
         "places": len(places),
-        "maps": len(maps),
+        "maps": len(stats["maps"]),
         "areas": len(areas),
         "reflections": len(reflections),
         "places_without_point_geometry": len(stats["missing_point_geometry"]),
