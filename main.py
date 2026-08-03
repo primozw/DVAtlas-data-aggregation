@@ -252,6 +252,34 @@ def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
         map_rows,
     )
 
+    missing_maps_geometry_sheet = workbook.create_sheet("Missing maps geometry")
+    missing_maps_geometry_rows: list[list[Any]] = []
+    for item in sorted(
+        stats.get("missing_maps_geometry", []), key=lambda row: int(row["map_id"])
+    ):
+        missing_maps_geometry_rows.append(
+            [
+                int(item.get("map_id")),
+                item.get("missing_point_or_link_rows", 0),
+                item.get("missing_area_geometry_rows", 0),
+                json.dumps(item.get("place_ids", []), ensure_ascii=False),
+                json.dumps(item.get("area_ids", []), ensure_ascii=False),
+                json.dumps(item.get("source_sheets", []), ensure_ascii=False),
+            ]
+        )
+    write_table(
+        missing_maps_geometry_sheet,
+        [
+            "map_id",
+            "missing_point_or_link_rows",
+            "missing_area_geometry_rows",
+            "place_ids",
+            "area_ids",
+            "source_sheets",
+        ],
+        missing_maps_geometry_rows,
+    )
+
     areas_sheet = workbook.create_sheet("Areas")
     area_rows: list[list[Any]] = []
     for map_id, map_stats in sorted(
@@ -869,6 +897,7 @@ def new_stats() -> dict[str, Any]:
         "missing_area_geometry": [],
         "missing_area_for_reflection": [],
         "missing_area_geometry_for_reflection": [],
+        "missing_maps_geometry": [],
         "invalid_reflection_rows": [],
         "summary": {},
     }
@@ -888,6 +917,67 @@ def finalize_stats(
     for map_id, map_stats in stats["maps"].items():
         map_stats["points_by_area"] = dict(map_stats["points_by_area"])
 
+    missing_maps_geometry: dict[str, dict[str, Any]] = {}
+
+    def ensure_missing_map_entry(map_id: int | None) -> dict[str, Any] | None:
+        if map_id is None:
+            return None
+
+        map_key = str(map_id)
+        entry = missing_maps_geometry.setdefault(
+            map_key,
+            {
+                "map_id": map_id,
+                "missing_point_or_link_rows": 0,
+                "missing_area_geometry_rows": 0,
+                "place_ids": set(),
+                "area_ids": set(),
+                "source_sheets": set(),
+            },
+        )
+        return entry
+
+    for item in stats["missing_area_for_reflection"]:
+        entry = ensure_missing_map_entry(item.get("map_id"))
+        if entry is None:
+            continue
+        entry["missing_point_or_link_rows"] += 1
+        place_id = item.get("place_id")
+        if place_id is not None:
+            entry["place_ids"].add(place_id)
+        sheet_name = item.get("sheet")
+        if sheet_name is not None:
+            entry["source_sheets"].add(sheet_name)
+
+    for item in stats["missing_area_geometry_for_reflection"]:
+        entry = ensure_missing_map_entry(item.get("map_id"))
+        if entry is None:
+            continue
+        entry["missing_area_geometry_rows"] += 1
+        place_id = item.get("place_id")
+        if place_id is not None:
+            entry["place_ids"].add(place_id)
+        area_id = item.get("area_id")
+        if area_id is not None:
+            entry["area_ids"].add(area_id)
+        sheet_name = item.get("sheet")
+        if sheet_name is not None:
+            entry["source_sheets"].add(sheet_name)
+
+    stats["missing_maps_geometry"] = [
+        {
+            "map_id": entry["map_id"],
+            "missing_point_or_link_rows": entry["missing_point_or_link_rows"],
+            "missing_area_geometry_rows": entry["missing_area_geometry_rows"],
+            "place_ids": sorted(entry["place_ids"]),
+            "area_ids": sorted(entry["area_ids"]),
+            "source_sheets": sorted(entry["source_sheets"]),
+        }
+        for entry in sorted(
+            missing_maps_geometry.values(), key=lambda item: item["map_id"]
+        )
+    ]
+
     stats["summary"] = {
         "places": len(places),
         "maps": len(stats["maps"]),
@@ -896,6 +986,7 @@ def finalize_stats(
         "places_without_point_geometry": len(stats["missing_point_geometry"]),
         "geometry_conflicts": len(stats["geometry_conflicts"]),
         "missing_area_geometry": len(stats["missing_area_geometry"]),
+        "missing_maps_geometry": len(stats["missing_maps_geometry"]),
         "missing_area_for_reflection": len(stats["missing_area_for_reflection"]),
         "invalid_reflection_rows": len(stats["invalid_reflection_rows"]),
     }
