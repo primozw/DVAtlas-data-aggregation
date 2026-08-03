@@ -342,6 +342,26 @@ def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
         missing_area_detail_rows,
     )
 
+    missing_area_files_sheet = workbook.create_sheet("Missing area files")
+    missing_area_files_rows: list[list[Any]] = []
+    for item in stats.get("missing_area_geometry", []):
+        area_id = item.get("area_id")
+        if area_id is None:
+            continue
+        map_id = str(area_id).split("_", 1)[0]
+        missing_area_files_rows.append(
+            [
+                int(map_id) if str(map_id).isdigit() else map_id,
+                area_id,
+                "No matching area geometry found in area GeoJSON files",
+            ]
+        )
+    write_table(
+        missing_area_files_sheet,
+        ["map_id", "area_id", "reason"],
+        missing_area_files_rows,
+    )
+
     geojson_sheet = workbook.create_sheet("GeoJSON files")
     geojson_rows: list[list[Any]] = []
     for filename, file_stats in sorted(stats.get("geojson_point_files", {}).items()):

@@ -100,6 +100,30 @@ class FinalizeStatsTest(unittest.TestCase):
         self.assertEqual(rows[0], ("area_id", "map_id", "places", "source_files"))
         self.assertEqual(rows[1][3], '["points_a.geojson", "points_b.geojson"]')
 
+    def test_export_stats_report_includes_missing_area_files_sheet(self) -> None:
+        stats = new_stats()
+        stats["missing_area_geometry"].append(
+            {
+                "area_id": "51_6",
+                "places": ["001"],
+                "source_files": ["51_njiju_SJ.geojson"],
+            }
+        )
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            output_path = Path(tmpdir) / "stats_report.xlsx"
+            export_stats_report(stats, output_path)
+            workbook = openpyxl.load_workbook(output_path, data_only=True)
+            sheet = workbook["Missing area files"]
+            rows = list(sheet.iter_rows(values_only=True))
+
+        self.assertEqual(rows[0], ("map_id", "area_id", "reason"))
+        self.assertEqual(rows[1][0], 51)
+        self.assertEqual(rows[1][1], "51_6")
+        self.assertEqual(
+            rows[1][2], "No matching area geometry found in area GeoJSON files"
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
