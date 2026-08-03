@@ -321,6 +321,27 @@ def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
         geometry_conflict_rows,
     )
 
+    missing_area_details_sheet = workbook.create_sheet("Missing area details")
+    missing_area_detail_rows: list[list[Any]] = []
+    for item in stats.get("missing_area_geometry", []):
+        area_id = item.get("area_id")
+        map_id = None
+        if area_id is not None:
+            map_id = str(area_id).split("_", 1)[0]
+        missing_area_detail_rows.append(
+            [
+                item.get("area_id"),
+                map_id,
+                json.dumps(item.get("places", []), ensure_ascii=False),
+                json.dumps(item.get("source_files", []), ensure_ascii=False),
+            ]
+        )
+    write_table(
+        missing_area_details_sheet,
+        ["area_id", "map_id", "places", "source_files"],
+        missing_area_detail_rows,
+    )
+
     geojson_sheet = workbook.create_sheet("GeoJSON files")
     geojson_rows: list[list[Any]] = []
     for filename, file_stats in sorted(stats.get("geojson_point_files", {}).items()):
@@ -515,7 +536,7 @@ def collect_point_data(
     geojson_dir: Path,
     places: dict[str, dict[str, Any]],
     stats: dict[str, Any],
-) -> dict[tuple[int, str], str]:
+) -> tuple[dict[tuple[int, str], str], dict[str, set[str]]]:
     """
     Prebere vse *_SJ.json in *_SJ.geojson datoteke.
 
@@ -523,6 +544,7 @@ def collect_point_data(
     (map_id, place_id) -> composed_area_id, npr. (4, "008") -> "4_3"
     """
     point_area_lookup: dict[tuple[int, str], str] = {}
+    source_files_by_area: dict[str, set[str]] = defaultdict(set)
 
     point_paths = sorted(geojson_dir.glob("*_SJ.json")) + sorted(
         geojson_dir.glob("*_SJ.geojson")
@@ -583,6 +605,7 @@ def collect_point_data(
 
             composed_area_id = f"{map_id}_{original_area_id}"
             point_area_lookup[(map_id, place_id)] = composed_area_id
+            source_files_by_area[composed_area_id].add(path.name)
 
             map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
             map_stats["points"] += 1
@@ -593,12 +616,13 @@ def collect_point_data(
             "valid_points": file_point_count,
         }
 
-    return point_area_lookup
+    return point_area_lookup, source_files_by_area
 
 
 def collect_area_data(
     geojson_dir: Path,
     point_area_lookup: dict[tuple[int, str], str],
+    source_files_by_area: dict[str, set[str]],
     stats: dict[str, Any],
 ) -> dict[str, dict[str, Any]]:
     """Prebere vse področne *.json in *.geojson datoteke ter jih poveže s točkami."""
@@ -673,6 +697,9 @@ def collect_area_data(
                 {
                     "area_id": composed_area_id,
                     "places": sorted(set(place_ids)),
+                    "source_files": sorted(
+                        source_files_by_area.get(composed_area_id, set())
+                    ),
                 }
             )
 
@@ -881,8 +908,12 @@ def export_atlas_data(
     places = read_places_from_excel(workbook, stats)
     maps = read_maps_from_excel(workbook, stats)
 
-    point_area_lookup = collect_point_data(geojson_dir, places, stats)
-    areas = collect_area_data(geojson_dir, point_area_lookup, stats)
+    point_area_lookup, source_files_by_area = collect_point_data(
+        geojson_dir, places, stats
+    )
+    areas = collect_area_data(
+        geojson_dir, point_area_lookup, source_files_by_area, stats
+    )
     reflections = read_reflections_from_excel(workbook, point_area_lookup, areas, stats)
 
     finalize_stats(places, maps, areas, reflections, stats)
