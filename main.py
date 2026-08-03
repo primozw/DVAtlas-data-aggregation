@@ -209,6 +209,19 @@ def format_geometry_coordinates(geometry: Any) -> str:
     return str(geometry)
 
 
+def format_file_names(file_names: set[str]) -> str:
+    if not file_names:
+        return ""
+
+    return "\n".join(sorted(file_names))
+
+
+def mark_missing_file_cell(cell: openpyxl.cell.cell.Cell) -> None:
+    cell.value = "MISSING"
+    cell.font = Font(color="9C0006", bold=True)
+    cell.fill = PatternFill("solid", fgColor="FFC7CE")
+
+
 def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
     """Ustvari Excel poročilo stats_report.xlsx iz stats slovarja."""
     workbook = openpyxl.Workbook()
@@ -279,6 +292,37 @@ def export_stats_report(stats: dict[str, Any], output_path: Path) -> None:
         ],
         missing_maps_geometry_rows,
     )
+
+    missing_map_files_sheet = workbook.create_sheet("Missing map files")
+    missing_map_files_rows: list[list[Any]] = []
+    for item in sorted(
+        stats.get("missing_maps_geometry", []), key=lambda row: int(row["map_id"])
+    ):
+        map_id = str(item.get("map_id"))
+        map_stats = stats.get("maps", {}).get(map_id, {})
+        missing_map_files_rows.append(
+            [
+                int(map_id),
+                json.dumps(item.get("source_sheets", []), ensure_ascii=False),
+                format_file_names(set(map_stats.get("point_geojson_files", []))),
+                format_file_names(set(map_stats.get("area_geojson_files", []))),
+            ]
+        )
+    write_table(
+        missing_map_files_sheet,
+        ["map_id", "source_sheets", "point_geojson_file", "area_geojson_file"],
+        missing_map_files_rows,
+    )
+
+    for row_index, item in enumerate(stats.get("missing_maps_geometry", []), start=2):
+        map_id = str(item.get("map_id"))
+        map_stats = stats.get("maps", {}).get(map_id, {})
+
+        if not map_stats.get("point_geojson_files"):
+            mark_missing_file_cell(missing_map_files_sheet[f"C{row_index}"])
+
+        if not map_stats.get("area_geojson_files"):
+            mark_missing_file_cell(missing_map_files_sheet[f"D{row_index}"])
 
     areas_sheet = workbook.create_sheet("Areas")
     area_rows: list[list[Any]] = []
@@ -658,6 +702,8 @@ def collect_point_data(
             map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
             map_stats["points"] += 1
             map_stats["points_by_area"][composed_area_id] += 1
+            map_stats["point_geojson_files"].add(path.name)
+            map_stats["point_geojson_files"].add(path.name)
 
         stats["geojson_point_files"][path.name] = {
             "features": len(features),
@@ -732,6 +778,7 @@ def collect_area_data(
             map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
             map_stats["areas"] += 1
             map_stats["places_per_area"][composed_area_id] = len(place_ids)
+            map_stats["area_geojson_files"].add(path.name)
 
         stats["geojson_area_files"][path.name] = {
             "features": len(features),
@@ -795,6 +842,11 @@ def read_reflections_from_excel(
                 continue
 
             rows_read += 1
+            map_stats = None
+            if map_id is not None:
+                map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
+                map_stats["source_sheets"].add(sheet_name)
+
             if place_id is None or map_id is None:
                 stats["invalid_reflection_rows"].append(
                     {
@@ -808,6 +860,8 @@ def read_reflections_from_excel(
                 continue
 
             composed_area_id = point_area_lookup.get((map_id, place_id))
+            map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
+            map_stats["source_sheets"].add(sheet_name)
 
             if composed_area_id is None:
                 stats["missing_area_for_reflection"].append(
@@ -854,7 +908,7 @@ def read_reflections_from_excel(
 
             rows_exported += 1
 
-            map_stats = stats["maps"].setdefault(str(map_id), new_map_stats())
+            assert map_stats is not None
             map_stats["reflections"] += 1
             if reflection_text:
                 map_stats["non_empty_reflections"] += 1
@@ -880,6 +934,9 @@ def new_map_stats() -> dict[str, Any]:
         "non_empty_reflections": 0,
         "points_by_area": defaultdict(int),
         "places_per_area": {},
+        "source_sheets": set(),
+        "point_geojson_files": set(),
+        "area_geojson_files": set(),
     }
 
 
@@ -916,6 +973,13 @@ def finalize_stats(
 
     for map_id, map_stats in stats["maps"].items():
         map_stats["points_by_area"] = dict(map_stats["points_by_area"])
+        map_stats["source_sheets"] = sorted(map_stats.get("source_sheets", set()))
+        map_stats["point_geojson_files"] = sorted(
+            map_stats.get("point_geojson_files", set())
+        )
+        map_stats["area_geojson_files"] = sorted(
+            map_stats.get("area_geojson_files", set())
+        )
 
     missing_maps_geometry: dict[str, dict[str, Any]] = {}
 

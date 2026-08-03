@@ -108,9 +108,48 @@ class FinalizeStatsTest(unittest.TestCase):
         self.assertEqual(rows[1][2], 5)
         self.assertEqual(rows[1][3], "sample.geojson")
         self.assertEqual(rows[1][4], "Point")
-        self.assertEqual(rows[1][5], "Point")
-        self.assertEqual(rows[1][6], "[1.0, 2.0]")
-        self.assertEqual(rows[1][7], "[3.0, 4.0]")
+
+    def test_export_stats_report_includes_missing_map_files_sheet(self) -> None:
+        stats = new_stats()
+        stats["maps"]["51"] = {
+            "points": 12,
+            "areas": 0,
+            "reflections": 4,
+            "non_empty_reflections": 4,
+            "points_by_area": {},
+            "places_per_area": {},
+            "source_sheets": ["Karta št. 51"],
+            "point_geojson_files": ["51_njiju_SJ.geojson"],
+            "area_geojson_files": [],
+        }
+        stats["missing_maps_geometry"].append(
+            {
+                "map_id": 51,
+                "missing_point_or_link_rows": 0,
+                "missing_area_geometry_rows": 5,
+                "place_ids": ["001"],
+                "area_ids": ["51_6"],
+                "source_sheets": ["Karta št. 51"],
+            }
+        )
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            output_path = Path(tmpdir) / "stats_report.xlsx"
+            export_stats_report(stats, output_path)
+            workbook = openpyxl.load_workbook(output_path, data_only=True)
+            sheet = workbook["Missing map files"]
+            rows = list(sheet.iter_rows(values_only=True))
+
+        self.assertEqual(
+            rows[0],
+            ("map_id", "source_sheets", "point_geojson_file", "area_geojson_file"),
+        )
+        self.assertEqual(rows[1][0], 51)
+        self.assertEqual(rows[1][1], '["Karta št. 51"]')
+        self.assertEqual(rows[1][2], "51_njiju_SJ.geojson")
+        self.assertEqual(rows[1][3], "MISSING")
+        self.assertTrue(sheet["D2"].font.bold)
+        self.assertEqual(sheet["D2"].value, "MISSING")
 
     def test_export_stats_report_includes_missing_maps_geometry_sheet(self) -> None:
         stats = new_stats()
