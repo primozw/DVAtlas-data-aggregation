@@ -3155,7 +3155,7 @@
     "id": "8_003_001",
     "map_id": 8,
     "place_id": "003",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "siná",
     "reflection_encoded": "siná"
   },
@@ -3163,7 +3163,7 @@
     "id": "8_004_001",
     "map_id": 8,
     "place_id": "004",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "fziná",
     "reflection_encoded": "fziná"
   },
@@ -3171,7 +3171,7 @@
     "id": "8_007_001",
     "map_id": 8,
     "place_id": "007",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "siná",
     "reflection_encoded": "siná"
   },
@@ -3179,7 +3179,7 @@
     "id": "8_044_001",
     "map_id": 8,
     "place_id": "044",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "črj",
     "reflection_encoded": "č&#xF158;r&#xE44B;j"
   },
@@ -3187,7 +3187,7 @@
     "id": "8_009a_001",
     "map_id": 8,
     "place_id": "009a",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zwát",
     "reflection_encoded": "zwát&#xE655;"
   },
@@ -3195,7 +3195,7 @@
     "id": "8_009a_002",
     "map_id": 8,
     "place_id": "009a",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "gəspûₔd",
     "reflection_encoded": "gəspûₔd"
   },
@@ -3203,7 +3203,7 @@
     "id": "8_011_001",
     "map_id": 8,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwatû",
     "reflection_encoded": "zwatû"
   },
@@ -3211,7 +3211,7 @@
     "id": "8_064_001",
     "map_id": 8,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwatû",
     "reflection_encoded": "zwatû"
   },
@@ -3219,7 +3219,7 @@
     "id": "8_068_001",
     "map_id": 8,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zwâtọ",
     "reflection_encoded": "zwâtọ"
   },
@@ -3227,7 +3227,7 @@
     "id": "8_023_001",
     "map_id": 8,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "kwpî",
     "reflection_encoded": "kw&#xE655;pî"
   },
@@ -3235,7 +3235,7 @@
     "id": "8_027_001",
     "map_id": 8,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zwȁt",
     "reflection_encoded": "zwȁt&#xE655;"
   },
@@ -3243,7 +3243,7 @@
     "id": "8_029_001",
     "map_id": 8,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zltọ",
     "reflection_encoded": "zl&#xE31A;tọ"
   },
@@ -3251,7 +3251,7 @@
     "id": "8_030_001",
     "map_id": 8,
     "place_id": "030",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zltọ",
     "reflection_encoded": "zl&#xE644;tọ"
   },
@@ -3259,7 +3259,7 @@
     "id": "8_031_001",
     "map_id": 8,
     "place_id": "031",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlâtọ",
     "reflection_encoded": "zlâtọ"
   },
@@ -3267,7 +3267,7 @@
     "id": "8_032_001",
     "map_id": 8,
     "place_id": "032",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlâtọ",
     "reflection_encoded": "zlâtọ"
   },
@@ -3275,7 +3275,7 @@
     "id": "8_034_001",
     "map_id": 8,
     "place_id": "034",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "možá",
     "reflection_encoded": "možá"
   },
@@ -3283,7 +3283,7 @@
     "id": "8_036_001",
     "map_id": 8,
     "place_id": "036",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3291,7 +3291,7 @@
     "id": "8_037_001",
     "map_id": 8,
     "place_id": "037",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3299,7 +3299,7 @@
     "id": "8_055_001",
     "map_id": 8,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "kölö",
     "reflection_encoded": "kölö"
   },
@@ -3307,7 +3307,7 @@
     "id": "8_055_002",
     "map_id": 8,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "vdê",
     "reflection_encoded": "v&#xE655;dê"
   },
@@ -3315,7 +3315,7 @@
     "id": "8_059_001",
     "map_id": 8,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwatû",
     "reflection_encoded": "zwatû"
   },
@@ -3323,7 +3323,7 @@
     "id": "8_058_001",
     "map_id": 8,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zltû",
     "reflection_encoded": "zl&#xE464;tû"
   },
@@ -3331,7 +3331,7 @@
     "id": "8_060_001",
     "map_id": 8,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwat",
     "reflection_encoded": "zwat&#xE635;"
   },
@@ -3339,7 +3339,7 @@
     "id": "8_061_001",
     "map_id": 8,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwat",
     "reflection_encoded": "zwat&#xE63E;"
   },
@@ -3347,7 +3347,7 @@
     "id": "8_066_001",
     "map_id": 8,
     "place_id": "066",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwat",
     "reflection_encoded": "zwat&#xE63E;"
   },
@@ -3355,7 +3355,7 @@
     "id": "8_067_001",
     "map_id": 8,
     "place_id": "067",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwt",
     "reflection_encoded": "zw&#xF50E;t&#xE63E;"
   },
@@ -3363,7 +3363,7 @@
     "id": "8_069_001",
     "map_id": 8,
     "place_id": "069",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zɫat",
     "reflection_encoded": "zɫat&#xE63E;"
   },
@@ -3371,7 +3371,7 @@
     "id": "8_071_001",
     "map_id": 8,
     "place_id": "071",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlât",
     "reflection_encoded": "zlât&#xF50E;"
   },
@@ -3379,7 +3379,7 @@
     "id": "8_070_001",
     "map_id": 8,
     "place_id": "070",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zwȁtọ",
     "reflection_encoded": "zwȁtọ"
   },
@@ -3387,7 +3387,7 @@
     "id": "8_072_001",
     "map_id": 8,
     "place_id": "072",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlât",
     "reflection_encoded": "zlât&#xF50E;"
   },
@@ -3395,7 +3395,7 @@
     "id": "8_073_001",
     "map_id": 8,
     "place_id": "073",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zɫȁtọ",
     "reflection_encoded": "zɫȁtọ"
   },
@@ -3403,7 +3403,7 @@
     "id": "8_075_001",
     "map_id": 8,
     "place_id": "075",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlâtọ",
     "reflection_encoded": "zlâtọ"
   },
@@ -3411,7 +3411,7 @@
     "id": "8_077_001",
     "map_id": 8,
     "place_id": "077",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zltu",
     "reflection_encoded": "zl&#xE644;tu"
   },
@@ -3419,7 +3419,7 @@
     "id": "8_078_001",
     "map_id": 8,
     "place_id": "078",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlȁtu",
     "reflection_encoded": "zlȁtu"
   },
@@ -3427,7 +3427,7 @@
     "id": "8_079_001",
     "map_id": 8,
     "place_id": "079",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlt",
     "reflection_encoded": "zl&#xE644;t&#xE655;"
   },
@@ -3435,7 +3435,7 @@
     "id": "8_127_001",
     "map_id": 8,
     "place_id": "127",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "kɫpj",
     "reflection_encoded": "kɫ&#xE655;p&#xE44B;j"
   },
@@ -3443,7 +3443,7 @@
     "id": "8_080_001",
     "map_id": 8,
     "place_id": "080",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zltọ",
     "reflection_encoded": "zl&#xE389;tọ"
   },
@@ -3451,7 +3451,7 @@
     "id": "8_081_001",
     "map_id": 8,
     "place_id": "081",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3459,7 +3459,7 @@
     "id": "8_082_001",
     "map_id": 8,
     "place_id": "082",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3467,7 +3467,7 @@
     "id": "8_084_001",
     "map_id": 8,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nọčî",
     "reflection_encoded": "nọčî"
   },
@@ -3475,7 +3475,7 @@
     "id": "8_100_001",
     "map_id": 8,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zltû",
     "reflection_encoded": "zl&#xF50E;tû&#xF50E;"
   },
@@ -3483,7 +3483,7 @@
     "id": "8_106_001",
     "map_id": 8,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE635;"
   },
@@ -3491,7 +3491,7 @@
     "id": "8_110_001",
     "map_id": 8,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3499,7 +3499,7 @@
     "id": "8_151_001",
     "map_id": 8,
     "place_id": "151",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "vòsī",
     "reflection_encoded": "vòsī"
   },
@@ -3507,7 +3507,7 @@
     "id": "8_112_001",
     "map_id": 8,
     "place_id": "112",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3515,7 +3515,7 @@
     "id": "8_152_001",
     "map_id": 8,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3523,7 +3523,7 @@
     "id": "8_118_001",
     "map_id": 8,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwat",
     "reflection_encoded": "zwat&#xE63E;"
   },
@@ -3531,7 +3531,7 @@
     "id": "8_119_001",
     "map_id": 8,
     "place_id": "119",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwatû",
     "reflection_encoded": "zwatû"
   },
@@ -3539,7 +3539,7 @@
     "id": "8_121_001",
     "map_id": 8,
     "place_id": "121",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "kɫpî",
     "reflection_encoded": "kɫ&#xE655;pî"
   },
@@ -3547,7 +3547,7 @@
     "id": "8_125_001",
     "map_id": 8,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3555,7 +3555,7 @@
     "id": "8_126_001",
     "map_id": 8,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zɫat",
     "reflection_encoded": "zɫat&#xE63E;"
   },
@@ -3563,7 +3563,7 @@
     "id": "8_129_001",
     "map_id": 8,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3571,7 +3571,7 @@
     "id": "8_131_001",
     "map_id": 8,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3579,7 +3579,7 @@
     "id": "8_133_001",
     "map_id": 8,
     "place_id": "133",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatw",
     "reflection_encoded": "zlat&#xE644;w"
   },
@@ -3587,7 +3587,7 @@
     "id": "8_134_001",
     "map_id": 8,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3595,7 +3595,7 @@
     "id": "8_150_001",
     "map_id": 8,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3603,7 +3603,7 @@
     "id": "8_188_001",
     "map_id": 8,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3611,7 +3611,7 @@
     "id": "8_157_001",
     "map_id": 8,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zwt",
     "reflection_encoded": "zw&#xE655;t&#xE63E;"
   },
@@ -3619,7 +3619,7 @@
     "id": "8_160_001",
     "map_id": 8,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3627,7 +3627,7 @@
     "id": "8_159_001",
     "map_id": 8,
     "place_id": "159",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3635,7 +3635,7 @@
     "id": "8_190_001",
     "map_id": 8,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3643,7 +3643,7 @@
     "id": "8_162_001",
     "map_id": 8,
     "place_id": "162",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3651,7 +3651,7 @@
     "id": "8_164_001",
     "map_id": 8,
     "place_id": "164",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3659,7 +3659,7 @@
     "id": "8_166_001",
     "map_id": 8,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3667,7 +3667,7 @@
     "id": "8_202_001",
     "map_id": 8,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nọčî",
     "reflection_encoded": "nọčî"
   },
@@ -3675,7 +3675,7 @@
     "id": "8_203_001",
     "map_id": 8,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3683,7 +3683,7 @@
     "id": "8_168_001",
     "map_id": 8,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3691,7 +3691,7 @@
     "id": "8_169_001",
     "map_id": 8,
     "place_id": "169",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3699,7 +3699,7 @@
     "id": "8_167_001",
     "map_id": 8,
     "place_id": "167",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3707,7 +3707,7 @@
     "id": "8_135_001",
     "map_id": 8,
     "place_id": "135",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlâtọ",
     "reflection_encoded": "zlâtọ"
   },
@@ -3715,7 +3715,7 @@
     "id": "8_183_001",
     "map_id": 8,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû&#xF50E;"
   },
@@ -3723,7 +3723,7 @@
     "id": "8_184_001",
     "map_id": 8,
     "place_id": "184",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3731,7 +3731,7 @@
     "id": "8_186_001",
     "map_id": 8,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlȁtu",
     "reflection_encoded": "zlȁtu"
   },
@@ -3739,7 +3739,7 @@
     "id": "8_189_001",
     "map_id": 8,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3747,7 +3747,7 @@
     "id": "8_215_001",
     "map_id": 8,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3755,7 +3755,7 @@
     "id": "8_193_001",
     "map_id": 8,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3763,7 +3763,7 @@
     "id": "8_192_001",
     "map_id": 8,
     "place_id": "192",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3771,7 +3771,7 @@
     "id": "8_196_001",
     "map_id": 8,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3779,7 +3779,7 @@
     "id": "8_197_001",
     "map_id": 8,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3787,7 +3787,7 @@
     "id": "8_198_001",
     "map_id": 8,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3795,7 +3795,7 @@
     "id": "8_201_001",
     "map_id": 8,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3803,7 +3803,7 @@
     "id": "8_204_001",
     "map_id": 8,
     "place_id": "204",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3811,7 +3811,7 @@
     "id": "8_209_001",
     "map_id": 8,
     "place_id": "209",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zltû",
     "reflection_encoded": "zl&#xF50E;tû"
   },
@@ -3819,7 +3819,7 @@
     "id": "8_208_001",
     "map_id": 8,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlat",
     "reflection_encoded": "zlat&#xE63E;"
   },
@@ -3827,7 +3827,7 @@
     "id": "8_220_001",
     "map_id": 8,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3835,7 +3835,7 @@
     "id": "8_222_001",
     "map_id": 8,
     "place_id": "222",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3843,7 +3843,7 @@
     "id": "8_224_001",
     "map_id": 8,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "zlatû",
     "reflection_encoded": "zlatû"
   },
@@ -3851,7 +3851,7 @@
     "id": "8_233_001",
     "map_id": 8,
     "place_id": "233",
-    "area_id": null,
+    "area_id": "8_3",
     "reflection_text": "nčî",
     "reflection_encoded": "n&#xE655;čî"
   },
@@ -3859,7 +3859,7 @@
     "id": "8_240_001",
     "map_id": 8,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zwtū",
     "reflection_encoded": "zw&#xE644;tū"
   },
@@ -3867,7 +3867,7 @@
     "id": "8_241_001",
     "map_id": 8,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlȁtu",
     "reflection_encoded": "zlȁtu"
   },
@@ -3875,7 +3875,7 @@
     "id": "8_256_001",
     "map_id": 8,
     "place_id": "256",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zlâtọ",
     "reflection_encoded": "zlâtọ"
   },
@@ -3883,7 +3883,7 @@
     "id": "8_248_001",
     "map_id": 8,
     "place_id": "248",
-    "area_id": null,
+    "area_id": "8_2",
     "reflection_text": "zltọ",
     "reflection_encoded": "zl&#xE644;tọ"
   },
@@ -3891,7 +3891,7 @@
     "id": "9_003_001",
     "map_id": 9,
     "place_id": "003",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "siná",
     "reflection_encoded": "siná"
   },
@@ -3899,7 +3899,7 @@
     "id": "9_003_002",
     "map_id": 9,
     "place_id": "003",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "roglá",
     "reflection_encoded": "roglá"
   },
@@ -3907,7 +3907,7 @@
     "id": "9_003_003",
     "map_id": 9,
     "place_id": "003",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "drogá",
     "reflection_encoded": "drogá"
   },
@@ -3915,7 +3915,7 @@
     "id": "9_004_001",
     "map_id": 9,
     "place_id": "004",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "mo'zà",
     "reflection_encoded": "mo'zà"
   },
@@ -3923,7 +3923,7 @@
     "id": "9_004_002",
     "map_id": 9,
     "place_id": "004",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "fziná",
     "reflection_encoded": "fziná"
   },
@@ -3931,7 +3931,7 @@
     "id": "9_007_001",
     "map_id": 9,
     "place_id": "007",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "siná",
     "reflection_encoded": "siná"
   },
@@ -3939,7 +3939,7 @@
     "id": "9_014_001",
     "map_id": 9,
     "place_id": "014",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "gradá",
     "reflection_encoded": "gradá"
   },
@@ -3947,7 +3947,7 @@
     "id": "9_034_001",
     "map_id": 9,
     "place_id": "034",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "možá",
     "reflection_encoded": "možá"
   },
@@ -3955,7 +3955,7 @@
     "id": "9_058_001",
     "map_id": 9,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "sọdâ",
     "reflection_encoded": "sọdâ"
   },
@@ -3963,7 +3963,7 @@
     "id": "9_060_001",
     "map_id": 9,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "sodâ",
     "reflection_encoded": "sodâ"
   },
@@ -3971,7 +3971,7 @@
     "id": "9_061_001",
     "map_id": 9,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "wozá",
     "reflection_encoded": "wozá"
   },
@@ -3979,7 +3979,7 @@
     "id": "9_061_002",
     "map_id": 9,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "rogá",
     "reflection_encoded": "rogá"
   },
@@ -3987,7 +3987,7 @@
     "id": "9_064_001",
     "map_id": 9,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "9_4",
     "reflection_text": "ᵹradâ",
     "reflection_encoded": "ᵹradâ"
   },
@@ -3995,7 +3995,7 @@
     "id": "9_100_001",
     "map_id": 9,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "sodâ",
     "reflection_encoded": "sodâ"
   },
@@ -4003,7 +4003,7 @@
     "id": "9_120_001",
     "map_id": 9,
     "place_id": "120",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "moshá",
     "reflection_encoded": "moshá"
   },
@@ -4011,7 +4011,7 @@
     "id": "9_120_002",
     "map_id": 9,
     "place_id": "120",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "moshá",
     "reflection_encoded": "moshá"
   },
@@ -4019,7 +4019,7 @@
     "id": "9_117_001",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "moshá",
     "reflection_encoded": "moshá"
   },
@@ -4027,7 +4027,7 @@
     "id": "9_117_002",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "bogá",
     "reflection_encoded": "bogá"
   },
@@ -4035,7 +4035,7 @@
     "id": "9_117_003",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "sobá",
     "reflection_encoded": "sobá"
   },
@@ -4043,7 +4043,7 @@
     "id": "9_117_004",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "gradá",
     "reflection_encoded": "gradá"
   },
@@ -4051,7 +4051,7 @@
     "id": "9_117_005",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "ʃiná",
     "reflection_encoded": "ʃiná"
   },
@@ -4059,7 +4059,7 @@
     "id": "9_117_006",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "duhá",
     "reflection_encoded": "duhá"
   },
@@ -4067,7 +4067,7 @@
     "id": "9_117_007",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "volká",
     "reflection_encoded": "volká"
   },
@@ -4075,7 +4075,7 @@
     "id": "9_117_008",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "godá",
     "reflection_encoded": "godá"
   },
@@ -4083,7 +4083,7 @@
     "id": "9_117_009",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "srdá",
     "reflection_encoded": "srdá"
   },
@@ -4091,7 +4091,7 @@
     "id": "9_117_010",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "rodá",
     "reflection_encoded": "rodá"
   },
@@ -4099,7 +4099,7 @@
     "id": "9_117_011",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "klasá",
     "reflection_encoded": "klasá"
   },
@@ -4107,7 +4107,7 @@
     "id": "9_117_012",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "srdá",
     "reflection_encoded": "srdá"
   },
@@ -4115,7 +4115,7 @@
     "id": "9_117_013",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "dará",
     "reflection_encoded": "dará"
   },
@@ -4123,7 +4123,7 @@
     "id": "9_117_014",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "dolgá",
     "reflection_encoded": "dolgá"
   },
@@ -4131,7 +4131,7 @@
     "id": "9_117_015",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "mehá",
     "reflection_encoded": "mehá"
   },
@@ -4139,7 +4139,7 @@
     "id": "9_117_016",
     "map_id": 9,
     "place_id": "117",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "lạʃá",
     "reflection_encoded": "lạʃá"
   },
@@ -4147,7 +4147,7 @@
     "id": "9_152_001",
     "map_id": 9,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "sinâ",
     "reflection_encoded": "sinâ"
   },
@@ -4155,7 +4155,7 @@
     "id": "9_159_001",
     "map_id": 9,
     "place_id": "159",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "gradá",
     "reflection_encoded": "gradá"
   },
@@ -4163,7 +4163,7 @@
     "id": "9_206_001",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "možá",
     "reflection_encoded": "možá"
   },
@@ -4171,7 +4171,7 @@
     "id": "9_206_002",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "zobá",
     "reflection_encoded": "zobá"
   },
@@ -4179,7 +4179,7 @@
     "id": "9_206_003",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "ohá",
     "reflection_encoded": "&#xE967;ohá"
   },
@@ -4187,7 +4187,7 @@
     "id": "9_206_004",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "ъoγá",
     "reflection_encoded": "ъoγá"
   },
@@ -4195,7 +4195,7 @@
     "id": "9_206_005",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "wozá",
     "reflection_encoded": "wozá"
   },
@@ -4203,7 +4203,7 @@
     "id": "9_206_006",
     "map_id": 9,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "roγá",
     "reflection_encoded": "roγá"
   },
@@ -4211,7 +4211,7 @@
     "id": "9_188_001",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "možá",
     "reflection_encoded": "možá"
   },
@@ -4219,7 +4219,7 @@
     "id": "9_188_002",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "mstâ",
     "reflection_encoded": "m&#xE655;stâ"
   },
@@ -4227,7 +4227,7 @@
     "id": "9_188_003",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "zabâ",
     "reflection_encoded": "zabâ"
   },
@@ -4235,7 +4235,7 @@
     "id": "9_188_004",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "rdâ",
     "reflection_encoded": "r&#xE655;dâ"
   },
@@ -4243,7 +4243,7 @@
     "id": "9_188_005",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "bgâ",
     "reflection_encoded": "b&#xE655;gâ"
   },
@@ -4251,7 +4251,7 @@
     "id": "9_188_006",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "rgâ",
     "reflection_encoded": "r&#xE655;gâ"
   },
@@ -4259,7 +4259,7 @@
     "id": "9_188_007",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "gdâ",
     "reflection_encoded": "g&#xE655;dâ"
   },
@@ -4267,7 +4267,7 @@
     "id": "9_188_008",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "vozâ",
     "reflection_encoded": "vozâ"
   },
@@ -4275,7 +4275,7 @@
     "id": "9_188_009",
     "map_id": 9,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "svtâ",
     "reflection_encoded": "sv&#xE462;tâ"
   },
@@ -4283,7 +4283,7 @@
     "id": "9_219_001",
     "map_id": 9,
     "place_id": "219",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "klasá",
     "reflection_encoded": "klasá"
   },
@@ -4291,7 +4291,7 @@
     "id": "9_219_002",
     "map_id": 9,
     "place_id": "219",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "traká",
     "reflection_encoded": "traká"
   },
@@ -4299,7 +4299,7 @@
     "id": "9_220_001",
     "map_id": 9,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "mžâ",
     "reflection_encoded": "m&#xE655;žâ"
   },
@@ -4307,7 +4307,7 @@
     "id": "9_220_002",
     "map_id": 9,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "drâ",
     "reflection_encoded": "d&#xF50E;râ"
   },
@@ -4315,7 +4315,7 @@
     "id": "9_220_003",
     "map_id": 9,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "9_3",
     "reflection_text": "vwkâ",
     "reflection_encoded": "v&#xE655;wkâ"
   },
@@ -5283,7 +5283,7 @@
     "id": "13_100_001",
     "map_id": 13,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snûv̇a, grdwa",
     "reflection_encoded": "snû&#xF50E;v̇a, gr&#xF50E;d&#xE644;wa"
   },
@@ -5291,7 +5291,7 @@
     "id": "13_148_001",
     "map_id": 13,
     "place_id": "148",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradúova",
     "reflection_encoded": "gradúova"
   },
@@ -5299,7 +5299,7 @@
     "id": "13_183_001",
     "map_id": 13,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "ʒradûva, tatûva",
     "reflection_encoded": "ʒradû&#xF50E;va, tatû&#xF50E;va"
   },
@@ -5307,7 +5307,7 @@
     "id": "13_185_001",
     "map_id": 13,
     "place_id": "185",
-    "area_id": null,
+    "area_id": "13_4",
     "reflection_text": "(fynoua)",
     "reflection_encoded": "(fynoua)"
   },
@@ -5315,7 +5315,7 @@
     "id": "13_208_001",
     "map_id": 13,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatva",
     "reflection_encoded": "tat&#xE644;va"
   },
@@ -5323,7 +5323,7 @@
     "id": "13_207_001",
     "map_id": 13,
     "place_id": "207",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatva",
     "reflection_encoded": "tat&#xE63E;va"
   },
@@ -5331,7 +5331,7 @@
     "id": "13_239_001",
     "map_id": 13,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinûva",
     "reflection_encoded": "sinûva"
   },
@@ -5339,7 +5339,7 @@
     "id": "13_237_001",
     "map_id": 13,
     "place_id": "237",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinûva",
     "reflection_encoded": "sinûva"
   },
@@ -5347,7 +5347,7 @@
     "id": "13_211_001",
     "map_id": 13,
     "place_id": "211",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snûva, tatûva",
     "reflection_encoded": "s&#xF50E;nûva, tatûva"
   },
@@ -5355,7 +5355,7 @@
     "id": "13_186_001",
     "map_id": 13,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snv̇a, gradwva, tatv̇a",
     "reflection_encoded": "s&#xF50E;n&#xE644;v̇a, grad&#xE644;wva, tat&#xE644;v̇a"
   },
@@ -5363,7 +5363,7 @@
     "id": "13_189_001",
     "map_id": 13,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinv̇a, gradwa, tatwa",
     "reflection_encoded": "sin&#xE644;v̇a, grad&#xE644;wa, tat&#xE644;wa"
   },
@@ -5371,7 +5371,7 @@
     "id": "13_215_001",
     "map_id": 13,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snûva, gradûva, tatûva",
     "reflection_encoded": "s&#xE47B;nûva, gradûva, tatûva"
   },
@@ -5379,7 +5379,7 @@
     "id": "13_220_001",
     "map_id": 13,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snûva, gradûva, tatûva",
     "reflection_encoded": "s&#xE47B;nûva, gradûva, tatûva"
   },
@@ -5387,7 +5387,7 @@
     "id": "13_222_001",
     "map_id": 13,
     "place_id": "222",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinûva, gradûva, tatûva",
     "reflection_encoded": "sinûva, gradûva, tatûva"
   },
@@ -5395,7 +5395,7 @@
     "id": "13_159_001",
     "map_id": 13,
     "place_id": "159",
-    "area_id": null,
+    "area_id": "13_4",
     "reflection_text": "(synóva), (rogova), (fynuva)",
     "reflection_encoded": "(synóva), (rogova), (fynuva)"
   },
@@ -5403,7 +5403,7 @@
     "id": "13_193_001",
     "map_id": 13,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva, (fynuva)",
     "reflection_encoded": "grad&#xE644;va, tat&#xE644;va, (fynuva)"
   },
@@ -5411,7 +5411,7 @@
     "id": "13_190_001",
     "map_id": 13,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinva, ttva, gradva",
     "reflection_encoded": "sin&#xE644;va, t&#xF50E;t&#xE644;va, grad&#xE644;va"
   },
@@ -5419,7 +5419,7 @@
     "id": "13_196_001",
     "map_id": 13,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE644;va, tat&#xE644;va"
   },
@@ -5427,7 +5427,7 @@
     "id": "13_163_001",
     "map_id": 13,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE644;va, tat&#xE644;va"
   },
@@ -5435,7 +5435,7 @@
     "id": "13_197_001",
     "map_id": 13,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE644;va, tat&#xE644;va"
   },
@@ -5443,7 +5443,7 @@
     "id": "13_198_001",
     "map_id": 13,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradûva",
     "reflection_encoded": "gradûva"
   },
@@ -5451,7 +5451,7 @@
     "id": "13_224_001",
     "map_id": 13,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradûva",
     "reflection_encoded": "gradûva"
   },
@@ -5459,7 +5459,7 @@
     "id": "13_204_001",
     "map_id": 13,
     "place_id": "204",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatûva",
     "reflection_encoded": "tatûva"
   },
@@ -5467,7 +5467,7 @@
     "id": "13_203_001",
     "map_id": 13,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "13_4",
     "reflection_text": "(fynuva), (boguva)",
     "reflection_encoded": "(fynuva), (boguva)"
   },
@@ -5475,7 +5475,7 @@
     "id": "13_134_001",
     "map_id": 13,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatwva",
     "reflection_encoded": "tat&#xE644;wva"
   },
@@ -5483,7 +5483,7 @@
     "id": "13_126_001",
     "map_id": 13,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradwa, tatva",
     "reflection_encoded": "grad&#xE644;wa, tat&#xE63E;va"
   },
@@ -5491,7 +5491,7 @@
     "id": "13_130_001",
     "map_id": 13,
     "place_id": "130",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatwva",
     "reflection_encoded": "tat&#xE644;wva"
   },
@@ -5499,7 +5499,7 @@
     "id": "13_131_001",
     "map_id": 13,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatwva",
     "reflection_encoded": "tat&#xE644;wva"
   },
@@ -5507,7 +5507,7 @@
     "id": "13_164_001",
     "map_id": 13,
     "place_id": "164",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "tatva",
     "reflection_encoded": "tat&#xE644;va"
   },
@@ -5515,7 +5515,7 @@
     "id": "13_166_001",
     "map_id": 13,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE63E;va, tat&#xE644;va"
   },
@@ -5523,7 +5523,7 @@
     "id": "13_125_001",
     "map_id": 13,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE63E;va, tat&#xE63E;va"
   },
@@ -5531,7 +5531,7 @@
     "id": "13_160_001",
     "map_id": 13,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva",
     "reflection_encoded": "grad&#xE644;va"
   },
@@ -5539,7 +5539,7 @@
     "id": "13_157_001",
     "map_id": 13,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "grdva, ttv̇a",
     "reflection_encoded": "gr&#xE462;d&#xE644;va, t&#xF50E;t&#xE644;v̇a"
   },
@@ -5547,7 +5547,7 @@
     "id": "13_108_001",
     "map_id": 13,
     "place_id": "108",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snova",
     "reflection_encoded": "snova"
   },
@@ -5555,7 +5555,7 @@
     "id": "13_106_001",
     "map_id": 13,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradwa, tatwa",
     "reflection_encoded": "grad&#xE63E;wa, tat&#xE63E;wa"
   },
@@ -5563,7 +5563,7 @@
     "id": "13_110_001",
     "map_id": 13,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "ʒradwa, tatwa",
     "reflection_encoded": "ʒrad&#xE644;wa, tat&#xE63E;wa"
   },
@@ -5571,7 +5571,7 @@
     "id": "13_111_001",
     "map_id": 13,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snova, gradóva",
     "reflection_encoded": "snova, gradóva"
   },
@@ -5579,7 +5579,7 @@
     "id": "13_152_001",
     "map_id": 13,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE644;va, tat&#xE644;va"
   },
@@ -5587,7 +5587,7 @@
     "id": "13_060_001",
     "map_id": 13,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinva, gradva, tatva",
     "reflection_encoded": "sin&#xE644;va, grad&#xE644;va, tat&#xE644;va"
   },
@@ -5595,7 +5595,7 @@
     "id": "13_061_001",
     "map_id": 13,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "gradva, tatva",
     "reflection_encoded": "grad&#xE63E;va, tat&#xE63E;va"
   },
@@ -5603,7 +5603,7 @@
     "id": "13_064_001",
     "map_id": 13,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "13_2",
     "reflection_text": "tatwa",
     "reflection_encoded": "tat&#xE63E;wa"
   },
@@ -5611,7 +5611,7 @@
     "id": "13_066_001",
     "map_id": 13,
     "place_id": "066",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snwa, gradwa",
     "reflection_encoded": "sn&#xE63E;wa, grad&#xE644;wa"
   },
@@ -5619,7 +5619,7 @@
     "id": "13_067_001",
     "map_id": 13,
     "place_id": "067",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snwa, ʒradwa",
     "reflection_encoded": "sn&#xE644;wa, ʒrad&#xE644;wa"
   },
@@ -5627,7 +5627,7 @@
     "id": "13_118_001",
     "map_id": 13,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "ʒradva, tatva",
     "reflection_encoded": "ʒrad&#xE644;va, tat&#xE63E;va"
   },
@@ -5635,7 +5635,7 @@
     "id": "13_112_001",
     "map_id": 13,
     "place_id": "112",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "sinwa, gradwa, tatwa",
     "reflection_encoded": "sin&#xE644;wa, grad&#xE644;wa, tat&#xE644;wa"
   },
@@ -5643,7 +5643,7 @@
     "id": "13_119_001",
     "map_id": 13,
     "place_id": "119",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "snwa, ʒradwa, tatwa",
     "reflection_encoded": "sn&#xE644;wa, ʒrad&#xE644;wa, tat&#xE644;wa"
   },
@@ -5651,7 +5651,7 @@
     "id": "13_120_001",
     "map_id": 13,
     "place_id": "120",
-    "area_id": null,
+    "area_id": "13_3",
     "reflection_text": "fynova",
     "reflection_encoded": "fynova"
   },
@@ -5659,7 +5659,7 @@
     "id": "14_109_001",
     "map_id": 14,
     "place_id": "109",
-    "area_id": null,
+    "area_id": "14_5",
     "reflection_text": "fyni",
     "reflection_encoded": "fyni"
   },
@@ -5667,7 +5667,7 @@
     "id": "14_108_001",
     "map_id": 14,
     "place_id": "108",
-    "area_id": null,
+    "area_id": "14_2",
     "reflection_text": "sni",
     "reflection_encoded": "sni"
   },
@@ -5675,7 +5675,7 @@
     "id": "14_111_001",
     "map_id": 14,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "14_2",
     "reflection_text": "pogní",
     "reflection_encoded": "pogní"
   },
@@ -5683,7 +5683,7 @@
     "id": "14_151_001",
     "map_id": 14,
     "place_id": "151",
-    "area_id": null,
+    "area_id": "14_2",
     "reflection_text": "vól",
     "reflection_encoded": "vól"
   },
@@ -5691,7 +5691,7 @@
     "id": "14_239_001",
     "map_id": 14,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "14_5",
     "reflection_text": "dary",
     "reflection_encoded": "dary"
   },
@@ -5699,7 +5699,7 @@
     "id": "14_240_001",
     "map_id": 14,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "14_2",
     "reflection_text": "mži",
     "reflection_encoded": "m&#xE644;ži"
   },
@@ -5707,7 +5707,7 @@
     "id": "14_156_001",
     "map_id": 14,
     "place_id": "156",
-    "area_id": null,
+    "area_id": "14_5",
     "reflection_text": "fyny",
     "reflection_encoded": "fyny"
   },
@@ -5715,7 +5715,7 @@
     "id": "14_203_001",
     "map_id": 14,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "14_4",
     "reflection_text": "fyny",
     "reflection_encoded": "fyny"
   },
@@ -5723,7 +5723,7 @@
     "id": "14_035_001",
     "map_id": 14,
     "place_id": "035",
-    "area_id": null,
+    "area_id": "14_3",
     "reflection_text": "sini",
     "reflection_encoded": "sini"
   },
@@ -5731,7 +5731,7 @@
     "id": "15_023_001",
     "map_id": 15,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "grâd",
     "reflection_encoded": "grâd&#xF50E;"
   },
@@ -5739,7 +5739,7 @@
     "id": "15_023_002",
     "map_id": 15,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "sìn",
     "reflection_encoded": "sìn&#xF50E;"
   },
@@ -5747,7 +5747,7 @@
     "id": "15_027_001",
     "map_id": 15,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "sìnъ",
     "reflection_encoded": "sìnъ"
   },
@@ -5755,7 +5755,7 @@
     "id": "15_027_002",
     "map_id": 15,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "gràdъ",
     "reflection_encoded": "gràdъ"
   },
@@ -5763,7 +5763,7 @@
     "id": "15_054_001",
     "map_id": 15,
     "place_id": "054",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "sýnu",
     "reflection_encoded": "sýnu"
   },
@@ -5771,7 +5771,7 @@
     "id": "15_054_002",
     "map_id": 15,
     "place_id": "054",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "sín",
     "reflection_encoded": "sín&#xF207;"
   },
@@ -5779,7 +5779,7 @@
     "id": "15_109_001",
     "map_id": 15,
     "place_id": "109",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "synu",
     "reflection_encoded": "synu"
   },
@@ -5787,7 +5787,7 @@
     "id": "15_115_001",
     "map_id": 15,
     "place_id": "115",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "sinû",
     "reflection_encoded": "sinû"
   },
@@ -5795,7 +5795,7 @@
     "id": "15_111_001",
     "map_id": 15,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "gradú",
     "reflection_encoded": "gradú"
   },
@@ -5803,7 +5803,7 @@
     "id": "15_111_002",
     "map_id": 15,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "klasú",
     "reflection_encoded": "klasú"
   },
@@ -5811,7 +5811,7 @@
     "id": "15_111_003",
     "map_id": 15,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "drugú",
     "reflection_encoded": "drugú"
   },
@@ -5819,7 +5819,7 @@
     "id": "15_111_004",
     "map_id": 15,
     "place_id": "111",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "pajnú",
     "reflection_encoded": "pajnú"
   },
@@ -5827,7 +5827,7 @@
     "id": "15_158_001",
     "map_id": 15,
     "place_id": "158",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "gradú",
     "reflection_encoded": "gradú"
   },
@@ -5835,7 +5835,7 @@
     "id": "15_161_001",
     "map_id": 15,
     "place_id": "161",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "ſinù",
     "reflection_encoded": "ſinù"
   },
@@ -5843,7 +5843,7 @@
     "id": "15_206_001",
     "map_id": 15,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "tɛtý",
     "reflection_encoded": "tɛtý"
   },
@@ -5851,7 +5851,7 @@
     "id": "15_186_001",
     "map_id": 15,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "snū",
     "reflection_encoded": "s&#xF609;nū"
   },
@@ -5859,7 +5859,7 @@
     "id": "15_189_001",
     "map_id": 15,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "pjnû",
     "reflection_encoded": "p&#xE462;jnû"
   },
@@ -5867,7 +5867,7 @@
     "id": "15_193_001",
     "map_id": 15,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "ſynu",
     "reflection_encoded": "ſynu"
   },
@@ -5875,7 +5875,7 @@
     "id": "15_193_002",
     "map_id": 15,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "lyſtu",
     "reflection_encoded": "lyſtu"
   },
@@ -5883,7 +5883,7 @@
     "id": "15_193_003",
     "map_id": 15,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "platu",
     "reflection_encoded": "platu"
   },
@@ -5891,7 +5891,7 @@
     "id": "15_195_001",
     "map_id": 15,
     "place_id": "195",
-    "area_id": null,
+    "area_id": "15_2",
     "reflection_text": "snû",
     "reflection_encoded": "s&#xF50E;nû"
   },
@@ -5899,7 +5899,7 @@
     "id": "15_203_001",
     "map_id": 15,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "synu",
     "reflection_encoded": "synu"
   },
@@ -5907,7 +5907,7 @@
     "id": "15_203_002",
     "map_id": 15,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "15_4",
     "reflection_text": "platu",
     "reflection_encoded": "platu"
   },
@@ -6707,7 +6707,7 @@
     "id": "17_008_001",
     "map_id": 17,
     "place_id": "008",
-    "area_id": null,
+    "area_id": "17_9",
     "reflection_text": "dvā bàrti",
     "reflection_encoded": "dvā bàrti"
   },
@@ -6715,7 +6715,7 @@
     "id": "17_009a_001",
     "map_id": 17,
     "place_id": "009a",
-    "area_id": null,
+    "area_id": "17_5",
     "reflection_text": "dvā bàrt",
     "reflection_encoded": "dvā bàrt"
   },
@@ -6723,7 +6723,7 @@
     "id": "17_059_001",
     "map_id": 17,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -6731,7 +6731,7 @@
     "id": "17_011_001",
     "map_id": 17,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "17_4",
     "reflection_text": "dvbart",
     "reflection_encoded": "dv&#xE44B;bart"
   },
@@ -6739,7 +6739,7 @@
     "id": "17_058_001",
     "map_id": 17,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwâkrt",
     "reflection_encoded": "dwâkr&#xE462;t"
   },
@@ -6747,7 +6747,7 @@
     "id": "17_052_001",
     "map_id": 17,
     "place_id": "052",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6755,7 +6755,7 @@
     "id": "17_053_001",
     "map_id": 17,
     "place_id": "053",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6763,7 +6763,7 @@
     "id": "17_054_001",
     "map_id": 17,
     "place_id": "054",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6771,7 +6771,7 @@
     "id": "17_055_001",
     "map_id": 17,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6779,7 +6779,7 @@
     "id": "17_056_001",
     "map_id": 17,
     "place_id": "056",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6787,7 +6787,7 @@
     "id": "17_057_001",
     "map_id": 17,
     "place_id": "057",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwákra",
     "reflection_encoded": "dwákra"
   },
@@ -6795,7 +6795,7 @@
     "id": "17_100_001",
     "map_id": 17,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwâkṛt",
     "reflection_encoded": "dwâkṛt"
   },
@@ -6803,7 +6803,7 @@
     "id": "17_105_001",
     "map_id": 17,
     "place_id": "105",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -6811,7 +6811,7 @@
     "id": "17_106_001",
     "map_id": 17,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -6819,7 +6819,7 @@
     "id": "17_060_001",
     "map_id": 17,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6827,7 +6827,7 @@
     "id": "17_061_001",
     "map_id": 17,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6835,7 +6835,7 @@
     "id": "17_062_001",
     "map_id": 17,
     "place_id": "062",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dwâkat",
     "reflection_encoded": "dwâkat"
   },
@@ -6843,7 +6843,7 @@
     "id": "17_063_001",
     "map_id": 17,
     "place_id": "063",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dwâkat",
     "reflection_encoded": "dwâkat"
   },
@@ -6851,7 +6851,7 @@
     "id": "17_064_001",
     "map_id": 17,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "17_3",
     "reflection_text": "dvâbʀt",
     "reflection_encoded": "dvâb&#xF50E;ʀt"
   },
@@ -6859,7 +6859,7 @@
     "id": "17_068_001",
     "map_id": 17,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "17_5",
     "reflection_text": "dvâbaʀt",
     "reflection_encoded": "dvâbaʀt"
   },
@@ -6867,7 +6867,7 @@
     "id": "17_110_001",
     "map_id": 17,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkt",
     "reflection_encoded": "dvâk&#xF50E;t"
   },
@@ -6875,7 +6875,7 @@
     "id": "17_152_001",
     "map_id": 17,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6883,7 +6883,7 @@
     "id": "17_118_001",
     "map_id": 17,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6891,7 +6891,7 @@
     "id": "17_112_001",
     "map_id": 17,
     "place_id": "112",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6899,7 +6899,7 @@
     "id": "17_114_001",
     "map_id": 17,
     "place_id": "114",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6907,7 +6907,7 @@
     "id": "17_120_001",
     "map_id": 17,
     "place_id": "120",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6915,7 +6915,7 @@
     "id": "17_157_001",
     "map_id": 17,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6923,7 +6923,7 @@
     "id": "17_158_001",
     "map_id": 17,
     "place_id": "158",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6931,7 +6931,7 @@
     "id": "17_160_001",
     "map_id": 17,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6939,7 +6939,7 @@
     "id": "17_159_001",
     "map_id": 17,
     "place_id": "159",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6947,7 +6947,7 @@
     "id": "17_190_001",
     "map_id": 17,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6955,7 +6955,7 @@
     "id": "17_196_001",
     "map_id": 17,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6963,7 +6963,7 @@
     "id": "17_195_001",
     "map_id": 17,
     "place_id": "195",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -6971,7 +6971,7 @@
     "id": "17_163_001",
     "map_id": 17,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvkt",
     "reflection_encoded": "dv&#xE31A;k&#xF50E;t"
   },
@@ -6979,7 +6979,7 @@
     "id": "17_125_001",
     "map_id": 17,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkt",
     "reflection_encoded": "dvâk&#xE462;t"
   },
@@ -6987,7 +6987,7 @@
     "id": "17_183_001",
     "map_id": 17,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -6995,7 +6995,7 @@
     "id": "17_150_001",
     "map_id": 17,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7003,7 +7003,7 @@
     "id": "17_184_001",
     "map_id": 17,
     "place_id": "184",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7011,7 +7011,7 @@
     "id": "17_186_001",
     "map_id": 17,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7019,7 +7019,7 @@
     "id": "17_188_001",
     "map_id": 17,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7027,7 +7027,7 @@
     "id": "17_207_001",
     "map_id": 17,
     "place_id": "207",
-    "area_id": null,
+    "area_id": "17_8",
     "reflection_text": "dvâ bwta",
     "reflection_encoded": "dvâ bw&#xE644;ta"
   },
@@ -7035,7 +7035,7 @@
     "id": "17_209_001",
     "map_id": 17,
     "place_id": "209",
-    "area_id": null,
+    "area_id": "17_8",
     "reflection_text": "dvâkrt, dvâ bwta",
     "reflection_encoded": "dvâkr&#xE462;t, dvâ bw&#xE63E;ta"
   },
@@ -7043,7 +7043,7 @@
     "id": "17_208_001",
     "map_id": 17,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7051,7 +7051,7 @@
     "id": "17_210_001",
     "map_id": 17,
     "place_id": "210",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -7059,7 +7059,7 @@
     "id": "17_211_001",
     "map_id": 17,
     "place_id": "211",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -7067,7 +7067,7 @@
     "id": "17_212_001",
     "map_id": 17,
     "place_id": "212",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -7075,7 +7075,7 @@
     "id": "17_239_001",
     "map_id": 17,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7083,7 +7083,7 @@
     "id": "17_237_001",
     "map_id": 17,
     "place_id": "237",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7091,7 +7091,7 @@
     "id": "17_233_001",
     "map_id": 17,
     "place_id": "233",
-    "area_id": null,
+    "area_id": "17_8",
     "reflection_text": "dvâ bwta",
     "reflection_encoded": "dvâ bw&#xE63E;ta"
   },
@@ -7099,7 +7099,7 @@
     "id": "17_248_001",
     "map_id": 17,
     "place_id": "248",
-    "area_id": null,
+    "area_id": "17_8",
     "reflection_text": "dvo̦ bta",
     "reflection_encoded": "dvo̦ b&#xE63E;ta"
   },
@@ -7107,7 +7107,7 @@
     "id": "17_189_001",
     "map_id": 17,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvkrat",
     "reflection_encoded": "dv&#xE32B;krat"
   },
@@ -7115,7 +7115,7 @@
     "id": "17_215_001",
     "map_id": 17,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7123,7 +7123,7 @@
     "id": "17_193_001",
     "map_id": 17,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7131,7 +7131,7 @@
     "id": "17_192_001",
     "map_id": 17,
     "place_id": "192",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -7139,7 +7139,7 @@
     "id": "17_220_001",
     "map_id": 17,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâk(r)at",
     "reflection_encoded": "dvâk(r)at"
   },
@@ -7147,7 +7147,7 @@
     "id": "17_240_001",
     "map_id": 17,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat, x + x",
     "reflection_encoded": "dvâkrat, x + x"
   },
@@ -7155,7 +7155,7 @@
     "id": "17_256_001",
     "map_id": 17,
     "place_id": "256",
-    "area_id": null,
+    "area_id": "17_8",
     "reflection_text": "dvâpōt",
     "reflection_encoded": "dvâpōt"
   },
@@ -7163,7 +7163,7 @@
     "id": "17_241_001",
     "map_id": 17,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâk&#xF50E;rt"
   },
@@ -7171,7 +7171,7 @@
     "id": "17_224_001",
     "map_id": 17,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "17_7",
     "reflection_text": "dvâkat",
     "reflection_encoded": "dvâkat"
   },
@@ -7179,7 +7179,7 @@
     "id": "17_201_001",
     "map_id": 17,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xE462;t"
   },
@@ -7187,7 +7187,7 @@
     "id": "17_197_001",
     "map_id": 17,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7195,7 +7195,7 @@
     "id": "17_198_001",
     "map_id": 17,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7203,7 +7203,7 @@
     "id": "17_221_001",
     "map_id": 17,
     "place_id": "221",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7211,7 +7211,7 @@
     "id": "17_029_001",
     "map_id": 17,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrat",
     "reflection_encoded": "dvj&#xE44B;krat"
   },
@@ -7219,7 +7219,7 @@
     "id": "17_030_001",
     "map_id": 17,
     "place_id": "030",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrt",
     "reflection_encoded": "dvj&#xE44B;kr&#xE40D;t"
   },
@@ -7227,7 +7227,7 @@
     "id": "17_032_001",
     "map_id": 17,
     "place_id": "032",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrat",
     "reflection_encoded": "dv&#xE452;jkrat"
   },
@@ -7235,7 +7235,7 @@
     "id": "17_031_001",
     "map_id": 17,
     "place_id": "031",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrat",
     "reflection_encoded": "dvâjkrat"
   },
@@ -7243,7 +7243,7 @@
     "id": "17_078_001",
     "map_id": 17,
     "place_id": "078",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvkrat",
     "reflection_encoded": "dv&#xE442;krat"
   },
@@ -7251,7 +7251,7 @@
     "id": "17_079_001",
     "map_id": 17,
     "place_id": "079",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrat",
     "reflection_encoded": "dvâjkrat"
   },
@@ -7259,7 +7259,7 @@
     "id": "17_077_001",
     "map_id": 17,
     "place_id": "077",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrat",
     "reflection_encoded": "dv&#xE452;jkrat"
   },
@@ -7267,7 +7267,7 @@
     "id": "17_076_001",
     "map_id": 17,
     "place_id": "076",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvkrat",
     "reflection_encoded": "dv&#xE44B;krat"
   },
@@ -7275,7 +7275,7 @@
     "id": "17_072_001",
     "map_id": 17,
     "place_id": "072",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvkt",
     "reflection_encoded": "dv&#xE442;k&#xEB15;t"
   },
@@ -7283,7 +7283,7 @@
     "id": "17_071_001",
     "map_id": 17,
     "place_id": "071",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvkrt",
     "reflection_encoded": "dv&#xE452;k&#xF50E;rt"
   },
@@ -7291,7 +7291,7 @@
     "id": "17_121_001",
     "map_id": 17,
     "place_id": "121",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkt",
     "reflection_encoded": "dvâk&#xEB15;t"
   },
@@ -7299,7 +7299,7 @@
     "id": "17_069_001",
     "map_id": 17,
     "place_id": "069",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dwâkrat",
     "reflection_encoded": "dwâkrat"
   },
@@ -7307,7 +7307,7 @@
     "id": "17_126_001",
     "map_id": 17,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrt",
     "reflection_encoded": "dvâkr&#xF50E;t"
   },
@@ -7315,7 +7315,7 @@
     "id": "17_166_001",
     "map_id": 17,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvkrt",
     "reflection_encoded": "dv&#xE32B;kr&#xE462;t"
   },
@@ -7323,7 +7323,7 @@
     "id": "17_164_001",
     "map_id": 17,
     "place_id": "164",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7331,7 +7331,7 @@
     "id": "17_203_001",
     "map_id": 17,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7339,7 +7339,7 @@
     "id": "17_202_001",
     "map_id": 17,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkt",
     "reflection_encoded": "dvâk&#xEB15;t"
   },
@@ -7347,7 +7347,7 @@
     "id": "17_128_001",
     "map_id": 17,
     "place_id": "128",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrat",
     "reflection_encoded": "dv&#xE452;jkrat"
   },
@@ -7355,7 +7355,7 @@
     "id": "17_127_001",
     "map_id": 17,
     "place_id": "127",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrat",
     "reflection_encoded": "dv&#xE452;jkrat"
   },
@@ -7363,7 +7363,7 @@
     "id": "17_084_001",
     "map_id": 17,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvkrat",
     "reflection_encoded": "dv&#xE32B;krat"
   },
@@ -7371,7 +7371,7 @@
     "id": "17_080_001",
     "map_id": 17,
     "place_id": "080",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrat",
     "reflection_encoded": "dvâjkrat"
   },
@@ -7379,7 +7379,7 @@
     "id": "17_134_001",
     "map_id": 17,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvjkrt",
     "reflection_encoded": "dv&#xE452;jkr&#xE462;t"
   },
@@ -7387,7 +7387,7 @@
     "id": "17_133_001",
     "map_id": 17,
     "place_id": "133",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrt",
     "reflection_encoded": "dvâjkr&#xE462;t"
   },
@@ -7395,7 +7395,7 @@
     "id": "17_132_001",
     "map_id": 17,
     "place_id": "132",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrt",
     "reflection_encoded": "dvâjkr&#xE462;t"
   },
@@ -7403,7 +7403,7 @@
     "id": "17_131_001",
     "map_id": 17,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrat",
     "reflection_encoded": "dvâjkrat"
   },
@@ -7411,7 +7411,7 @@
     "id": "17_130_001",
     "map_id": 17,
     "place_id": "130",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvâjkrat",
     "reflection_encoded": "dvâjkrat"
   },
@@ -7419,7 +7419,7 @@
     "id": "17_129_001",
     "map_id": 17,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "dvȁjkrat",
     "reflection_encoded": "dvȁjkrat"
   },
@@ -7427,7 +7427,7 @@
     "id": "17_044_001",
     "map_id": 17,
     "place_id": "044",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7435,7 +7435,7 @@
     "id": "17_036_001",
     "map_id": 17,
     "place_id": "036",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvȁkrat",
     "reflection_encoded": "dvȁkrat"
   },
@@ -7443,7 +7443,7 @@
     "id": "17_037_001",
     "map_id": 17,
     "place_id": "037",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7451,7 +7451,7 @@
     "id": "17_081_001",
     "map_id": 17,
     "place_id": "081",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7459,7 +7459,7 @@
     "id": "17_082_001",
     "map_id": 17,
     "place_id": "082",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7467,7 +7467,7 @@
     "id": "17_083_001",
     "map_id": 17,
     "place_id": "083",
-    "area_id": null,
+    "area_id": "17_6",
     "reflection_text": "dvâkrat",
     "reflection_encoded": "dvâkrat"
   },
@@ -7475,7 +7475,7 @@
     "id": "17_025_001",
     "map_id": 17,
     "place_id": "025",
-    "area_id": null,
+    "area_id": "17_3",
     "reflection_text": "dvjẹ brti",
     "reflection_encoded": "dvjẹ b&#xE644;rti"
   },
@@ -7483,7 +7483,7 @@
     "id": "17_027_001",
     "map_id": 17,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "17_3",
     "reflection_text": "dvjẹ bârti",
     "reflection_encoded": "dvjẹ bârti"
   },
@@ -7491,7 +7491,7 @@
     "id": "17_070_001",
     "map_id": 17,
     "place_id": "070",
-    "area_id": null,
+    "area_id": "17_4",
     "reflection_text": "dvbart",
     "reflection_encoded": "dv&#xE44B;bart"
   },
@@ -7499,7 +7499,7 @@
     "id": "17_073_001",
     "map_id": 17,
     "place_id": "073",
-    "area_id": null,
+    "area_id": "17_3",
     "reflection_text": "dv bārti",
     "reflection_encoded": "dv&#xE442; bārti"
   },
@@ -7507,7 +7507,7 @@
     "id": "17_074_001",
     "map_id": 17,
     "place_id": "074",
-    "area_id": null,
+    "area_id": "17_3",
     "reflection_text": "dv bârti",
     "reflection_encoded": "dv&#xF167; bârti"
   },
@@ -7515,7 +7515,7 @@
     "id": "17_075_001",
     "map_id": 17,
     "place_id": "075",
-    "area_id": null,
+    "area_id": "17_2",
     "reflection_text": "mbrt",
     "reflection_encoded": "&#xE462;mb&#xF609;rt"
   },
@@ -14859,7 +14859,7 @@
     "id": "27_002_001",
     "map_id": 27,
     "place_id": "002",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "ok",
     "reflection_encoded": "ok&#xF165;"
   },
@@ -14867,7 +14867,7 @@
     "id": "27_004_001",
     "map_id": 27,
     "place_id": "004",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "okej",
     "reflection_encoded": "okej"
   },
@@ -14875,7 +14875,7 @@
     "id": "27_084_001",
     "map_id": 27,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "kọl",
     "reflection_encoded": "kọl&#xE44B;"
   },
@@ -14883,7 +14883,7 @@
     "id": "27_134_001",
     "map_id": 27,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "kl",
     "reflection_encoded": "k&#xE655;l&#xE44B;"
   },
@@ -14891,7 +14891,7 @@
     "id": "27_168_001",
     "map_id": 27,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "kul",
     "reflection_encoded": "kul&#xE44B;&#xF699;"
   },
@@ -14899,7 +14899,7 @@
     "id": "27_169_001",
     "map_id": 27,
     "place_id": "169",
-    "area_id": null,
+    "area_id": "27_4",
     "reflection_text": "kọl",
     "reflection_encoded": "kọl&#xE44B;"
   },
@@ -14907,7 +14907,7 @@
     "id": "27_203_001",
     "map_id": 27,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "27_3",
     "reflection_text": "okej",
     "reflection_encoded": "okej"
   },
@@ -14915,7 +14915,7 @@
     "id": "27_218_001",
     "map_id": 27,
     "place_id": "218",
-    "area_id": null,
+    "area_id": "27_3",
     "reflection_text": "okei",
     "reflection_encoded": "okei"
   },
@@ -16915,7 +16915,7 @@
     "id": "30_001_001",
     "map_id": 30,
     "place_id": "001",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "lepe",
     "reflection_encoded": "lepe"
   },
@@ -16923,7 +16923,7 @@
     "id": "30_008_001",
     "map_id": 30,
     "place_id": "008",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -16931,7 +16931,7 @@
     "id": "30_011_001",
     "map_id": 30,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbrà",
     "reflection_encoded": "d&#xE619;brà"
   },
@@ -16939,7 +16939,7 @@
     "id": "30_021_001",
     "map_id": 30,
     "place_id": "021",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "fuete",
     "reflection_encoded": "fuete"
   },
@@ -16947,7 +16947,7 @@
     "id": "30_025_001",
     "map_id": 30,
     "place_id": "025",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωra",
     "reflection_encoded": "dω&#xF10E;ra"
   },
@@ -16955,7 +16955,7 @@
     "id": "30_027_001",
     "map_id": 30,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dar",
     "reflection_encoded": "d&#xE644;ar&#xF699;"
   },
@@ -16963,7 +16963,7 @@
     "id": "30_029_001",
     "map_id": 30,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dr",
     "reflection_encoded": "d&#xF10E;r&#xF699;"
   },
@@ -16971,7 +16971,7 @@
     "id": "30_030_001",
     "map_id": 30,
     "place_id": "030",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dr",
     "reflection_encoded": "d&#xF10E;r&#xF699;"
   },
@@ -16979,7 +16979,7 @@
     "id": "30_031_001",
     "map_id": 30,
     "place_id": "031",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -16987,7 +16987,7 @@
     "id": "30_032_001",
     "map_id": 30,
     "place_id": "032",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -16995,7 +16995,7 @@
     "id": "30_036_001",
     "map_id": 30,
     "place_id": "036",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17003,7 +17003,7 @@
     "id": "30_037_001",
     "map_id": 30,
     "place_id": "037",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17011,7 +17011,7 @@
     "id": "30_041_001",
     "map_id": 30,
     "place_id": "041",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "železne",
     "reflection_encoded": "železne"
   },
@@ -17019,7 +17019,7 @@
     "id": "30_044_001",
     "map_id": 30,
     "place_id": "044",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE63E;bra"
   },
@@ -17027,7 +17027,7 @@
     "id": "30_047_001",
     "map_id": 30,
     "place_id": "047",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "zaprte",
     "reflection_encoded": "zaprte"
   },
@@ -17035,7 +17035,7 @@
     "id": "30_055_001",
     "map_id": 30,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "nre",
     "reflection_encoded": "n&#xE629;re"
   },
@@ -17043,7 +17043,7 @@
     "id": "30_058_001",
     "map_id": 30,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "đƀr",
     "reflection_encoded": "đ&#xF212;ƀr&#xF699;"
   },
@@ -17051,7 +17051,7 @@
     "id": "30_059_001",
     "map_id": 30,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17059,7 +17059,7 @@
     "id": "30_060_001",
     "map_id": 30,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17067,7 +17067,7 @@
     "id": "30_061_001",
     "map_id": 30,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17075,7 +17075,7 @@
     "id": "30_064_001",
     "map_id": 30,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dʀ",
     "reflection_encoded": "d&#xE655;ʀ&#xF10E;"
   },
@@ -17083,7 +17083,7 @@
     "id": "30_066_001",
     "map_id": 30,
     "place_id": "066",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17091,7 +17091,7 @@
     "id": "30_067_001",
     "map_id": 30,
     "place_id": "067",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17099,7 +17099,7 @@
     "id": "30_068_001",
     "map_id": 30,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbʀa",
     "reflection_encoded": "d&#xE644;bʀa"
   },
@@ -17107,7 +17107,7 @@
     "id": "30_069_001",
     "map_id": 30,
     "place_id": "069",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbrẹ",
     "reflection_encoded": "d&#xE644;brẹ"
   },
@@ -17115,7 +17115,7 @@
     "id": "30_070_001",
     "map_id": 30,
     "place_id": "070",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dr",
     "reflection_encoded": "d&#xE644;r&#xF699;"
   },
@@ -17123,7 +17123,7 @@
     "id": "30_071_001",
     "map_id": 30,
     "place_id": "071",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17131,7 +17131,7 @@
     "id": "30_072_001",
     "map_id": 30,
     "place_id": "072",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17139,7 +17139,7 @@
     "id": "30_073_001",
     "map_id": 30,
     "place_id": "073",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dr",
     "reflection_encoded": "d&#xE644;r&#xF699;"
   },
@@ -17147,7 +17147,7 @@
     "id": "30_076_001",
     "map_id": 30,
     "place_id": "076",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17155,7 +17155,7 @@
     "id": "30_077_001",
     "map_id": 30,
     "place_id": "077",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17163,7 +17163,7 @@
     "id": "30_078_001",
     "map_id": 30,
     "place_id": "078",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dr",
     "reflection_encoded": "d&#xE644;r&#xF699;"
   },
@@ -17171,7 +17171,7 @@
     "id": "30_079_001",
     "map_id": 30,
     "place_id": "079",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17179,7 +17179,7 @@
     "id": "30_080_001",
     "map_id": 30,
     "place_id": "080",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17187,7 +17187,7 @@
     "id": "30_082_001",
     "map_id": 30,
     "place_id": "082",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17195,7 +17195,7 @@
     "id": "30_083_001",
     "map_id": 30,
     "place_id": "083",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17203,7 +17203,7 @@
     "id": "30_084_001",
     "map_id": 30,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17211,7 +17211,7 @@
     "id": "30_086_001",
     "map_id": 30,
     "place_id": "086",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dobre",
     "reflection_encoded": "dobre"
   },
@@ -17219,7 +17219,7 @@
     "id": "30_100_001",
     "map_id": 30,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE655;br&#xE406;"
   },
@@ -17227,7 +17227,7 @@
     "id": "30_106_001",
     "map_id": 30,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17235,7 +17235,7 @@
     "id": "30_110_001",
     "map_id": 30,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17243,7 +17243,7 @@
     "id": "30_112_001",
     "map_id": 30,
     "place_id": "112",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17251,7 +17251,7 @@
     "id": "30_115_001",
     "map_id": 30,
     "place_id": "115",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "lpe",
     "reflection_encoded": "l&#xF165;pe"
   },
@@ -17259,7 +17259,7 @@
     "id": "30_118_001",
     "map_id": 30,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbrẹ",
     "reflection_encoded": "d&#xF212;brẹ"
   },
@@ -17267,7 +17267,7 @@
     "id": "30_120_001",
     "map_id": 30,
     "place_id": "120",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17275,7 +17275,7 @@
     "id": "30_121_001",
     "map_id": 30,
     "place_id": "121",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17283,7 +17283,7 @@
     "id": "30_125_001",
     "map_id": 30,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17291,7 +17291,7 @@
     "id": "30_126_001",
     "map_id": 30,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17299,7 +17299,7 @@
     "id": "30_127_001",
     "map_id": 30,
     "place_id": "127",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17307,7 +17307,7 @@
     "id": "30_129_001",
     "map_id": 30,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17315,7 +17315,7 @@
     "id": "30_131_001",
     "map_id": 30,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17323,7 +17323,7 @@
     "id": "30_133_001",
     "map_id": 30,
     "place_id": "133",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17331,7 +17331,7 @@
     "id": "30_134_001",
     "map_id": 30,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xF699;"
   },
@@ -17339,7 +17339,7 @@
     "id": "30_135_001",
     "map_id": 30,
     "place_id": "135",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17347,7 +17347,7 @@
     "id": "30_141_001",
     "map_id": 30,
     "place_id": "141",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "druge",
     "reflection_encoded": "druge"
   },
@@ -17355,7 +17355,7 @@
     "id": "30_148_001",
     "map_id": 30,
     "place_id": "148",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dobre",
     "reflection_encoded": "dobre"
   },
@@ -17363,7 +17363,7 @@
     "id": "30_150_001",
     "map_id": 30,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xE385;"
   },
@@ -17371,7 +17371,7 @@
     "id": "30_152_001",
     "map_id": 30,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17379,7 +17379,7 @@
     "id": "30_155_001",
     "map_id": 30,
     "place_id": "155",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωbra",
     "reflection_encoded": "dω&#xF212;bra"
   },
@@ -17387,7 +17387,7 @@
     "id": "30_156_001",
     "map_id": 30,
     "place_id": "156",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17395,7 +17395,7 @@
     "id": "30_160_001",
     "map_id": 30,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xF212;br&#xF699;"
   },
@@ -17403,7 +17403,7 @@
     "id": "30_161_001",
     "map_id": 30,
     "place_id": "161",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17411,7 +17411,7 @@
     "id": "30_163_001",
     "map_id": 30,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17419,7 +17419,7 @@
     "id": "30_166_001",
     "map_id": 30,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17427,7 +17427,7 @@
     "id": "30_167_001",
     "map_id": 30,
     "place_id": "167",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17435,7 +17435,7 @@
     "id": "30_168_001",
     "map_id": 30,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE63E;br&#xF699;"
   },
@@ -17443,7 +17443,7 @@
     "id": "30_169_001",
     "map_id": 30,
     "place_id": "169",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17451,7 +17451,7 @@
     "id": "30_180_001",
     "map_id": 30,
     "place_id": "180",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "pune",
     "reflection_encoded": "pune"
   },
@@ -17459,7 +17459,7 @@
     "id": "30_183_001",
     "map_id": 30,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE63E;br&#xE385;"
   },
@@ -17467,7 +17467,7 @@
     "id": "30_184_001",
     "map_id": 30,
     "place_id": "184",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17475,7 +17475,7 @@
     "id": "30_186_001",
     "map_id": 30,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE644;bra"
   },
@@ -17483,7 +17483,7 @@
     "id": "30_188_001",
     "map_id": 30,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωbra",
     "reflection_encoded": "dω&#xF212;bra"
   },
@@ -17491,7 +17491,7 @@
     "id": "30_189_001",
     "map_id": 30,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωbra",
     "reflection_encoded": "dω&#xF212;bra"
   },
@@ -17499,7 +17499,7 @@
     "id": "30_190_001",
     "map_id": 30,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE608;bra"
   },
@@ -17507,7 +17507,7 @@
     "id": "30_192_001",
     "map_id": 30,
     "place_id": "192",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17515,7 +17515,7 @@
     "id": "30_193_001",
     "map_id": 30,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωbra",
     "reflection_encoded": "dω&#xE608;bra"
   },
@@ -17523,7 +17523,7 @@
     "id": "30_196_001",
     "map_id": 30,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17531,7 +17531,7 @@
     "id": "30_197_001",
     "map_id": 30,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dωbra",
     "reflection_encoded": "dω&#xE608;bra"
   },
@@ -17539,7 +17539,7 @@
     "id": "30_198_001",
     "map_id": 30,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17547,7 +17547,7 @@
     "id": "30_201_001",
     "map_id": 30,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xF212;br&#xF699;"
   },
@@ -17555,7 +17555,7 @@
     "id": "30_202_001",
     "map_id": 30,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xE644;br&#xF699;"
   },
@@ -17563,7 +17563,7 @@
     "id": "30_203_001",
     "map_id": 30,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17571,7 +17571,7 @@
     "id": "30_204_001",
     "map_id": 30,
     "place_id": "204",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xF699;"
   },
@@ -17579,7 +17579,7 @@
     "id": "30_207_001",
     "map_id": 30,
     "place_id": "207",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dbr",
     "reflection_encoded": "d&#xE644;br&#xE385;"
   },
@@ -17587,7 +17587,7 @@
     "id": "30_208_001",
     "map_id": 30,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE644;bra"
   },
@@ -17595,7 +17595,7 @@
     "id": "30_211_001",
     "map_id": 30,
     "place_id": "211",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE644;bra"
   },
@@ -17603,7 +17603,7 @@
     "id": "30_215_001",
     "map_id": 30,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "30_2",
     "reflection_text": "dωbr",
     "reflection_encoded": "dω&#xF212;br&#xF699;"
   },
@@ -17611,7 +17611,7 @@
     "id": "30_220_001",
     "map_id": 30,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17619,7 +17619,7 @@
     "id": "30_221_001",
     "map_id": 30,
     "place_id": "221",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17627,7 +17627,7 @@
     "id": "30_224_001",
     "map_id": 30,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17635,7 +17635,7 @@
     "id": "30_229_001",
     "map_id": 30,
     "place_id": "229",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "mláda",
     "reflection_encoded": "mláda"
   },
@@ -17643,7 +17643,7 @@
     "id": "30_233_001",
     "map_id": 30,
     "place_id": "233",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE63B;bra"
   },
@@ -17651,7 +17651,7 @@
     "id": "30_237_001",
     "map_id": 30,
     "place_id": "237",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE644;bra"
   },
@@ -17659,7 +17659,7 @@
     "id": "30_240_001",
     "map_id": 30,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17667,7 +17667,7 @@
     "id": "30_241_001",
     "map_id": 30,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xF212;bra"
   },
@@ -17675,7 +17675,7 @@
     "id": "30_247_001",
     "map_id": 30,
     "place_id": "247",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "lépa",
     "reflection_encoded": "lépa"
   },
@@ -17683,7 +17683,7 @@
     "id": "30_248_001",
     "map_id": 30,
     "place_id": "248",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbrȁ",
     "reflection_encoded": "d&#xE655;brȁ"
   },
@@ -17691,7 +17691,7 @@
     "id": "30_251_001",
     "map_id": 30,
     "place_id": "251",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "žūtè, žūtà",
     "reflection_encoded": "žūtè, žūtà"
   },
@@ -17699,7 +17699,7 @@
     "id": "30_252_001",
     "map_id": 30,
     "place_id": "252",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "muȧda",
     "reflection_encoded": "muȧda"
   },
@@ -17707,7 +17707,7 @@
     "id": "30_253_001",
     "map_id": 30,
     "place_id": "253",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dòbra",
     "reflection_encoded": "dòbra"
   },
@@ -17715,7 +17715,7 @@
     "id": "30_254_001",
     "map_id": 30,
     "place_id": "254",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "drága",
     "reflection_encoded": "drága"
   },
@@ -17723,7 +17723,7 @@
     "id": "30_256_001",
     "map_id": 30,
     "place_id": "256",
-    "area_id": null,
+    "area_id": "30_3",
     "reflection_text": "dbra",
     "reflection_encoded": "d&#xE606;bra"
   },
@@ -18555,7 +18555,7 @@
     "id": "32_059_001",
     "map_id": 32,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "32_7",
     "reflection_text": "a - i",
     "reflection_encoded": "a - i"
   },
@@ -18563,7 +18563,7 @@
     "id": "32_058_001",
     "map_id": 32,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18571,7 +18571,7 @@
     "id": "32_060_001",
     "map_id": 32,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18579,7 +18579,7 @@
     "id": "32_099_001",
     "map_id": 32,
     "place_id": "099",
-    "area_id": null,
+    "area_id": "32_2",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18587,7 +18587,7 @@
     "id": "32_065_001",
     "map_id": 32,
     "place_id": "065",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18595,7 +18595,7 @@
     "id": "32_062_001",
     "map_id": 32,
     "place_id": "062",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - e",
     "reflection_encoded": "a - e"
   },
@@ -18603,7 +18603,7 @@
     "id": "32_023_001",
     "map_id": 32,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18611,7 +18611,7 @@
     "id": "32_068_001",
     "map_id": 32,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "32_7",
     "reflection_text": "a - i",
     "reflection_encoded": "a - i"
   },
@@ -18619,7 +18619,7 @@
     "id": "32_124_001",
     "map_id": 32,
     "place_id": "124",
-    "area_id": null,
+    "area_id": "32_5",
     "reflection_text": "a - e",
     "reflection_encoded": "a - e"
   },
@@ -18627,7 +18627,7 @@
     "id": "32_157_001",
     "map_id": 32,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18635,7 +18635,7 @@
     "id": "32_029_001",
     "map_id": 32,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "32_2",
     "reflection_text": "I - e",
     "reflection_encoded": "I - e"
   },
@@ -18643,7 +18643,7 @@
     "id": "32_007_001",
     "map_id": 32,
     "place_id": "007",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18651,7 +18651,7 @@
     "id": "32_129_001",
     "map_id": 32,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "32_5",
     "reflection_text": "a - e",
     "reflection_encoded": "a - e"
   },
@@ -18659,7 +18659,7 @@
     "id": "32_128_001",
     "map_id": 32,
     "place_id": "128",
-    "area_id": null,
+    "area_id": "32_7",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18667,7 +18667,7 @@
     "id": "32_168_001",
     "map_id": 32,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "32_3",
     "reflection_text": "e - e",
     "reflection_encoded": "e - e"
   },
@@ -18675,7 +18675,7 @@
     "id": "32_137_001",
     "map_id": 32,
     "place_id": "137",
-    "area_id": null,
+    "area_id": "32_2",
     "reflection_text": "I - e",
     "reflection_encoded": "I - e"
   },
@@ -18683,7 +18683,7 @@
     "id": "32_202_001",
     "map_id": 32,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18691,7 +18691,7 @@
     "id": "32_201_001",
     "map_id": 32,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "32_5",
     "reflection_text": "a - e",
     "reflection_encoded": "a - e"
   },
@@ -18699,7 +18699,7 @@
     "id": "32_224_001",
     "map_id": 32,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18707,7 +18707,7 @@
     "id": "32_242_001",
     "map_id": 32,
     "place_id": "242",
-    "area_id": null,
+    "area_id": "32_9",
     "reflection_text": "e - a",
     "reflection_encoded": "e - a"
   },
@@ -18715,7 +18715,7 @@
     "id": "32_194_001",
     "map_id": 32,
     "place_id": "194",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18723,7 +18723,7 @@
     "id": "32_210_001",
     "map_id": 32,
     "place_id": "210",
-    "area_id": null,
+    "area_id": "32_6",
     "reflection_text": "I - a",
     "reflection_encoded": "I - a"
   },
@@ -18731,7 +18731,7 @@
     "id": "32_257_001",
     "map_id": 32,
     "place_id": "257",
-    "area_id": null,
+    "area_id": "32_8",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18739,7 +18739,7 @@
     "id": "32_260_001",
     "map_id": 32,
     "place_id": "260",
-    "area_id": null,
+    "area_id": "32_4",
     "reflection_text": "a - a",
     "reflection_encoded": "a - a"
   },
@@ -18747,7 +18747,7 @@
     "id": "33_008_001",
     "map_id": 33,
     "place_id": "008",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wkno̦",
     "reflection_encoded": "w&#xE606;kno̦"
   },
@@ -18755,7 +18755,7 @@
     "id": "33_011_001",
     "map_id": 33,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wo̦kn",
     "reflection_encoded": "wo̦kn&#xE606;"
   },
@@ -18763,7 +18763,7 @@
     "id": "33_059_001",
     "map_id": 33,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE606;kṇ"
   },
@@ -18771,7 +18771,7 @@
     "id": "33_060_001",
     "map_id": 33,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wo̦kn",
     "reflection_encoded": "wo̦k&#xF50E;n"
   },
@@ -18779,7 +18779,7 @@
     "id": "33_064_001",
     "map_id": 33,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE617;k&#xF50E;n"
   },
@@ -18787,7 +18787,7 @@
     "id": "33_023_001",
     "map_id": 33,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "mestъ",
     "reflection_encoded": "mestъ"
   },
@@ -18795,7 +18795,7 @@
     "id": "33_025_001",
     "map_id": 33,
     "place_id": "025",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "ọâkn",
     "reflection_encoded": "ọâkn&#xF50E;"
   },
@@ -18803,7 +18803,7 @@
     "id": "33_026_001",
     "map_id": 33,
     "place_id": "026",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE644;knọ"
   },
@@ -18811,7 +18811,7 @@
     "id": "33_026_002",
     "map_id": 33,
     "place_id": "026",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "óᵃknə",
     "reflection_encoded": "óᵃknə"
   },
@@ -18819,7 +18819,7 @@
     "id": "33_068_001",
     "map_id": 33,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "no̦",
     "reflection_encoded": "&#xE644;&#xEAF3;no̦"
   },
@@ -18827,7 +18827,7 @@
     "id": "33_070_001",
     "map_id": 33,
     "place_id": "070",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno",
     "reflection_encoded": "&#xE644;kno"
   },
@@ -18835,7 +18835,7 @@
     "id": "33_073_001",
     "map_id": 33,
     "place_id": "073",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "ôknu",
     "reflection_encoded": "ôknu"
   },
@@ -18843,7 +18843,7 @@
     "id": "33_029_001",
     "map_id": 33,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "âknọ",
     "reflection_encoded": "âknọ"
   },
@@ -18851,7 +18851,7 @@
     "id": "33_074_001",
     "map_id": 33,
     "place_id": "074",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE644;knọ"
   },
@@ -18859,7 +18859,7 @@
     "id": "33_030_001",
     "map_id": 33,
     "place_id": "030",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "âknọ",
     "reflection_encoded": "âknọ"
   },
@@ -18867,7 +18867,7 @@
     "id": "33_031_001",
     "map_id": 33,
     "place_id": "031",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE63E;kno̦"
   },
@@ -18875,7 +18875,7 @@
     "id": "33_032_001",
     "map_id": 33,
     "place_id": "032",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE644;knọ"
   },
@@ -18883,7 +18883,7 @@
     "id": "33_036_001",
     "map_id": 33,
     "place_id": "036",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE644;kno̦"
   },
@@ -18891,7 +18891,7 @@
     "id": "33_037_001",
     "map_id": 33,
     "place_id": "037",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE63E;kno̦"
   },
@@ -18899,7 +18899,7 @@
     "id": "33_044_001",
     "map_id": 33,
     "place_id": "044",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE644;knọ"
   },
@@ -18907,7 +18907,7 @@
     "id": "33_055_001",
     "map_id": 33,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "ökn",
     "reflection_encoded": "ökn&#xE628;"
   },
@@ -18915,7 +18915,7 @@
     "id": "33_059_002",
     "map_id": 33,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE60E;kṇ"
   },
@@ -18923,7 +18923,7 @@
     "id": "33_058_001",
     "map_id": 33,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE644;kno̦"
   },
@@ -18931,7 +18931,7 @@
     "id": "33_061_001",
     "map_id": 33,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE60E;knọ"
   },
@@ -18939,7 +18939,7 @@
     "id": "33_065_001",
     "map_id": 33,
     "place_id": "065",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "mlék",
     "reflection_encoded": "mlék"
   },
@@ -18947,7 +18947,7 @@
     "id": "33_066_001",
     "map_id": 33,
     "place_id": "066",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE60E;kṇ"
   },
@@ -18955,7 +18955,7 @@
     "id": "33_067_001",
     "map_id": 33,
     "place_id": "067",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE644;kṇ"
   },
@@ -18963,7 +18963,7 @@
     "id": "33_069_001",
     "map_id": 33,
     "place_id": "069",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE644;kno̦"
   },
@@ -18971,7 +18971,7 @@
     "id": "33_071_001",
     "map_id": 33,
     "place_id": "071",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE644;kn&#xF50E;"
   },
@@ -18979,7 +18979,7 @@
     "id": "33_121_001",
     "map_id": 33,
     "place_id": "121",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE644;kn&#xF50E;"
   },
@@ -18987,7 +18987,7 @@
     "id": "33_072_001",
     "map_id": 33,
     "place_id": "072",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE644;kn&#xF50E;"
   },
@@ -18995,7 +18995,7 @@
     "id": "33_075_001",
     "map_id": 33,
     "place_id": "075",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE644;kno̦"
   },
@@ -19003,7 +19003,7 @@
     "id": "33_077_001",
     "map_id": 33,
     "place_id": "077",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "ʷo̦kno̦",
     "reflection_encoded": "ʷ&#xE63E;o̦kno̦"
   },
@@ -19011,7 +19011,7 @@
     "id": "33_127_001",
     "map_id": 33,
     "place_id": "127",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE644;knọ"
   },
@@ -19019,7 +19019,7 @@
     "id": "33_079_001",
     "map_id": 33,
     "place_id": "079",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE644;knu"
   },
@@ -19027,7 +19027,7 @@
     "id": "33_080_001",
     "map_id": 33,
     "place_id": "080",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE644;knu"
   },
@@ -19035,7 +19035,7 @@
     "id": "33_081_001",
     "map_id": 33,
     "place_id": "081",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE63E;kno̦"
   },
@@ -19043,7 +19043,7 @@
     "id": "33_083_001",
     "map_id": 33,
     "place_id": "083",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE63B;knọ"
   },
@@ -19051,7 +19051,7 @@
     "id": "33_084_001",
     "map_id": 33,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE63E;knọ"
   },
@@ -19059,7 +19059,7 @@
     "id": "33_091_001",
     "map_id": 33,
     "place_id": "091",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "vüho",
     "reflection_encoded": "vüho"
   },
@@ -19067,7 +19067,7 @@
     "id": "33_100_001",
     "map_id": 33,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "o̦kn",
     "reflection_encoded": "o̦kn&#xE606;"
   },
@@ -19075,7 +19075,7 @@
     "id": "33_106_001",
     "map_id": 33,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wkno̦",
     "reflection_encoded": "w&#xE60E;kno̦"
   },
@@ -19083,7 +19083,7 @@
     "id": "33_110_001",
     "map_id": 33,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE60E;kṇ"
   },
@@ -19091,7 +19091,7 @@
     "id": "33_115_001",
     "map_id": 33,
     "place_id": "115",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "vokno",
     "reflection_encoded": "vokno"
   },
@@ -19099,7 +19099,7 @@
     "id": "33_114_001",
     "map_id": 33,
     "place_id": "114",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;k&#xF50E;n"
   },
@@ -19107,7 +19107,7 @@
     "id": "33_152_001",
     "map_id": 33,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19115,7 +19115,7 @@
     "id": "33_118_001",
     "map_id": 33,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19123,7 +19123,7 @@
     "id": "33_119_001",
     "map_id": 33,
     "place_id": "119",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE60E;kṇ"
   },
@@ -19131,7 +19131,7 @@
     "id": "33_122_001",
     "map_id": 33,
     "place_id": "122",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "mlékъ",
     "reflection_encoded": "mlékъ"
   },
@@ -19139,7 +19139,7 @@
     "id": "33_125_001",
     "map_id": 33,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE60E;kṇ"
   },
@@ -19147,7 +19147,7 @@
     "id": "33_126_001",
     "map_id": 33,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE644;k&#xF50E;n"
   },
@@ -19155,7 +19155,7 @@
     "id": "33_166_001",
     "map_id": 33,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE644;kn"
   },
@@ -19163,7 +19163,7 @@
     "id": "33_129_001",
     "map_id": 33,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE644;kṇ"
   },
@@ -19171,7 +19171,7 @@
     "id": "33_131_001",
     "map_id": 33,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkṇ",
     "reflection_encoded": "w&#xE644;kṇ"
   },
@@ -19179,7 +19179,7 @@
     "id": "33_133_001",
     "map_id": 33,
     "place_id": "133",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE63E;kṇ"
   },
@@ -19187,7 +19187,7 @@
     "id": "33_168_001",
     "map_id": 33,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "vʷkno̦",
     "reflection_encoded": "vʷ&#xE644;kno̦"
   },
@@ -19195,7 +19195,7 @@
     "id": "33_169_001",
     "map_id": 33,
     "place_id": "169",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE644;kno̦"
   },
@@ -19203,7 +19203,7 @@
     "id": "33_135_001",
     "map_id": 33,
     "place_id": "135",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "blo̦k",
     "reflection_encoded": "&#xE644;blo̦k"
   },
@@ -19211,7 +19211,7 @@
     "id": "33_135_002",
     "map_id": 33,
     "place_id": "135",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "mlko̦",
     "reflection_encoded": "ml&#xE44B;ko̦"
   },
@@ -19219,7 +19219,7 @@
     "id": "33_148_001",
     "map_id": 33,
     "place_id": "148",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "okno",
     "reflection_encoded": "okno"
   },
@@ -19227,7 +19227,7 @@
     "id": "33_150_001",
     "map_id": 33,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wâknu",
     "reflection_encoded": "wâknu"
   },
@@ -19235,7 +19235,7 @@
     "id": "33_151_001",
     "map_id": 33,
     "place_id": "151",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "sòkn",
     "reflection_encoded": "sòkn"
   },
@@ -19243,7 +19243,7 @@
     "id": "33_153_001",
     "map_id": 33,
     "place_id": "153",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "mìₔst",
     "reflection_encoded": "mìₔst"
   },
@@ -19251,7 +19251,7 @@
     "id": "33_154_001",
     "map_id": 33,
     "place_id": "154",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "ltu",
     "reflection_encoded": "l&#xE407;tu"
   },
@@ -19259,7 +19259,7 @@
     "id": "33_154_002",
     "map_id": 33,
     "place_id": "154",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "lt",
     "reflection_encoded": "l&#xE407;t"
   },
@@ -19267,7 +19267,7 @@
     "id": "33_156_001",
     "map_id": 33,
     "place_id": "156",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19275,7 +19275,7 @@
     "id": "33_157_001",
     "map_id": 33,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;k&#xF50E;n"
   },
@@ -19283,7 +19283,7 @@
     "id": "33_160_001",
     "map_id": 33,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;k&#xF50E;n"
   },
@@ -19291,7 +19291,7 @@
     "id": "33_190_001",
     "map_id": 33,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kn",
     "reflection_encoded": "&#xE60E;k&#xF50E;n"
   },
@@ -19299,7 +19299,7 @@
     "id": "33_163_001",
     "map_id": 33,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19307,7 +19307,7 @@
     "id": "33_164_001",
     "map_id": 33,
     "place_id": "164",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;k&#xF50E;n"
   },
@@ -19315,7 +19315,7 @@
     "id": "33_167_001",
     "map_id": 33,
     "place_id": "167",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;k&#xF50E;n"
   },
@@ -19323,7 +19323,7 @@
     "id": "33_202_001",
     "map_id": 33,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19331,7 +19331,7 @@
     "id": "33_203_001",
     "map_id": 33,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19339,7 +19339,7 @@
     "id": "33_183_001",
     "map_id": 33,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE63E;kno̦"
   },
@@ -19347,7 +19347,7 @@
     "id": "33_184_001",
     "map_id": 33,
     "place_id": "184",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wâknu",
     "reflection_encoded": "wâknu"
   },
@@ -19355,7 +19355,7 @@
     "id": "33_206_001",
     "map_id": 33,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "léto",
     "reflection_encoded": "l&#xE578;éto"
   },
@@ -19363,7 +19363,7 @@
     "id": "33_186_001",
     "map_id": 33,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "o̦kṇ",
     "reflection_encoded": "&#xE63E;o̦kṇ"
   },
@@ -19371,7 +19371,7 @@
     "id": "33_188_001",
     "map_id": 33,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "vkn",
     "reflection_encoded": "v&#xE60E;k&#xF50E;n"
   },
@@ -19379,7 +19379,7 @@
     "id": "33_189_001",
     "map_id": 33,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wákṇ",
     "reflection_encoded": "wákṇ"
   },
@@ -19387,7 +19387,7 @@
     "id": "33_189_002",
     "map_id": 33,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "wkn",
     "reflection_encoded": "w&#xE60E;kn&#xF50E;"
   },
@@ -19395,7 +19395,7 @@
     "id": "33_215_001",
     "map_id": 33,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wkna",
     "reflection_encoded": "w&#xE60E;kna"
   },
@@ -19403,7 +19403,7 @@
     "id": "33_192_001",
     "map_id": 33,
     "place_id": "192",
-    "area_id": null,
+    "area_id": "33_4",
     "reflection_text": "kṇ",
     "reflection_encoded": "&#xE60E;kṇ"
   },
@@ -19411,7 +19411,7 @@
     "id": "33_193_001",
     "map_id": 33,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE60E;knu"
   },
@@ -19419,7 +19419,7 @@
     "id": "33_196_001",
     "map_id": 33,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "33_2",
     "reflection_text": "kn",
     "reflection_encoded": "&#xE60E;kn&#xF50E;"
   },
@@ -19427,7 +19427,7 @@
     "id": "33_198_001",
     "map_id": 33,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "knu",
     "reflection_encoded": "&#xE60E;knu"
   },
@@ -19435,7 +19435,7 @@
     "id": "33_197_001",
     "map_id": 33,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "uknu",
     "reflection_encoded": "u&#xE60E;knu"
   },
@@ -19443,7 +19443,7 @@
     "id": "33_224_001",
     "map_id": 33,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "knu",
     "reflection_encoded": "&#xE60E;knu"
   },
@@ -19451,7 +19451,7 @@
     "id": "33_201_001",
     "map_id": 33,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE60E;knu"
   },
@@ -19459,7 +19459,7 @@
     "id": "33_204_001",
     "map_id": 33,
     "place_id": "204",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "kno̦",
     "reflection_encoded": "&#xE63E;kno̦"
   },
@@ -19467,7 +19467,7 @@
     "id": "33_207_001",
     "map_id": 33,
     "place_id": "207",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE644;knọ"
   },
@@ -19475,7 +19475,7 @@
     "id": "33_208_001",
     "map_id": 33,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE644;knọ"
   },
@@ -19483,7 +19483,7 @@
     "id": "33_212_001",
     "map_id": 33,
     "place_id": "212",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wȁknu",
     "reflection_encoded": "wȁknu"
   },
@@ -19491,7 +19491,7 @@
     "id": "33_239_001",
     "map_id": 33,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE644;knu"
   },
@@ -19499,7 +19499,7 @@
     "id": "33_220_001",
     "map_id": 33,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "knu",
     "reflection_encoded": "&#xE60E;knu"
   },
@@ -19507,7 +19507,7 @@
     "id": "33_221_001",
     "map_id": 33,
     "place_id": "221",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "ršátǔ",
     "reflection_encoded": "r&#xE464;š&#xE172;átǔ"
   },
@@ -19515,7 +19515,7 @@
     "id": "33_222_001",
     "map_id": 33,
     "place_id": "222",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "óknu",
     "reflection_encoded": "óknu"
   },
@@ -19523,7 +19523,7 @@
     "id": "33_241_001",
     "map_id": 33,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wkno̦",
     "reflection_encoded": "w&#xE60E;kno̦"
   },
@@ -19531,7 +19531,7 @@
     "id": "33_229_001",
     "map_id": 33,
     "place_id": "229",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "písmo",
     "reflection_encoded": "písmo"
   },
@@ -19539,7 +19539,7 @@
     "id": "33_233_001",
     "map_id": 33,
     "place_id": "233",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE63B;knọ"
   },
@@ -19547,7 +19547,7 @@
     "id": "33_239_002",
     "map_id": 33,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "wknu",
     "reflection_encoded": "w&#xE644;knu"
   },
@@ -19555,7 +19555,7 @@
     "id": "33_240_001",
     "map_id": 33,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE60E;knọ"
   },
@@ -19563,7 +19563,7 @@
     "id": "33_241_002",
     "map_id": 33,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "wknọ",
     "reflection_encoded": "w&#xE60E;knọ"
   },
@@ -19571,7 +19571,7 @@
     "id": "33_256_001",
     "map_id": 33,
     "place_id": "256",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "knọ",
     "reflection_encoded": "&#xE60E;knọ"
   },
@@ -19579,7 +19579,7 @@
     "id": "33_246_001",
     "map_id": 33,
     "place_id": "246",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "pèro",
     "reflection_encoded": "pèro"
   },
@@ -19587,7 +19587,7 @@
     "id": "33_248_001",
     "map_id": 33,
     "place_id": "248",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "ọkn",
     "reflection_encoded": "ọkn&#xE635;"
   },
@@ -19595,7 +19595,7 @@
     "id": "33_259_001",
     "map_id": 33,
     "place_id": "259",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "lȅto",
     "reflection_encoded": "lȅto"
   },
@@ -19603,7 +19603,7 @@
     "id": "33_260_001",
     "map_id": 33,
     "place_id": "260",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "pužalo",
     "reflection_encoded": "pužalo"
   },
@@ -19611,7 +19611,7 @@
     "id": "33_251_001",
     "map_id": 33,
     "place_id": "251",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "selò",
     "reflection_encoded": "selò"
   },
@@ -19619,7 +19619,7 @@
     "id": "33_262_001",
     "map_id": 33,
     "place_id": "262",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "selȍ",
     "reflection_encoded": "selȍ"
   },
@@ -19627,7 +19627,7 @@
     "id": "33_271_001",
     "map_id": 33,
     "place_id": "271",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "lȅto",
     "reflection_encoded": "lȅto"
   },
@@ -19643,7 +19643,7 @@
     "id": "33_252_001",
     "map_id": 33,
     "place_id": "252",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "òknu",
     "reflection_encoded": "òknu"
   },
@@ -19651,7 +19651,7 @@
     "id": "33_253_001",
     "map_id": 33,
     "place_id": "253",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "znu",
     "reflection_encoded": "z&#xEB00;nu"
   },
@@ -19659,7 +19659,7 @@
     "id": "33_254_001",
     "map_id": 33,
     "place_id": "254",
-    "area_id": null,
+    "area_id": "33_3",
     "reflection_text": "àknu",
     "reflection_encoded": "àknu"
   },
@@ -19667,7 +19667,7 @@
     "id": "33_267_001",
     "map_id": 33,
     "place_id": "267",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "sèlo",
     "reflection_encoded": "sèlo"
   },
@@ -19675,7 +19675,7 @@
     "id": "33_247_001",
     "map_id": 33,
     "place_id": "247",
-    "area_id": null,
+    "area_id": "33_5",
     "reflection_text": "pèro",
     "reflection_encoded": "pèro"
   },
@@ -19683,7 +19683,7 @@
     "id": "34_011_001",
     "map_id": 34,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19691,7 +19691,7 @@
     "id": "34_014_001",
     "map_id": 34,
     "place_id": "014",
-    "area_id": null,
+    "area_id": "34_2",
     "reflection_text": "o-a-a",
     "reflection_encoded": "o-a-a"
   },
@@ -19699,7 +19699,7 @@
     "id": "34_059_001",
     "map_id": 34,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "34_14",
     "reflection_text": "∞ -a-i",
     "reflection_encoded": "∞ -a-i"
   },
@@ -19707,7 +19707,7 @@
     "id": "34_060_001",
     "map_id": 34,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "34_13",
     "reflection_text": "∞- i-a",
     "reflection_encoded": "∞- i-a"
   },
@@ -19715,7 +19715,7 @@
     "id": "34_058_001",
     "map_id": 34,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "34_5",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -19723,7 +19723,7 @@
     "id": "34_062_001",
     "map_id": 34,
     "place_id": "062",
-    "area_id": null,
+    "area_id": "34_8",
     "reflection_text": "∞-a-ẹ",
     "reflection_encoded": "∞-a-ẹ"
   },
@@ -19731,7 +19731,7 @@
     "id": "34_021_001",
     "map_id": 34,
     "place_id": "021",
-    "area_id": null,
+    "area_id": "34_9",
     "reflection_text": "o-e-e",
     "reflection_encoded": "o-e-e"
   },
@@ -19739,7 +19739,7 @@
     "id": "34_023_001",
     "map_id": 34,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "34_5",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -19747,7 +19747,7 @@
     "id": "34_068_001",
     "map_id": 34,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19755,7 +19755,7 @@
     "id": "34_118_001",
     "map_id": 34,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19763,7 +19763,7 @@
     "id": "34_113_001",
     "map_id": 34,
     "place_id": "113",
-    "area_id": null,
+    "area_id": "34_8",
     "reflection_text": "∞-a-a",
     "reflection_encoded": "∞-a-a"
   },
@@ -19771,7 +19771,7 @@
     "id": "34_105_001",
     "map_id": 34,
     "place_id": "105",
-    "area_id": null,
+    "area_id": "34_2",
     "reflection_text": "o-a-a",
     "reflection_encoded": "o-a-a"
   },
@@ -19779,7 +19779,7 @@
     "id": "34_150_001",
     "map_id": 34,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19787,7 +19787,7 @@
     "id": "34_157_001",
     "map_id": 34,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "34_8",
     "reflection_text": "∞-a-a",
     "reflection_encoded": "∞-a-a"
   },
@@ -19795,7 +19795,7 @@
     "id": "34_163_001",
     "map_id": 34,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "34_14",
     "reflection_text": "∞-a-i",
     "reflection_encoded": "∞-a-i"
   },
@@ -19803,7 +19803,7 @@
     "id": "34_122_001",
     "map_id": 34,
     "place_id": "122",
-    "area_id": null,
+    "area_id": "34_12",
     "reflection_text": "o-a-e",
     "reflection_encoded": "o-a-e"
   },
@@ -19811,7 +19811,7 @@
     "id": "34_029_001",
     "map_id": 34,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "34_12",
     "reflection_text": "o-i-e",
     "reflection_encoded": "o-i-e"
   },
@@ -19819,7 +19819,7 @@
     "id": "34_007_001",
     "map_id": 34,
     "place_id": "007",
-    "area_id": null,
+    "area_id": "34_5",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -19827,7 +19827,7 @@
     "id": "34_077_001",
     "map_id": 34,
     "place_id": "077",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19835,7 +19835,7 @@
     "id": "34_128_001",
     "map_id": 34,
     "place_id": "128",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "∞-a-a",
     "reflection_encoded": "∞-a-a"
   },
@@ -19843,7 +19843,7 @@
     "id": "34_129_001",
     "map_id": 34,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "34_11",
     "reflection_text": "∞-a-e",
     "reflection_encoded": "∞-a-e"
   },
@@ -19851,7 +19851,7 @@
     "id": "34_130_001",
     "map_id": 34,
     "place_id": "130",
-    "area_id": null,
+    "area_id": "34_10",
     "reflection_text": "∞-e-e",
     "reflection_encoded": "∞-e-e"
   },
@@ -19859,7 +19859,7 @@
     "id": "34_134_001",
     "map_id": 34,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "34_9",
     "reflection_text": "o-e-e",
     "reflection_encoded": "o-e-e"
   },
@@ -19867,7 +19867,7 @@
     "id": "34_137_001",
     "map_id": 34,
     "place_id": "137",
-    "area_id": null,
+    "area_id": "34_12",
     "reflection_text": "o-i-e",
     "reflection_encoded": "o-i-e"
   },
@@ -19875,7 +19875,7 @@
     "id": "34_202_001",
     "map_id": 34,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "34_8",
     "reflection_text": "∞-a-a",
     "reflection_encoded": "∞-a-a"
   },
@@ -19883,7 +19883,7 @@
     "id": "34_201_001",
     "map_id": 34,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "34_7",
     "reflection_text": "o-a-e",
     "reflection_encoded": "o-a-e"
   },
@@ -19891,7 +19891,7 @@
     "id": "34_224_001",
     "map_id": 34,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "34_5",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -19899,7 +19899,7 @@
     "id": "34_141_001",
     "map_id": 34,
     "place_id": "141",
-    "area_id": null,
+    "area_id": "34_3",
     "reflection_text": "o-e-a",
     "reflection_encoded": "o-e-a"
   },
@@ -19907,7 +19907,7 @@
     "id": "34_189_001",
     "map_id": 34,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "34_8",
     "reflection_text": "∞-a-a",
     "reflection_encoded": "∞-a-a"
   },
@@ -19915,7 +19915,7 @@
     "id": "34_193_001",
     "map_id": 34,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "34_2",
     "reflection_text": "o-a-a",
     "reflection_encoded": "o-a-a"
   },
@@ -19923,7 +19923,7 @@
     "id": "34_212_001",
     "map_id": 34,
     "place_id": "212",
-    "area_id": null,
+    "area_id": "34_5",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -19931,7 +19931,7 @@
     "id": "34_257_001",
     "map_id": 34,
     "place_id": "257",
-    "area_id": null,
+    "area_id": "34_3",
     "reflection_text": "o-a-a",
     "reflection_encoded": "o-a-a"
   },
@@ -19939,7 +19939,7 @@
     "id": "34_259_001",
     "map_id": 34,
     "place_id": "259",
-    "area_id": null,
+    "area_id": "34_2",
     "reflection_text": "o-a-a",
     "reflection_encoded": "o-a-a"
   },
@@ -19947,7 +19947,7 @@
     "id": "34_198_001",
     "map_id": 34,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "34_6",
     "reflection_text": "o-a-i",
     "reflection_encoded": "o-a-i"
   },
@@ -19955,7 +19955,7 @@
     "id": "34_099_001",
     "map_id": 34,
     "place_id": "099",
-    "area_id": null,
+    "area_id": "34_12",
     "reflection_text": "o-i-a",
     "reflection_encoded": "o-i-a"
   },
@@ -20819,7 +20819,7 @@
     "id": "37_008_001",
     "map_id": 37,
     "place_id": "008",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv̇j stû",
     "reflection_encoded": "dv̇j&#xE44B; stû&#xF50E;"
   },
@@ -20827,7 +20827,7 @@
     "id": "37_011_001",
     "map_id": 37,
     "place_id": "011",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dv̇jstū",
     "reflection_encoded": "dv̇j&#xE44B;stū&#xF50E;"
   },
@@ -20835,7 +20835,7 @@
     "id": "37_059_001",
     "map_id": 37,
     "place_id": "059",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dv̇st",
     "reflection_encoded": "dv̇&#xE44B;st&#xE617;"
   },
@@ -20843,7 +20843,7 @@
     "id": "37_058_001",
     "map_id": 37,
     "place_id": "058",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv̇jstû",
     "reflection_encoded": "dv̇j&#xE41E;stû&#xF50E;"
   },
@@ -20851,7 +20851,7 @@
     "id": "37_052_001",
     "map_id": 37,
     "place_id": "052",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20859,7 +20859,7 @@
     "id": "37_053_001",
     "map_id": 37,
     "place_id": "053",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20867,7 +20867,7 @@
     "id": "37_054_001",
     "map_id": 37,
     "place_id": "054",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20875,7 +20875,7 @@
     "id": "37_055_001",
     "map_id": 37,
     "place_id": "055",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20883,7 +20883,7 @@
     "id": "37_056_001",
     "map_id": 37,
     "place_id": "056",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20891,7 +20891,7 @@
     "id": "37_057_001",
     "map_id": 37,
     "place_id": "057",
-    "area_id": null,
+    "area_id": "37_3",
     "reflection_text": "dwa čentanárja",
     "reflection_encoded": "dwa čentanárja"
   },
@@ -20899,7 +20899,7 @@
     "id": "37_100_001",
     "map_id": 37,
     "place_id": "100",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv̇îẹ stû",
     "reflection_encoded": "dv̇îẹ stû&#xF50E;"
   },
@@ -20907,7 +20907,7 @@
     "id": "37_105_001",
     "map_id": 37,
     "place_id": "105",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dwẹst",
     "reflection_encoded": "dwẹst&#xE63E;"
   },
@@ -20915,7 +20915,7 @@
     "id": "37_106_001",
     "map_id": 37,
     "place_id": "106",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dwẹst",
     "reflection_encoded": "dwẹst&#xE63E;"
   },
@@ -20923,7 +20923,7 @@
     "id": "37_065_001",
     "map_id": 37,
     "place_id": "065",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvejto'",
     "reflection_encoded": "dvejto'"
   },
@@ -20931,7 +20931,7 @@
     "id": "37_183_001",
     "map_id": 37,
     "place_id": "183",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dvj&#xE452;stū&#xF50E;"
   },
@@ -20939,7 +20939,7 @@
     "id": "37_183a_001",
     "map_id": 37,
     "place_id": "183a",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -20947,7 +20947,7 @@
     "id": "37_206_001",
     "map_id": 37,
     "place_id": "206",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvèj stú",
     "reflection_encoded": "dvèj stú"
   },
@@ -20955,7 +20955,7 @@
     "id": "37_207_001",
     "map_id": 37,
     "place_id": "207",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -20963,7 +20963,7 @@
     "id": "37_208_001",
     "map_id": 37,
     "place_id": "208",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -20971,7 +20971,7 @@
     "id": "37_209_001",
     "map_id": 37,
     "place_id": "209",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -20979,7 +20979,7 @@
     "id": "37_211_001",
     "map_id": 37,
     "place_id": "211",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -20987,7 +20987,7 @@
     "id": "37_233_001",
     "map_id": 37,
     "place_id": "233",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dvj&#xE44B;stu"
   },
@@ -20995,7 +20995,7 @@
     "id": "37_248_001",
     "map_id": 37,
     "place_id": "248",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv stû",
     "reflection_encoded": "dv&#xE44B; stû"
   },
@@ -21003,7 +21003,7 @@
     "id": "37_240_001",
     "map_id": 37,
     "place_id": "240",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstǔ",
     "reflection_encoded": "dv&#xE452;jstǔ"
   },
@@ -21011,7 +21011,7 @@
     "id": "37_239_001",
     "map_id": 37,
     "place_id": "239",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21019,7 +21019,7 @@
     "id": "37_237_001",
     "map_id": 37,
     "place_id": "237",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21027,7 +21027,7 @@
     "id": "37_220_001",
     "map_id": 37,
     "place_id": "220",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -21035,7 +21035,7 @@
     "id": "37_221_001",
     "map_id": 37,
     "place_id": "221",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvâjstū",
     "reflection_encoded": "dvâjstū"
   },
@@ -21043,7 +21043,7 @@
     "id": "37_222_001",
     "map_id": 37,
     "place_id": "222",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvâjstū",
     "reflection_encoded": "dvâjstū"
   },
@@ -21051,7 +21051,7 @@
     "id": "37_241_001",
     "map_id": 37,
     "place_id": "241",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21059,7 +21059,7 @@
     "id": "37_256_001",
     "map_id": 37,
     "place_id": "256",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv st, dv sttin",
     "reflection_encoded": "dv&#xE44B; st&#xE63E;, dv&#xE44B; st&#xE606;tin&#xE462;"
   },
@@ -21067,7 +21067,7 @@
     "id": "37_150_001",
     "map_id": 37,
     "place_id": "150",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dv̇îstǔ",
     "reflection_encoded": "dv̇îstǔ"
   },
@@ -21075,7 +21075,7 @@
     "id": "37_186_001",
     "map_id": 37,
     "place_id": "186",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvsto̦w",
     "reflection_encoded": "dv&#xE44B;sto̦w"
   },
@@ -21083,7 +21083,7 @@
     "id": "37_188_001",
     "map_id": 37,
     "place_id": "188",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21091,7 +21091,7 @@
     "id": "37_156_001",
     "map_id": 37,
     "place_id": "156",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21099,7 +21099,7 @@
     "id": "37_159_001",
     "map_id": 37,
     "place_id": "159",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21107,7 +21107,7 @@
     "id": "37_189_001",
     "map_id": 37,
     "place_id": "189",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21115,7 +21115,7 @@
     "id": "37_215_001",
     "map_id": 37,
     "place_id": "215",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21123,7 +21123,7 @@
     "id": "37_190_001",
     "map_id": 37,
     "place_id": "190",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21131,7 +21131,7 @@
     "id": "37_192_001",
     "map_id": 37,
     "place_id": "192",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE452;stu"
   },
@@ -21139,7 +21139,7 @@
     "id": "37_193_001",
     "map_id": 37,
     "place_id": "193",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21147,7 +21147,7 @@
     "id": "37_160_001",
     "map_id": 37,
     "place_id": "160",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE44B;jstū"
   },
@@ -21155,7 +21155,7 @@
     "id": "37_224_001",
     "map_id": 37,
     "place_id": "224",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21163,7 +21163,7 @@
     "id": "37_197_001",
     "map_id": 37,
     "place_id": "197",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21171,7 +21171,7 @@
     "id": "37_198_001",
     "map_id": 37,
     "place_id": "198",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21179,7 +21179,7 @@
     "id": "37_201_001",
     "map_id": 37,
     "place_id": "201",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21187,7 +21187,7 @@
     "id": "37_163_001",
     "map_id": 37,
     "place_id": "163",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjst",
     "reflection_encoded": "dv&#xE452;jst&#xE617;"
   },
@@ -21195,7 +21195,7 @@
     "id": "37_196_001",
     "map_id": 37,
     "place_id": "196",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstū",
     "reflection_encoded": "dv&#xE452;jstū"
   },
@@ -21203,7 +21203,7 @@
     "id": "37_204_001",
     "map_id": 37,
     "place_id": "204",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21211,7 +21211,7 @@
     "id": "37_203_001",
     "map_id": 37,
     "place_id": "203",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvẹstû",
     "reflection_encoded": "dvẹstû"
   },
@@ -21219,7 +21219,7 @@
     "id": "37_202_001",
     "map_id": 37,
     "place_id": "202",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjsto̦",
     "reflection_encoded": "dv&#xE452;jsto̦"
   },
@@ -21227,7 +21227,7 @@
     "id": "37_164_001",
     "map_id": 37,
     "place_id": "164",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dv&#xE452;jstu"
   },
@@ -21235,7 +21235,7 @@
     "id": "37_167_001",
     "map_id": 37,
     "place_id": "167",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE617;"
   },
@@ -21243,7 +21243,7 @@
     "id": "37_166_001",
     "map_id": 37,
     "place_id": "166",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstọ",
     "reflection_encoded": "dv&#xE452;jstọ"
   },
@@ -21251,7 +21251,7 @@
     "id": "37_060_001",
     "map_id": 37,
     "place_id": "060",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dsto̦",
     "reflection_encoded": "d&#xEB96;&#xE44B;sto̦"
   },
@@ -21259,7 +21259,7 @@
     "id": "37_061_001",
     "map_id": 37,
     "place_id": "061",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstọ",
     "reflection_encoded": "dv&#xE44B;stọ"
   },
@@ -21267,7 +21267,7 @@
     "id": "37_064_001",
     "map_id": 37,
     "place_id": "064",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dwîstū",
     "reflection_encoded": "dwîstū"
   },
@@ -21275,7 +21275,7 @@
     "id": "37_066_001",
     "map_id": 37,
     "place_id": "066",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dwstọ",
     "reflection_encoded": "dw&#xE44B;stọ"
   },
@@ -21283,7 +21283,7 @@
     "id": "37_109_001",
     "map_id": 37,
     "place_id": "109",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dwstw",
     "reflection_encoded": "dw&#xE44B;st&#xE619;w"
   },
@@ -21291,7 +21291,7 @@
     "id": "37_110_001",
     "map_id": 37,
     "place_id": "110",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dwstw",
     "reflection_encoded": "dw&#xE44B;st&#xE619;w"
   },
@@ -21299,7 +21299,7 @@
     "id": "37_112_001",
     "map_id": 37,
     "place_id": "112",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE6AD;"
   },
@@ -21307,7 +21307,7 @@
     "id": "37_113_001",
     "map_id": 37,
     "place_id": "113",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE6AD;"
   },
@@ -21315,7 +21315,7 @@
     "id": "37_152_001",
     "map_id": 37,
     "place_id": "152",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvîẹst",
     "reflection_encoded": "dvîẹst&#xE617;"
   },
@@ -21323,7 +21323,7 @@
     "id": "37_158_001",
     "map_id": 37,
     "place_id": "158",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dv̇stọ",
     "reflection_encoded": "dv̇&#xE44B;stọ"
   },
@@ -21331,7 +21331,7 @@
     "id": "37_157_001",
     "map_id": 37,
     "place_id": "157",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dv̇stọ",
     "reflection_encoded": "dv̇&#xE44B;stọ"
   },
@@ -21339,7 +21339,7 @@
     "id": "37_118_001",
     "map_id": 37,
     "place_id": "118",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE617;"
   },
@@ -21347,7 +21347,7 @@
     "id": "37_119_001",
     "map_id": 37,
     "place_id": "119",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21355,7 +21355,7 @@
     "id": "37_067_001",
     "map_id": 37,
     "place_id": "067",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv st",
     "reflection_encoded": "dv&#xE44B; st&#xE63E;"
   },
@@ -21363,7 +21363,7 @@
     "id": "37_068_001",
     "map_id": 37,
     "place_id": "068",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvîjẹ stû",
     "reflection_encoded": "dvîjẹ stû&#xF50E;"
   },
@@ -21371,7 +21371,7 @@
     "id": "37_023_001",
     "map_id": 37,
     "place_id": "023",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvîj stû",
     "reflection_encoded": "dvîj&#xE462; stû&#xF50E;"
   },
@@ -21379,7 +21379,7 @@
     "id": "37_025_001",
     "map_id": 37,
     "place_id": "025",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvîj stû",
     "reflection_encoded": "dvîj&#xE462; stû&#xF50E;"
   },
@@ -21387,7 +21387,7 @@
     "id": "37_028_001",
     "map_id": 37,
     "place_id": "028",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvîstū",
     "reflection_encoded": "dvîstū"
   },
@@ -21395,7 +21395,7 @@
     "id": "37_027_001",
     "map_id": 37,
     "place_id": "027",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstu",
     "reflection_encoded": "dvj&#xE44B;stu&#xF50E;"
   },
@@ -21403,7 +21403,7 @@
     "id": "37_073_001",
     "map_id": 37,
     "place_id": "073",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvîstū",
     "reflection_encoded": "dvîstū"
   },
@@ -21411,7 +21411,7 @@
     "id": "37_075_001",
     "map_id": 37,
     "place_id": "075",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstw",
     "reflection_encoded": "dv&#xE44B;st&#xE619;w"
   },
@@ -21419,7 +21419,7 @@
     "id": "37_076_001",
     "map_id": 37,
     "place_id": "076",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstw",
     "reflection_encoded": "dv&#xE44B;st&#xE619;w"
   },
@@ -21427,7 +21427,7 @@
     "id": "37_072_001",
     "map_id": 37,
     "place_id": "072",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstw",
     "reflection_encoded": "dvj&#xE44B;st&#xE619;w"
   },
@@ -21435,7 +21435,7 @@
     "id": "37_071_001",
     "map_id": 37,
     "place_id": "071",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstọ",
     "reflection_encoded": "dv&#xE44B;stọ"
   },
@@ -21443,7 +21443,7 @@
     "id": "37_069_001",
     "map_id": 37,
     "place_id": "069",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE617;"
   },
@@ -21451,7 +21451,7 @@
     "id": "37_121_001",
     "map_id": 37,
     "place_id": "121",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE617;"
   },
@@ -21459,7 +21459,7 @@
     "id": "37_070_001",
     "map_id": 37,
     "place_id": "070",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvîstū",
     "reflection_encoded": "dvîstū"
   },
@@ -21467,7 +21467,7 @@
     "id": "37_003_001",
     "map_id": 37,
     "place_id": "003",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvej fztou",
     "reflection_encoded": "dvej fztou"
   },
@@ -21475,7 +21475,7 @@
     "id": "37_004_001",
     "map_id": 37,
     "place_id": "004",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvej fztou",
     "reflection_encoded": "dvej fztou"
   },
@@ -21483,7 +21483,7 @@
     "id": "37_005_001",
     "map_id": 37,
     "place_id": "005",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvej fztou",
     "reflection_encoded": "dvej fztou"
   },
@@ -21491,7 +21491,7 @@
     "id": "37_007_001",
     "map_id": 37,
     "place_id": "007",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvej stou",
     "reflection_encoded": "dvej stou"
   },
@@ -21499,7 +21499,7 @@
     "id": "37_044_001",
     "map_id": 37,
     "place_id": "044",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stw",
     "reflection_encoded": "dv&#xE44B;j st&#xE644;w"
   },
@@ -21507,7 +21507,7 @@
     "id": "37_041_001",
     "map_id": 37,
     "place_id": "041",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dve sto",
     "reflection_encoded": "dve sto"
   },
@@ -21515,7 +21515,7 @@
     "id": "37_043_001",
     "map_id": 37,
     "place_id": "043",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dve sto",
     "reflection_encoded": "dve sto"
   },
@@ -21523,7 +21523,7 @@
     "id": "37_049_001",
     "map_id": 37,
     "place_id": "049",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dve sto",
     "reflection_encoded": "dve sto"
   },
@@ -21531,7 +21531,7 @@
     "id": "37_093_001",
     "map_id": 37,
     "place_id": "093",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dve sto",
     "reflection_encoded": "dve sto"
   },
@@ -21539,7 +21539,7 @@
     "id": "37_036_001",
     "map_id": 37,
     "place_id": "036",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstọ",
     "reflection_encoded": "dv&#xE452;jstọ"
   },
@@ -21547,7 +21547,7 @@
     "id": "37_031_001",
     "map_id": 37,
     "place_id": "031",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvâjstāw",
     "reflection_encoded": "dvâjstāw"
   },
@@ -21555,7 +21555,7 @@
     "id": "37_032_001",
     "map_id": 37,
     "place_id": "032",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstw",
     "reflection_encoded": "dv&#xE452;jst&#xE644;w"
   },
@@ -21563,7 +21563,7 @@
     "id": "37_034_001",
     "map_id": 37,
     "place_id": "034",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21571,7 +21571,7 @@
     "id": "37_033_001",
     "map_id": 37,
     "place_id": "033",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21579,7 +21579,7 @@
     "id": "37_037_001",
     "map_id": 37,
     "place_id": "037",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstu",
     "reflection_encoded": "dv&#xE44B;stu"
   },
@@ -21587,7 +21587,7 @@
     "id": "37_084_001",
     "map_id": 37,
     "place_id": "084",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstọ",
     "reflection_encoded": "dv&#xE44B;stọ"
   },
@@ -21595,7 +21595,7 @@
     "id": "37_083_001",
     "map_id": 37,
     "place_id": "083",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvsto̦",
     "reflection_encoded": "dv&#xE44B;sto̦"
   },
@@ -21603,7 +21603,7 @@
     "id": "37_082_001",
     "map_id": 37,
     "place_id": "082",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21611,7 +21611,7 @@
     "id": "37_029_001",
     "map_id": 37,
     "place_id": "029",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stü",
     "reflection_encoded": "dvj&#xE44B; stü&#xF50E;"
   },
@@ -21619,7 +21619,7 @@
     "id": "37_030_001",
     "map_id": 37,
     "place_id": "030",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stû",
     "reflection_encoded": "dvj&#xE44B; stû&#xF50E;"
   },
@@ -21627,7 +21627,7 @@
     "id": "37_078_001",
     "map_id": 37,
     "place_id": "078",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stw",
     "reflection_encoded": "dv&#xE448;j st&#xE63B;w"
   },
@@ -21635,7 +21635,7 @@
     "id": "37_079_001",
     "map_id": 37,
     "place_id": "079",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvâjstāw",
     "reflection_encoded": "dvâjstāw"
   },
@@ -21643,7 +21643,7 @@
     "id": "37_080_001",
     "map_id": 37,
     "place_id": "080",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstaw",
     "reflection_encoded": "dv&#xE452;jstaw"
   },
@@ -21651,7 +21651,7 @@
     "id": "37_127_001",
     "map_id": 37,
     "place_id": "127",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvj stw",
     "reflection_encoded": "dv&#xE452;j st&#xE63B;w"
   },
@@ -21659,7 +21659,7 @@
     "id": "37_128_001",
     "map_id": 37,
     "place_id": "128",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvjstw",
     "reflection_encoded": "dv&#xE452;jst&#xE619;w"
   },
@@ -21667,7 +21667,7 @@
     "id": "37_126_001",
     "map_id": 37,
     "place_id": "126",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv stw",
     "reflection_encoded": "dv&#xE44B; st&#xE644;w"
   },
@@ -21675,7 +21675,7 @@
     "id": "37_124_001",
     "map_id": 37,
     "place_id": "124",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv stw",
     "reflection_encoded": "dv&#xE44B; st&#xE63E;w"
   },
@@ -21683,7 +21683,7 @@
     "id": "37_125_001",
     "map_id": 37,
     "place_id": "125",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dv stw",
     "reflection_encoded": "dv&#xE44B; st&#xE63E;w"
   },
@@ -21691,7 +21691,7 @@
     "id": "37_129_001",
     "map_id": 37,
     "place_id": "129",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stw",
     "reflection_encoded": "dv&#xE452;j st&#xE644;w"
   },
@@ -21699,7 +21699,7 @@
     "id": "37_131_001",
     "map_id": 37,
     "place_id": "131",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvâj stâw",
     "reflection_encoded": "dvâj stâw"
   },
@@ -21707,7 +21707,7 @@
     "id": "37_133_001",
     "map_id": 37,
     "place_id": "133",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvẹjstâw",
     "reflection_encoded": "dvẹjstâw"
   },
@@ -21715,7 +21715,7 @@
     "id": "37_168_001",
     "map_id": 37,
     "place_id": "168",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stû",
     "reflection_encoded": "dv&#xE452;j stû"
   },
@@ -21723,7 +21723,7 @@
     "id": "37_135_001",
     "map_id": 37,
     "place_id": "135",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvst",
     "reflection_encoded": "dv&#xE44B;st&#xE617;"
   },
@@ -21731,7 +21731,7 @@
     "id": "37_169_001",
     "map_id": 37,
     "place_id": "169",
-    "area_id": null,
+    "area_id": "37_5",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21739,7 +21739,7 @@
     "id": "37_170_001",
     "map_id": 37,
     "place_id": "170",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvstū",
     "reflection_encoded": "dv&#xE44B;stū"
   },
@@ -21747,7 +21747,7 @@
     "id": "37_134_001",
     "map_id": 37,
     "place_id": "134",
-    "area_id": null,
+    "area_id": "37_2",
     "reflection_text": "dvj stw",
     "reflection_encoded": "dv&#xE452;j st&#xE644;w"
   },
