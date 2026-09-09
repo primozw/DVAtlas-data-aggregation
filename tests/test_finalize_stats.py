@@ -10,7 +10,7 @@ from main import export_stats_report, finalize_stats, new_stats
 class FinalizeStatsTest(unittest.TestCase):
     def test_summary_maps_count_matches_exported_maps(self) -> None:
         stats = new_stats()
-        places = {"1": {"id": "1", "point_geometry": None}}
+        locations = {"1": {"id": "1", "point_geometry": None}}
         maps = [
             {"id": 1, "title": "Map 1", "text": "Text 1"},
             {"id": 2, "title": "Map 2", "text": "Text 2"},
@@ -20,27 +20,27 @@ class FinalizeStatsTest(unittest.TestCase):
         stats["maps"]["1"] = {
             "points": 1,
             "areas": 0,
-            "reflections": 0,
-            "non_empty_reflections": 0,
+            "reflexes": 0,
+            "non_empty_reflexes": 0,
             "points_by_area": {},
-            "places_per_area": {},
+            "locations_per_area": {},
         }
         stats["maps"]["3"] = {
             "points": 1,
             "areas": 0,
-            "reflections": 0,
-            "non_empty_reflections": 0,
+            "reflexes": 0,
+            "non_empty_reflexes": 0,
             "points_by_area": {},
-            "places_per_area": {},
+            "locations_per_area": {},
         }
 
-        finalize_stats(places, maps, {}, [], stats)
+        finalize_stats(locations, maps, {}, [], stats)
 
         self.assertEqual(stats["summary"]["maps"], 2)
 
     def test_summary_counts_missing_maps_geometry(self) -> None:
         stats = new_stats()
-        places = {
+        locations = {
             "001": {"id": "001", "point_geometry": None},
             "002": {"id": "002", "point_geometry": None},
         }
@@ -49,23 +49,23 @@ class FinalizeStatsTest(unittest.TestCase):
             {"id": 67, "title": "Map 67", "text": "Text 67"},
         ]
 
-        stats["missing_area_for_reflection"].extend(
+        stats["missing_area_for_reflex"].extend(
             [
-                {"sheet": "Karta št. 51", "row": 2, "map_id": 51, "place_id": "001"},
-                {"sheet": "Karta št. 67", "row": 3, "map_id": 67, "place_id": "002"},
+                {"sheet": "Karta št. 51", "row": 2, "map_id": 51, "location_id": "001"},
+                {"sheet": "Karta št. 67", "row": 3, "map_id": 67, "location_id": "002"},
             ]
         )
-        stats["missing_area_geometry_for_reflection"].append(
+        stats["missing_area_geometry_for_reflex"].append(
             {
                 "sheet": "Karta št. 51",
                 "row": 4,
                 "map_id": 51,
-                "place_id": "001",
+                "location_id": "001",
                 "area_id": "51_6",
             }
         )
 
-        finalize_stats(places, maps, {}, [], stats)
+        finalize_stats(locations, maps, {}, [], stats)
 
         self.assertEqual(stats["summary"]["missing_maps_geometry"], 2)
         self.assertEqual(len(stats["missing_maps_geometry"]), 2)
@@ -74,8 +74,8 @@ class FinalizeStatsTest(unittest.TestCase):
         stats = new_stats()
         stats["geometry_conflicts"].append(
             {
-                "place_id": "001",
-                "place_name": "Kranj",
+                "location_id": "001",
+                "location_name": "Kranj",
                 "map_id": 5,
                 "file": "sample.geojson",
                 "existing_geometry": {"type": "Point", "coordinates": [1.0, 2.0]},
@@ -93,8 +93,8 @@ class FinalizeStatsTest(unittest.TestCase):
         self.assertEqual(
             rows[0],
             (
-                "place_id",
-                "place_name",
+                "location_id",
+                "location_name",
                 "map_id",
                 "source_file",
                 "existing_geometry_type",
@@ -114,10 +114,10 @@ class FinalizeStatsTest(unittest.TestCase):
         stats["maps"]["51"] = {
             "points": 12,
             "areas": 0,
-            "reflections": 4,
-            "non_empty_reflections": 4,
+            "reflexes": 4,
+            "non_empty_reflexes": 4,
             "points_by_area": {},
-            "places_per_area": {},
+            "locations_per_area": {},
             "source_sheets": ["Karta št. 51"],
             "point_geojson_files": ["51_njiju_SJ.geojson"],
             "area_geojson_files": [],
@@ -127,7 +127,7 @@ class FinalizeStatsTest(unittest.TestCase):
                 "map_id": 51,
                 "missing_point_or_link_rows": 0,
                 "missing_area_geometry_rows": 5,
-                "place_ids": ["001"],
+                "location_ids": ["001"],
                 "area_ids": ["51_6"],
                 "source_sheets": ["Karta št. 51"],
             }
@@ -158,7 +158,7 @@ class FinalizeStatsTest(unittest.TestCase):
                 "map_id": 51,
                 "missing_point_or_link_rows": 2,
                 "missing_area_geometry_rows": 1,
-                "place_ids": ["001", "002"],
+                "location_ids": ["001", "002"],
                 "area_ids": ["51_6"],
                 "source_sheets": ["Karta št. 51"],
             }
@@ -177,7 +177,7 @@ class FinalizeStatsTest(unittest.TestCase):
                 "map_id",
                 "missing_point_or_link_rows",
                 "missing_area_geometry_rows",
-                "place_ids",
+                "location_ids",
                 "area_ids",
                 "source_sheets",
             ),
@@ -194,7 +194,7 @@ class FinalizeStatsTest(unittest.TestCase):
         stats["missing_area_geometry"].append(
             {
                 "area_id": "12_3",
-                "places": ["001", "002"],
+                "locations": ["001", "002"],
                 "source_files": ["points_a.geojson", "points_b.geojson"],
             }
         )
@@ -206,7 +206,7 @@ class FinalizeStatsTest(unittest.TestCase):
             sheet = workbook["Missing area details"]
             rows = list(sheet.iter_rows(values_only=True))
 
-        self.assertEqual(rows[0], ("area_id", "map_id", "places", "source_files"))
+        self.assertEqual(rows[0], ("area_id", "map_id", "locations", "source_files"))
         self.assertEqual(rows[1][3], '["points_a.geojson", "points_b.geojson"]')
 
     def test_export_stats_report_includes_missing_area_files_sheet(self) -> None:
@@ -214,7 +214,7 @@ class FinalizeStatsTest(unittest.TestCase):
         stats["missing_area_geometry"].append(
             {
                 "area_id": "51_6",
-                "places": ["001"],
+                "locations": ["001"],
                 "source_files": ["51_njiju_SJ.geojson"],
             }
         )
